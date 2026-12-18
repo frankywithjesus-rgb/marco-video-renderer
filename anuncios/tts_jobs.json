@@ -1,100 +1,98 @@
 [
  {
-  "id": "a0",
-  "text": "¿A fin de mes no sabes en qué se te fue la plata?",
+  "id": "tz00",
+  "text": "¿Todavía armas tus reportes financieros a mano en Excel?",
   "voice": "es-US-Neural2-B",
+  "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.08
- },
- {
-  "id": "a1",
-  "text": "Con Finanzas Personales dos mil veintisiete, te llega por WhatsApp tu propio link, solo para ti.",
-  "voice": "es-US-Neural2-B",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.08
- },
- {
-  "id": "a2",
-  "text": "Lo abres en tu celular y pones tu nombre. Sin descargar nada.",
-  "voice": "es-US-Neural2-B",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.08
- },
- {
-  "id": "a3",
-  "text": "Anota cada gasto en cinco segundos: el monto, la categoría, y si pagaste con Yape, Plin o efectivo.",
-  "voice": "es-US-Neural2-B",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.08
- },
- {
-  "id": "a4",
-  "text": "Y mira al toque cuánto te queda del mes.",
-  "voice": "es-US-Neural2-B",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.08
- },
- {
-  "id": "a5",
-  "text": "El semáforo te avisa antes de pasarte.",
-  "voice": "es-US-Neural2-B",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.08
- },
- {
-  "id": "a6",
-  "text": "Tus metas de ahorro y el reto de las cincuenta y dos semanas.",
-  "voice": "es-US-Neural2-B",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.08
- },
- {
-  "id": "a7",
-  "text": "Cierras todo, vuelves a entrar a tu link, y tu información sigue guardada.",
-  "voice": "es-US-Neural2-B",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.08
- },
- {
-  "id": "a8",
-  "text": "Y sacas tu copia de seguridad cuando quieras.",
-  "voice": "es-US-Neural2-B",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.08
- },
- {
-  "id": "a9",
-  "text": "Pago único de diecinueve noventa, sin mensualidades. Escribe \"plata\" por WhatsApp.",
-  "voice": "es-US-Neural2-B",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.08
- },
- {
-  "id": "b0",
-  "text": "¿Cobras, y a fin de mes ya no sabes en qué se te fue la plata?",
-  "voice": "es-US-Neural2-A",
-  "edge": "es-PE-CamilaNeural",
   "rate": 1.06
  },
  {
-  "id": "b1",
-  "text": "Con la app Finanzas Personales dos mil veintisiete anotas cada gasto en cinco segundos, con Yape, Plin o efectivo.",
-  "voice": "es-US-Neural2-A",
-  "edge": "es-PE-CamilaNeural",
+  "id": "tz01",
+  "text": "Con Tesorerito subes tu Excel y tu panel financiero queda listo hoy.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
   "rate": 1.06
  },
  {
-  "id": "b2",
-  "text": "Ves cuánto te queda del mes, y el semáforo te avisa antes de pasarte.",
-  "voice": "es-US-Neural2-A",
-  "edge": "es-PE-CamilaNeural",
+  "id": "tz02",
+  "text": "Ves tus ingresos, gastos, utilidad y caja, comparados con el año pasado.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
   "rate": 1.06
  },
  {
-  "id": "b3",
-  "text": "Un solo pago de diecinueve noventa, sin mensualidades. Escribe \"plata\" y te la enviamos por WhatsApp.",
-  "voice": "es-US-Neural2-A",
-  "edge": "es-PE-CamilaNeural",
+  "id": "tz03",
+  "text": "Tu estado de resultados, mes a mes, listo para presentar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.06
+ },
+ {
+  "id": "tz04",
+  "text": "Tu presupuesto contra lo ejecutado, con alertas cuando te pasas.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.06
+ },
+ {
+  "id": "tz05",
+  "text": "Te muestra cómo viene tu caja y te avisa antes de que se ponga apretada.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.06
+ },
+ {
+  "id": "tz06",
+  "text": "Sabes quién te debe, cuánto, y qué tienes que pagar esta semana.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.06
+ },
+ {
+  "id": "tz07",
+  "text": "Y Tesorerito, tu asistente con inteligencia artificial, te responde por chat o por voz.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.06
+ },
+ {
+  "id": "tz08",
+  "text": "Para colegios, tiendas, restaurantes, clínicas y servicios. En la compu o en el celular, con tu reporte en PDF en un clic.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.06
+ },
+ {
+  "id": "tz09",
+  "text": "Pruébalo gratis, sin crear cuenta, con el link que ves en pantalla.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.06
+ },
+ {
+  "id": "tz10",
+  "text": "Por lanzamiento, solo treinta y nueve soles con noventa al mes; antes, setenta y nueve con noventa. Con tu propio link, para usarlo como tu plataforma, con todos los módulos.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.06
+ },
+ {
+  "id": "tz11",
+  "text": "¿Lo quieres adaptado a tu negocio? Te lo personalizamos por cien soles adicionales. Escríbenos por WhatsApp.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
   "rate": 1.06
  }
 ]
