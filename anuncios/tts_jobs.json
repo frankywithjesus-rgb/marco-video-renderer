@@ -1,0 +1,100 @@
+[
+ {
+  "id": "a0",
+  "text": "¿A fin de mes no sabes en qué se te fue la plata?",
+  "voice": "es-US-Neural2-B",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.08
+ },
+ {
+  "id": "a1",
+  "text": "Con Finanzas Personales dos mil veintisiete, te llega por WhatsApp tu propio link, solo para ti.",
+  "voice": "es-US-Neural2-B",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.08
+ },
+ {
+  "id": "a2",
+  "text": "Lo abres en tu celular y pones tu nombre. Sin descargar nada.",
+  "voice": "es-US-Neural2-B",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.08
+ },
+ {
+  "id": "a3",
+  "text": "Anota cada gasto en cinco segundos: el monto, la categoría, y si pagaste con Yape, Plin o efectivo.",
+  "voice": "es-US-Neural2-B",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.08
+ },
+ {
+  "id": "a4",
+  "text": "Y mira al toque cuánto te queda del mes.",
+  "voice": "es-US-Neural2-B",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.08
+ },
+ {
+  "id": "a5",
+  "text": "El semáforo te avisa antes de pasarte.",
+  "voice": "es-US-Neural2-B",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.08
+ },
+ {
+  "id": "a6",
+  "text": "Tus metas de ahorro y el reto de las cincuenta y dos semanas.",
+  "voice": "es-US-Neural2-B",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.08
+ },
+ {
+  "id": "a7",
+  "text": "Cierras todo, vuelves a entrar a tu link, y tu información sigue guardada.",
+  "voice": "es-US-Neural2-B",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.08
+ },
+ {
+  "id": "a8",
+  "text": "Y sacas tu copia de seguridad cuando quieras.",
+  "voice": "es-US-Neural2-B",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.08
+ },
+ {
+  "id": "a9",
+  "text": "Pago único de diecinueve noventa, sin mensualidades. Escribe \"plata\" por WhatsApp.",
+  "voice": "es-US-Neural2-B",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.08
+ },
+ {
+  "id": "b0",
+  "text": "¿Cobras, y a fin de mes ya no sabes en qué se te fue la plata?",
+  "voice": "es-US-Neural2-A",
+  "edge": "es-PE-CamilaNeural",
+  "rate": 1.06
+ },
+ {
+  "id": "b1",
+  "text": "Con la app Finanzas Personales dos mil veintisiete anotas cada gasto en cinco segundos, con Yape, Plin o efectivo.",
+  "voice": "es-US-Neural2-A",
+  "edge": "es-PE-CamilaNeural",
+  "rate": 1.06
+ },
+ {
+  "id": "b2",
+  "text": "Ves cuánto te queda del mes, y el semáforo te avisa antes de pasarte.",
+  "voice": "es-US-Neural2-A",
+  "edge": "es-PE-CamilaNeural",
+  "rate": 1.06
+ },
+ {
+  "id": "b3",
+  "text": "Un solo pago de diecinueve noventa, sin mensualidades. Escribe \"plata\" y te la enviamos por WhatsApp.",
+  "voice": "es-US-Neural2-A",
+  "edge": "es-PE-CamilaNeural",
+  "rate": 1.06
+ }
+]

@@ -1,0 +1,27 @@
+name: Anuncios Meta - locucion
+
+on:
+  push:
+    branches: [anuncios-meta]
+    paths: ['anuncios/tts_jobs.json']
+
+permissions:
+  contents: write
+
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dependencias
+        run: pip install requests edge-tts
+      - name: Generar voces
+        run: python anuncios/tts_ads.py
+      - name: Guardar audios en la rama
+        run: |
+          git config user.name "anuncios-bot"
+          git config user.email "anuncios-bot@users.noreply.github.com"
+          git add anuncios/tts
+          git commit -m "Voces de los anuncios" || echo "sin cambios"
+          git push
