@@ -1,0 +1,14 @@
+a0 edge es-PE-AlexNeural
+a1 edge es-PE-AlexNeural
+a2 edge es-PE-AlexNeural
+a3 edge es-PE-AlexNeural
+a4 edge es-PE-AlexNeural
+a5 edge es-PE-AlexNeural
+a6 edge es-PE-AlexNeural
+a7 edge es-PE-AlexNeural
+a8 edge es-PE-AlexNeural
+a9 edge es-PE-AlexNeural
+b0 edge es-PE-CamilaNeural
+b1 edge es-PE-CamilaNeural
+b2 edge es-PE-CamilaNeural
+b3 edge es-PE-CamilaNeural
