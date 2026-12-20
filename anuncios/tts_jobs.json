@@ -1,95 +1,87 @@
 [
  {
-  "id": "tz00",
-  "text": "¿Todavía armas tus reportes financieros a mano en Excel?",
+  "id": "tp00",
+  "text": "¿Tu negocio necesita estados financieros claros, sin pelearte con Excel?",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.06
  },
  {
-  "id": "tz01",
-  "text": "Con Tesorerito subes tu Excel y tu panel financiero queda listo hoy.",
+  "id": "tp01",
+  "text": "Con Tesorerito tienes un panel ejecutivo: ingresos, gastos, utilidad y margen, al instante.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.06
  },
  {
-  "id": "tz02",
-  "text": "Ves tus ingresos, gastos, utilidad y caja, comparados con el año pasado.",
+  "id": "tp02",
+  "text": "Tu estado de resultados, comparado con el año pasado, rubro por rubro.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.06
  },
  {
-  "id": "tz03",
-  "text": "Tu estado de resultados, mes a mes, listo para presentar.",
+  "id": "tp03",
+  "text": "Tu balance general, que cuadra solo, y tu flujo de efectivo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.06
  },
  {
-  "id": "tz04",
-  "text": "Tu presupuesto contra lo ejecutado, con alertas cuando te pasas.",
+  "id": "tp04",
+  "text": "Y te avisa antes de que tu caja se ponga apretada.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.06
  },
  {
-  "id": "tz05",
-  "text": "Te muestra cómo viene tu caja y te avisa antes de que se ponga apretada.",
+  "id": "tp05",
+  "text": "Veinte indicadores con semáforo y metas: liquidez, rentabilidad, endeudamiento y cobranza.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.06
  },
  {
-  "id": "tz06",
-  "text": "Sabes quién te debe, cuánto, y qué tienes que pagar esta semana.",
+  "id": "tp06",
+  "text": "Pregúntale a Tesorerito, tu asistente con inteligencia artificial, por chat o por voz, también desde el celular.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.06
  },
  {
-  "id": "tz07",
-  "text": "Y Tesorerito, tu asistente con inteligencia artificial, te responde por chat o por voz.",
+  "id": "tp07",
+  "text": "Todo con tu logo y tus colores.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.06
  },
  {
-  "id": "tz08",
-  "text": "Para colegios, tiendas, restaurantes, clínicas y servicios. En la compu o en el celular, con tu reporte en PDF en un clic.",
+  "id": "tp08",
+  "text": "Un solo pago, sin mensualidades. Esencial, a treinta y nueve noventa. Profesional, a setenta y nueve noventa. Y Premium, a noventa y nueve noventa.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.06
  },
  {
-  "id": "tz09",
-  "text": "Pruébalo gratis, sin crear cuenta, con el link que ves en pantalla.",
+  "id": "tp09",
+  "text": "¿Lo quieres adaptado a tu negocio? Lo personalizamos por cien soles adicionales.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.06
  },
  {
-  "id": "tz10",
-  "text": "Por lanzamiento, solo treinta y nueve soles con noventa al mes; antes, setenta y nueve con noventa. Con tu propio link, para usarlo como tu plataforma, con todos los módulos.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.06
- },
- {
-  "id": "tz11",
-  "text": "¿Lo quieres adaptado a tu negocio? Te lo personalizamos por cien soles adicionales. Escríbenos por WhatsApp.",
+  "id": "tp10",
+  "text": "Prueba el demo gratis y escríbenos por WhatsApp.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
