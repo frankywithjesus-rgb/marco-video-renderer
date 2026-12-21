@@ -1,11 +1,2 @@
-tp00 edge es-PE-AlexNeural
-tp01 edge es-PE-AlexNeural
-tp02 edge es-PE-AlexNeural
-tp03 edge es-PE-AlexNeural
-tp04 edge es-PE-AlexNeural
-tp05 edge es-PE-AlexNeural
-tp06 edge es-PE-AlexNeural
-tp07 edge es-PE-AlexNeural
-tp08 edge es-PE-AlexNeural
-tp09 edge es-PE-AlexNeural
-tp10 edge es-PE-AlexNeural
+tq10 edge es-PE-AlexNeural
+tq11 edge es-PE-AlexNeural
