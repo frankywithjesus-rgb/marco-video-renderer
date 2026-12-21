@@ -1,2 +1,6 @@
-tq10 edge es-PE-AlexNeural
-tq11 edge es-PE-AlexNeural
+crm0 edge es-PE-CamilaNeural
+crm1 edge es-PE-CamilaNeural
+crm2 edge es-PE-CamilaNeural
+crm3 edge es-PE-CamilaNeural
+crm4 edge es-PE-CamilaNeural
+crm5 edge es-PE-CamilaNeural
