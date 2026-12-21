@@ -1,87 +1,15 @@
 [
  {
-  "id": "tp00",
-  "text": "¿Tu negocio necesita estados financieros claros, sin pelearte con Excel?",
+  "id": "tq10",
+  "text": "Y para tu empresa, el plan Empresarial, a cuatrocientos noventa y nueve: arma tus propios reportes y gráficos, con la personalización incluida.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.06
  },
  {
-  "id": "tp01",
-  "text": "Con Tesorerito tienes un panel ejecutivo: ingresos, gastos, utilidad y margen, al instante.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.06
- },
- {
-  "id": "tp02",
-  "text": "Tu estado de resultados, comparado con el año pasado, rubro por rubro.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.06
- },
- {
-  "id": "tp03",
-  "text": "Tu balance general, que cuadra solo, y tu flujo de efectivo.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.06
- },
- {
-  "id": "tp04",
-  "text": "Y te avisa antes de que tu caja se ponga apretada.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.06
- },
- {
-  "id": "tp05",
-  "text": "Veinte indicadores con semáforo y metas: liquidez, rentabilidad, endeudamiento y cobranza.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.06
- },
- {
-  "id": "tp06",
-  "text": "Pregúntale a Tesorerito, tu asistente con inteligencia artificial, por chat o por voz, también desde el celular.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.06
- },
- {
-  "id": "tp07",
-  "text": "Todo con tu logo y tus colores.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.06
- },
- {
-  "id": "tp08",
-  "text": "Un solo pago, sin mensualidades. Esencial, a treinta y nueve noventa. Profesional, a setenta y nueve noventa. Y Premium, a noventa y nueve noventa.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.06
- },
- {
-  "id": "tp09",
-  "text": "¿Lo quieres adaptado a tu negocio? Lo personalizamos por cien soles adicionales.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.06
- },
- {
-  "id": "tp10",
-  "text": "Prueba el demo gratis y escríbenos por WhatsApp.",
+  "id": "tq11",
+  "text": "Pruébalo gratis siete días y escríbenos por WhatsApp.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
