@@ -1,3 +1,1 @@
-td17 edge es-PE-AlexNeural
-td13 edge es-PE-AlexNeural
-td18 edge es-PE-AlexNeural
+td19 edge es-PE-AlexNeural
