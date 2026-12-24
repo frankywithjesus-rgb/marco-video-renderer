@@ -1,1 +1,6 @@
-td19 edge es-PE-AlexNeural
+tn00 edge es-PE-AlexNeural
+tn01 edge es-PE-AlexNeural
+tn02 edge es-PE-AlexNeural
+tn03 edge es-PE-AlexNeural
+tn04 edge es-PE-AlexNeural
+tn05 edge es-PE-AlexNeural
