@@ -286,5 +286,173 @@
   "rate": 1.0,
   "id": "psiseg06",
   "text": "Su consultorio, en sus manos."
+ },
+ {
+  "id": "restouso00",
+  "text": "Así se usa RESTO PRO 360. Te lo muestro paso a paso, desde que abres tu enlace hasta que cierras la caja.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "restouso01",
+  "text": "Abre el enlace que te llegó por WhatsApp en la computadora donde cobras. Ese equipo queda activado. Ahora toca Crear mi restaurante.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "restouso02",
+  "text": "Escribe el nombre de tu local, el tipo de negocio y cuántas mesas tienes. Luego va tu nombre y un PIN de cuatro números. Con ese PIN entras y autorizas los descuentos.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "restouso03",
+  "text": "En Configuración, Copias e instalación, toca Instalar. Queda con su propio ícono y abre aunque se vaya el internet. Ahí mismo crea tu código de recuperación, por si un día olvidas tu PIN.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "restouso04",
+  "text": "Ahora tu carta. En Menú, toca Nuevo plato. Pones el nombre, la categoría, el precio y su foto. Guardas, y ya lo puedes vender.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "restouso05",
+  "text": "En Personal creas a cada trabajador, con su función y su propio PIN. Así el mozo toma pedidos, pero no ve tus ganancias.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "restouso06",
+  "text": "¿Quieres usarlo también en una tablet o en el celular del mozo? En Equipos y carta, toca Conectar ahora. Luego, Agregar equipo, y escanea el código con ese aparato.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "restouso07",
+  "text": "Antes de atender, abre tu caja y escribe con cuánto sencillo empiezas.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "restouso08",
+  "text": "Para que lo veas en movimiento, sigo con un restaurante de ejemplo. Este es tu salón, y cada color te dice cómo va la mesa. Toca una libre y marca cuántas personas son.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "restouso09",
+  "text": "Toca los platos que te piden. Si alguno va sin cebolla, lo anotas ahí mismo. Y con el botón A cocina, el pedido sale al instante.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "restouso10",
+  "text": "En la cocina aparece de inmediato, con el tiempo corriendo. El cocinero toca Empezar, y cuando el plato está, Todo listo.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "restouso11",
+  "text": "Para cobrar, toca la mesa y luego Cobrar. Si pagan en efectivo, escribes con cuánto, y te dice el vuelto. Si es Yape o Plin, mira primero que el dinero haya llegado a tu app.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "restouso12",
+  "text": "¿Pagan por separado? Divide la cuenta en partes iguales, o por lo que comió cada uno.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "restouso13",
+  "text": "Tus clientes también pueden pedir solos. Escanean el código de su mesa, eligen en su celular, y te llega. Nada va a cocina hasta que tú lo aceptas.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "restouso14",
+  "text": "En Delivery anotas los pedidos por teléfono, asignas al repartidor y tocas Sale a entregar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "restouso15",
+  "text": "En Recetas pones qué lleva cada plato. Ahí ves cuánto te cuestan sus insumos, y qué margen te deja.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "restouso16",
+  "text": "Con cada venta, los insumos bajan solos. Lo que se malogra lo anotas en Merma. Y en Compras, el sistema te propone qué reponer.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "restouso17",
+  "text": "Al terminar el día, toca Cerrar caja y cuenta tu efectivo. Te dice cuánto debería haber, y si falta o sobra.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "restouso18",
+  "text": "En Reportes ves qué plato se vende más y cuál te deja más margen, y lo bajas en Excel o en PDF. O pregúntale al asistente: ¿cuánto vendimos hoy?",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "restouso19",
+  "text": "Y una vez por semana, descarga tu copia. Guárdala en tu Drive o en un USB.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "restouso20",
+  "text": "Eso es todo. Empieza con tus platos más vendidos, y hoy mismo ya puedes atender. Si te trabas en algo, escríbenos por WhatsApp.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
  }
 ]
