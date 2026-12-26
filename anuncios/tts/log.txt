@@ -16,3 +16,12 @@ taller05 edge es-PE-AlexNeural
 taller06 edge es-PE-AlexNeural
 taller07 edge es-PE-AlexNeural
 taller08 edge es-PE-AlexNeural
+beauty00 edge es-PE-AlexNeural
+beauty01 edge es-PE-AlexNeural
+beauty02 edge es-PE-AlexNeural
+beauty03 edge es-PE-AlexNeural
+beauty04 edge es-PE-AlexNeural
+beauty05 edge es-PE-AlexNeural
+beauty06 edge es-PE-AlexNeural
+beauty07 edge es-PE-AlexNeural
+beauty08 edge es-PE-AlexNeural
