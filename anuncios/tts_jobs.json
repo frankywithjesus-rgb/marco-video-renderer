@@ -142,5 +142,77 @@
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
+ },
+ {
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0,
+  "id": "beauty00",
+  "text": "¿Otra vez dos clientas a la misma hora?"
+ },
+ {
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0,
+  "id": "beauty01",
+  "text": "Aquí ves la agenda de todo tu equipo. Y el sistema no te deja cruzar dos citas."
+ },
+ {
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0,
+  "id": "beauty02",
+  "text": "Tus clientes reservan solos, desde su celular. Eligen el servicio, la hora, y listo."
+ },
+ {
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0,
+  "id": "beauty03",
+  "text": "Cobras con Yape, con efectivo, o con los dos. Y el vuelto te lo calcula."
+ },
+ {
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0,
+  "id": "beauty04",
+  "text": "La comisión de cada estilista sale sola. Sin cuaderno y sin discusiones."
+ },
+ {
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0,
+  "id": "beauty05",
+  "text": "Guardas el antes y el después de cada trabajo, y lo muestras en tu página."
+ },
+ {
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0,
+  "id": "beauty06",
+  "text": "Y a fin de mes sabes cuánto vendiste, y cuánto te quedó."
+ },
+ {
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0,
+  "id": "beauty07",
+  "text": "Pruébalo siete días gratis. Si te gusta, los planes empiezan en treinta y nueve soles con noventa al mes."
+ },
+ {
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0,
+  "id": "beauty08",
+  "text": "Escríbeme por WhatsApp y te paso la demostración."
  }
 ]
