@@ -214,5 +214,77 @@
   "rate": 1.0,
   "id": "beauty08",
   "text": "Escríbeme por WhatsApp y te paso la demostración."
+ },
+ {
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0,
+  "id": "taller07u",
+  "text": "Pruébalo gratis siete días. Después pagas una sola vez: el plan Básico, cuarenta y nueve soles con noventa."
+ },
+ {
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0,
+  "id": "beauty07u",
+  "text": "Pruébalo siete días gratis. Si te gusta, pagas una sola vez, desde treinta y nueve soles con noventa."
+ },
+ {
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0,
+  "id": "psiseg00",
+  "text": "Lo que le cuentan sus pacientes es delicado. Por eso se queda solo en su computadora."
+ },
+ {
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0,
+  "id": "psiseg01",
+  "text": "No se sube a ninguna nube. Ni nosotros podemos verlo."
+ },
+ {
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0,
+  "id": "psiseg02",
+  "text": "Si se va el internet, usted sigue igual: registra, aplica pruebas y hace sus informes."
+ },
+ {
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0,
+  "id": "psiseg03",
+  "text": "Póngale una clave y todo queda cifrado. Sin esa clave, nadie lo abre."
+ },
+ {
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0,
+  "id": "psiseg04",
+  "text": "Descargue su copia cada semana. Si un día falla la computadora, ahí está su respaldo."
+ },
+ {
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0,
+  "id": "psiseg05",
+  "text": "El internet solo lo necesita para activarlo, para enviar por WhatsApp y para recibir mejoras."
+ },
+ {
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0,
+  "id": "psiseg06",
+  "text": "Su consultorio, en sus manos."
  }
 ]
