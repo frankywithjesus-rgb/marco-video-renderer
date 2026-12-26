@@ -70,5 +70,77 @@
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
+ },
+ {
+  "id": "taller00",
+  "text": "¿Cuántas veces buscas en el cuaderno qué le hiciste a ese carro?",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "taller01",
+  "text": "Con Taller PRO tres sesenta escribes la placa, y aparece toda su historia: reparaciones, repuestos, kilometraje y pagos.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "taller02",
+  "text": "Recibes el vehículo marcando los golpes en un dibujo. Así nadie te reclama después.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "taller03",
+  "text": "El cliente aprueba la cotización desde su celular, y la orden avanza sola.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "taller04",
+  "text": "En el tablero ves en qué etapa va cada vehículo: cuál espera respuesta, cuál está en reparación, y cuál falta entregar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "taller05",
+  "text": "Los repuestos se descuentan solos, y te avisa qué pedir antes de quedarte sin nada.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "taller06",
+  "text": "Y al final del mes sabes cuánto vendiste, y cuánto te quedó.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "taller07",
+  "text": "Pruébalo gratis siete días. Después, el plan Básico cuesta cuarenta y nueve soles con noventa al mes.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "taller08",
+  "text": "Escríbeme por WhatsApp y te paso la demostración para que la pruebes.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
  }
 ]
