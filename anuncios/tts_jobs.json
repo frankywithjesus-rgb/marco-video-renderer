@@ -1,11 +1,11 @@
 [
-{"id":"terapia00","text":"¿Todavía llevas las citas y las fichas de tus pacientes en cuadernos?","voice":"es-US-Neural2-B","lang":"es-US","edge":"es-PE-AlexNeural","rate":1.0},
-{"id":"terapia01","text":"Aquí ves las citas de hoy, tus pacientes por área, y cuánto ha ingresado este mes.","voice":"es-US-Neural2-B","lang":"es-US","edge":"es-PE-AlexNeural","rate":1.0},
-{"id":"terapia02","text":"La agenda te muestra a cada profesional, y no deja que dos citas se crucen.","voice":"es-US-Neural2-B","lang":"es-US","edge":"es-PE-AlexNeural","rate":1.0},
-{"id":"terapia03","text":"Escribes la sesión en minutos: marcas el objetivo, el nivel, y la actividad que usaste.","voice":"es-US-Neural2-B","lang":"es-US","edge":"es-PE-AlexNeural","rate":1.0},
-{"id":"terapia04","text":"Y el informe se arma con lo que ya registraste. Tú lo revisas, lo apruebas, y sale en PDF.","voice":"es-US-Neural2-B","lang":"es-US","edge":"es-PE-AlexNeural","rate":1.0},
-{"id":"terapia05","text":"La mamá confirma la cita y ve la tarea para la casa, desde su celular.","voice":"es-US-Neural2-B","lang":"es-US","edge":"es-PE-AlexNeural","rate":1.0},
-{"id":"terapia06","text":"Vendes paquetes de sesiones, y se descuentan solos. Sabes a quién le quedan pocas, y quién te debe.","voice":"es-US-Neural2-B","lang":"es-US","edge":"es-PE-AlexNeural","rate":1.0},
-{"id":"terapia07","text":"Terapia Pro Trescientos Sesenta. Para psicología, lenguaje, terapia ocupacional, y más. Con portal para la familia. Y funciona aunque se vaya el internet. Todo por veinticinco soles. Un solo pago.","voice":"es-US-Neural2-B","lang":"es-US","edge":"es-PE-AlexNeural","rate":1.0},
-{"id":"terapia08","text":"Escríbeme por WhatsApp, y te paso la demostración para que la pruebes.","voice":"es-US-Neural2-B","lang":"es-US","edge":"es-PE-AlexNeural","rate":1.0}
+{"id":"clinica00","text":"¿En tu clínica, la cita está en un cuaderno, la historia en otro, y la caja en un Excel?","voice":"es-US-Neural2-B","lang":"es-US","edge":"es-PE-AlexNeural","rate":1.0},
+{"id":"clinica01","text":"Aquí ves las citas de hoy, las consultas por especialidad, y cuánto ha ingresado este mes.","voice":"es-US-Neural2-B","lang":"es-US","edge":"es-PE-AlexNeural","rate":1.0},
+{"id":"clinica02","text":"El médico abre la consulta con la ficha de su especialidad. Diagnóstico, exámenes y receta, en una sola pantalla.","voice":"es-US-Neural2-B","lang":"es-US","edge":"es-PE-AlexNeural","rate":1.0},
+{"id":"clinica03","text":"El laboratorio recibe la orden y escribe el resultado. Lo que sale de tu rango, se marca solo.","voice":"es-US-Neural2-B","lang":"es-US","edge":"es-PE-AlexNeural","rate":1.0},
+{"id":"clinica04","text":"Las radiografías se abren ahí mismo, con zoom y medidas.","voice":"es-US-Neural2-B","lang":"es-US","edge":"es-PE-AlexNeural","rate":1.0},
+{"id":"clinica05","text":"El paciente confirma su cita, y ve sus resultados desde su celular.","voice":"es-US-Neural2-B","lang":"es-US","edge":"es-PE-AlexNeural","rate":1.0},
+{"id":"clinica06","text":"La farmacia descuenta por lotes. Las camas se ven en un mapa. Y cada cobro llega solo a la contabilidad.","voice":"es-US-Neural2-B","lang":"es-US","edge":"es-PE-AlexNeural","rate":1.0},
+{"id":"clinica07","text":"Clínica Pro Trescientos Sesenta. Once especialidades. Laboratorio, farmacia y hospitalización. Y sigue funcionando aunque se vaya el internet. Todo por veinticinco soles. Un solo pago.","voice":"es-US-Neural2-B","lang":"es-US","edge":"es-PE-AlexNeural","rate":1.0},
+{"id":"clinica08","text":"Escríbeme por WhatsApp, y te paso la demostración para que la pruebes.","voice":"es-US-Neural2-B","lang":"es-US","edge":"es-PE-AlexNeural","rate":1.0}
 ]
