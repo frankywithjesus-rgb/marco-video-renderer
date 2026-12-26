@@ -1,11 +1,74 @@
 [
-{"id":"clinica00","text":"¿En tu clínica, la cita está en un cuaderno, la historia en otro, y la caja en un Excel?","voice":"es-US-Neural2-B","lang":"es-US","edge":"es-PE-AlexNeural","rate":1.0},
-{"id":"clinica01","text":"Aquí ves las citas de hoy, las consultas por especialidad, y cuánto ha ingresado este mes.","voice":"es-US-Neural2-B","lang":"es-US","edge":"es-PE-AlexNeural","rate":1.0},
-{"id":"clinica02","text":"El médico abre la consulta con la ficha de su especialidad. Diagnóstico, exámenes y receta, en una sola pantalla.","voice":"es-US-Neural2-B","lang":"es-US","edge":"es-PE-AlexNeural","rate":1.0},
-{"id":"clinica03","text":"El laboratorio recibe la orden y escribe el resultado. Lo que sale de tu rango, se marca solo.","voice":"es-US-Neural2-B","lang":"es-US","edge":"es-PE-AlexNeural","rate":1.0},
-{"id":"clinica04","text":"Las radiografías se abren ahí mismo, con zoom y medidas.","voice":"es-US-Neural2-B","lang":"es-US","edge":"es-PE-AlexNeural","rate":1.0},
-{"id":"clinica05","text":"El paciente confirma su cita, y ve sus resultados desde su celular.","voice":"es-US-Neural2-B","lang":"es-US","edge":"es-PE-AlexNeural","rate":1.0},
-{"id":"clinica06","text":"La farmacia descuenta por lotes. Las camas se ven en un mapa. Y cada cobro llega solo a la contabilidad.","voice":"es-US-Neural2-B","lang":"es-US","edge":"es-PE-AlexNeural","rate":1.0},
-{"id":"clinica07","text":"Clínica Pro Trescientos Sesenta. Once especialidades. Laboratorio, farmacia y hospitalización. Y sigue funcionando aunque se vaya el internet. Todo por veinticinco soles. Un solo pago.","voice":"es-US-Neural2-B","lang":"es-US","edge":"es-PE-AlexNeural","rate":1.0},
-{"id":"clinica08","text":"Escríbeme por WhatsApp, y te paso la demostración para que la pruebes.","voice":"es-US-Neural2-B","lang":"es-US","edge":"es-PE-AlexNeural","rate":1.0}
+ {
+  "id": "ssoma00",
+  "text": "¿La seguridad de tu obra anda entre Excel, cuadernos y fotos de WhatsApp?",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "ssoma01",
+  "text": "Con Essoma PRO tres sesenta ves todo en una pantalla: tus riesgos, los accidentes y lo que ya venció.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "ssoma02",
+  "text": "Armas tu matriz ípérc con tus peligros y tus controles, y el nivel de riesgo sale solo, antes y después.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "ssoma03",
+  "text": "En campo inspeccionas desde el celular. Si algo no cumple, tomas la foto y creas la acción ahí mismo.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "ssoma04",
+  "text": "Y cualquiera puede reportar un peligro escaneando un código. Sin usuario y sin contraseña.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "ssoma05",
+  "text": "En los permisos de trabajo te avisa si a alguien le falta un curso. Y lo firma quien autoriza, no el sistema.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "ssoma06",
+  "text": "También llevas la entrega de e pe pe con firma, las capacitaciones, los contratistas y tus índices de accidentabilidad.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "ssoma07",
+  "text": "Sirve para varias empresas, funciona aunque no haya señal, y cuesta veinticinco soles. Un solo pago.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "ssoma08",
+  "text": "Escríbeme por WhatsApp y te paso la demostración para que la pruebes.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ }
 ]
