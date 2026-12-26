@@ -25,3 +25,12 @@ beauty05 edge es-PE-AlexNeural
 beauty06 edge es-PE-AlexNeural
 beauty07 edge es-PE-AlexNeural
 beauty08 edge es-PE-AlexNeural
+taller07u edge es-PE-AlexNeural
+beauty07u edge es-PE-AlexNeural
+psiseg00 edge es-PE-AlexNeural
+psiseg01 edge es-PE-AlexNeural
+psiseg02 edge es-PE-AlexNeural
+psiseg03 edge es-PE-AlexNeural
+psiseg04 edge es-PE-AlexNeural
+psiseg05 edge es-PE-AlexNeural
+psiseg06 edge es-PE-AlexNeural
