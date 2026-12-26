@@ -1,70 +1,70 @@
 [
  {
-  "id": "ssoma00",
-  "text": "¿La seguridad de tu obra anda entre Excel, cuadernos y fotos de WhatsApp?",
+  "id": "docente00",
+  "text": "¿Otro domingo sumando notas y pasando asistencias en Excel?",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "ssoma01",
-  "text": "Con Essoma PRO tres sesenta ves todo en una pantalla: tus riesgos, los accidentes y lo que ya venció.",
+  "id": "docente01",
+  "text": "Con Docente PRO tres sesenta tienes todos tus cursos en una pantalla: tus clases, lo que falta calificar y quién necesita ayuda.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "ssoma02",
-  "text": "Armas tu matriz ípérc con tus peligros y tus controles, y el nivel de riesgo sale solo, antes y después.",
+  "id": "docente02",
+  "text": "Pones las notas como en Excel, y el promedio, con sus pesos, sale solo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "ssoma03",
-  "text": "En campo inspeccionas desde el celular. Si algo no cumple, tomas la foto y creas la acción ahí mismo.",
+  "id": "docente03",
+  "text": "En el aula tomas lista desde el celular. Marcas a todos presentes, y cambias solo a quien faltó.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "ssoma04",
-  "text": "Y cualquiera puede reportar un peligro escaneando un código. Sin usuario y sin contraseña.",
+  "id": "docente04",
+  "text": "Calificas con rúbrica tocando un nivel en cada criterio, y el puntaje se calcula solo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "ssoma05",
-  "text": "En los permisos de trabajo te avisa si a alguien le falta un curso. Y lo firma quien autoriza, no el sistema.",
+  "id": "docente05",
+  "text": "Te avisa qué estudiante necesita ayuda, y cuánto tiene que sacar para aprobar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "ssoma06",
-  "text": "También llevas la entrega de e pe pe con firma, las capacitaciones, los contratistas y tus índices de accidentabilidad.",
+  "id": "docente06",
+  "text": "Y el asistente te prepara el plan de clase, la rúbrica, o las preguntas del examen.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "ssoma07",
-  "text": "Sirve para varias empresas, funciona aunque no haya señal, y cuesta veinticinco soles. Un solo pago.",
+  "id": "docente07",
+  "text": "Empiezas gratis, con un curso. Y si enseñas varios, el plan Pro cuesta veinticinco soles. Un solo pago.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "ssoma08",
+  "id": "docente08",
   "text": "Escríbeme por WhatsApp y te paso la demostración para que la pruebes.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
