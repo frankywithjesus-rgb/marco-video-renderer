@@ -7,3 +7,12 @@ docente05 edge es-PE-AlexNeural
 docente06 edge es-PE-AlexNeural
 docente07 edge es-PE-AlexNeural
 docente08 edge es-PE-AlexNeural
+taller00 edge es-PE-AlexNeural
+taller01 edge es-PE-AlexNeural
+taller02 edge es-PE-AlexNeural
+taller03 edge es-PE-AlexNeural
+taller04 edge es-PE-AlexNeural
+taller05 edge es-PE-AlexNeural
+taller06 edge es-PE-AlexNeural
+taller07 edge es-PE-AlexNeural
+taller08 edge es-PE-AlexNeural
