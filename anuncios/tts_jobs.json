@@ -1,1023 +1,143 @@
 [
  {
-  "id": "utienda00",
-  "text": "Así se usa Tienda PRO tres sesenta. Primero la preparas. Luego vendes y cobras. Y al final ves tu stock, tus compras y tu ganancia.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utienda01",
-  "text": "Abre tu enlace y toca Crear mi tienda. Elige qué vendes, ponle nombre, y crea tu PIN. Con ese PIN entras y autorizas.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utienda02",
-  "text": "En Más, entra a Productos y toca Nuevo producto. Escribe el nombre, lo que te costó, a cuánto lo vendes y cuántos tienes. Guarda, y ya se puede vender.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utienda03",
-  "text": "Si ya tienes tu lista en Excel, toca Traer de Excel y elige tu archivo. El sistema reconoce las columnas solo. Y en Etiquetas imprimes tus códigos de barras.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utienda04",
-  "text": "En Usuarios, agrega a cada persona. Le pones su propio PIN y su rol. El cajero vende y cobra, pero no ve tus ganancias.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utienda05",
-  "text": "Para vender, toca los productos o pasa el lector de códigos. También lees con la cámara. Abajo ves cuánto va, y tocas Ver venta.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utienda06",
-  "text": "Toca Cobrar. En efectivo, escribe con cuánto te paga y te dice el vuelto. Para Yape o Plin, primero confirma el abono en tu app. Y listo: sale el ticket.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utienda07",
-  "text": "En Ventas encuentras cualquier venta. Ábrela para reimprimir el ticket, mandarlo por WhatsApp o registrar una devolución.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utienda08",
-  "text": "¿Te deben? En Cuentas por cobrar ves quién, cuánto y desde cuándo. Toca Abonar cuando te paguen, y registra el monto. Por cliente, le mandas el recordatorio ya escrito.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utienda09",
-  "text": "En Tienda online llegan los pedidos de tus clientes. Toca Aceptar, y recién ahí se aparta el stock. Cuando lo tengas, toca Está listo. En Mi tienda está tu enlace y tu código cu erre, para que lo compartas.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utienda10",
-  "text": "En Promociones eliges el tipo: un porcentaje, dos por uno o precio por cantidad. Pones a qué se aplica y hasta cuándo. En caja se descuenta solo.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utienda11",
-  "text": "Con cada venta, el stock baja solo. Si entra mercadería, toca Entrada. Si algo se malogra, Salida. En Vencimientos ves qué lote vence primero.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utienda12",
-  "text": "En Compras, mira Qué comprar. Lo calcula con lo que vendes cada día. Toca Armar compra y el pedido sale listo. Cuando llegue, lo recibes y sube tu stock.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utienda13",
-  "text": "En Cuentas por pagar ves a quién le debes y qué día vence. Toca Pagar y queda registrado.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utienda14",
-  "text": "En Clientes ves quién compra seguido y quién ya no viene. Toca Por recuperar, y escríbeles por WhatsApp.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utienda15",
-  "text": "Al terminar el día, entra a Caja y toca Cerrar caja. Cuenta tu efectivo y escríbelo. Te dice si falta o sobra.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utienda16",
-  "text": "En Reportes ves cuánto vendiste, cuánto te costó y qué te quedó. Lo bajas en Excel o en PDF.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utienda17",
-  "text": "Y una vez por semana, en Configuración, Copias e instalación, toca Descargar copia. Guárdala en tu Drive. Ahí mismo lo instalas, y abre aunque no haya internet.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utienda18",
-  "text": "Empieza hoy mismo. Carga primero lo que más vendes; lo demás lo completas después. Si algo no te sale, escríbenos por WhatsApp.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uterapia00",
-  "text": "Así se usa Terapia PRO tres sesenta. Primero preparas tu centro. Luego atiendes y registras cada sesión. Y al final llevas a la familia, los pagos y tus resultados.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uterapia01",
-  "text": "Abre tu enlace y toca Crear mi centro. Marca qué áreas atiendes, ponle nombre, y crea tu PIN. Con ese PIN entras y firmas.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uterapia02",
-  "text": "En Equipo profesional, agrega a cada persona. Marca su especialidad y ponle su propio PIN. Cada profesional ve lo clínico de sus pacientes.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uterapia03",
-  "text": "En Pacientes, toca Nuevo paciente. Pones sus datos y su fecha de nacimiento. Si es menor de edad, te pide los datos de su apoderado.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uterapia04",
-  "text": "En Agenda, toca Nueva cita. Elige al paciente y una de las horas libres. Si ya están ocupados, no deja guardar. Y repites la cita cada semana, si quieres.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uterapia05",
-  "text": "Con Recordar, avisas a quienes no han confirmado. El mensaje sale escrito, y tú marcas quién confirmó.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uterapia06",
-  "text": "En Evaluaciones anotas cómo llega tu paciente. Tú escribes los resultados de las pruebas que aplicas. Con Comparar ves su avance entre fechas.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uterapia07",
-  "text": "En Planes de tratamiento, toca Nuevo plan. Elige al paciente y sus objetivos: hay sugeridos por área, o escribes los tuyos.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uterapia08",
-  "text": "En Sesiones, toca Escribir sesión. Elige al paciente: salen sus objetivos. Marca en qué nivel quedó cada uno, cómo participó, y toca Finalizar.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uterapia09",
-  "text": "En Áreas especializadas, cada terapia tiene su propia ficha: psicología, lenguaje, ocupacional, aprendizaje y más.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uterapia10",
-  "text": "En Informes, toca Nuevo informe. Elige al paciente y el periodo. El sistema junta lo que registraste; las conclusiones las escribes tú. Lo apruebas con tu PIN, y sale en PDF.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uterapia11",
-  "text": "En Biblioteca tienes actividades para cada área, con su objetivo, sus materiales y los pasos. También creas las tuyas.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uterapia12",
-  "text": "En Familia ves quién autorizó y quién falta. Anotas lo que hablaste y puedes abrirle un portal, para que vea sus citas y lo que tú compartas.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uterapia13",
-  "text": "En Pagos, toca Vender paquete. Elige al paciente, cuántas sesiones y si paga en cuotas. Con cada asistencia se descuenta una sola.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uterapia14",
-  "text": "En Por cobrar ves quién debe y desde cuándo. Toca Registrar pago, y sale su recibo.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uterapia15",
-  "text": "En Reportes ves asistencia, objetivos logrados e ingresos. Lo bajas en Excel o en PDF.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uterapia16",
-  "text": "Una vez por semana, en Configuración, Copias e instalación, toca Descargar copia. Guárdala en un lugar seguro: son datos de tus pacientes.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uterapia17",
-  "text": "Empieza hoy mismo. Registra a tu próximo paciente; lo demás lo completas después. Si algo no te sale, escríbenos por WhatsApp.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uclinica00",
-  "text": "Así se usa Clínica PRO tres sesenta. Primero preparas tu clínica. Luego atiendes: citas, consulta, exámenes y farmacia. Y al final cobras y ves tus resultados.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uclinica01",
-  "text": "Abre tu enlace y toca Crear mi clínica. Marca tus especialidades, ponle nombre, y crea tu PIN. Cada especialidad ya trae su ficha.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uclinica02",
-  "text": "En Personal médico, agrega a cada persona: médicos, enfermería, laboratorio, caja. Cada uno con su PIN. Y tú decides qué puede ver.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uclinica03",
-  "text": "En Pacientes, toca Nuevo paciente. Pones sus datos y su documento. Si ya existe, te avisa, para no tener dos historias.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uclinica04",
-  "text": "En Agenda, toca Nueva cita. Elige paciente, médico y hora. Si ya están ocupados, no deja guardar. Y si no hay hora, va a la lista de espera.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uclinica05",
-  "text": "En Consultas ves a todos los de hoy. Recepción toca Llegó y confirma quién es. El paciente pasa a la sala.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uclinica06",
-  "text": "Enfermería toca Tomar signos: presión, pulso, temperatura. El médico ya los ve al abrir la consulta.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uclinica07",
-  "text": "El médico atiende con la ficha de su especialidad: motivo, examen, diagnóstico y receta. Firma con su PIN y queda en la historia clínica.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uclinica08",
-  "text": "Las órdenes del médico llegan solas a Laboratorio. Abres una, registras la muestra, y cuando el resultado se valida, el médico lo ve.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uclinica09",
-  "text": "En Imágenes pasa lo mismo: subes el estudio, escribes el informe y se entrega al paciente.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uclinica10",
-  "text": "La receta llega sola a Farmacia. La abres y entregas. Sale primero el lote que vence antes, y el stock baja solo.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uclinica11",
-  "text": "En Hospitalización ves el mapa de camas: cuáles están libres, cuáles ocupadas y cuáles en limpieza.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uclinica12",
-  "text": "En Facturación, toca Cobrar y elige al paciente. Sale todo lo que debe: consulta, exámenes, farmacia. Eliges cómo paga, y listo.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uclinica13",
-  "text": "Si atiendes con seguros, en Seguros y convenios juntas las atenciones y armas la liquidación. Sabes cuánto te deben y desde cuándo.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uclinica14",
-  "text": "En Inventario ves lo que está por acabarse. En Vencimientos, qué lote vence primero, para usarlo antes.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uclinica15",
-  "text": "En Finanzas ves cuánto tienes, cuánto te deben y qué especialidad te deja más.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uclinica16",
-  "text": "En Reportes bajas lo que necesites en Excel o en PDF. Y una vez por semana, en Configuración, Copias e instalación, descargas tu respaldo.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uclinica17",
-  "text": "Empieza hoy mismo. Registra a tu próximo paciente; lo demás lo completas después. Si algo no te sale, escríbenos por WhatsApp.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
   "id": "ussoma00",
-  "text": "Así se usa Soma PRO tres sesenta. Primero registras tu empresa y tus riesgos. Luego trabajas en campo, desde el celular. Y al final tienes tus documentos y reportes en orden.",
+  "text": "Así se usa Essoma PRO tres sesenta. Primero registras tu empresa y tus riesgos. Luego trabajas en campo, desde el celular. Y al final tienes tus documentos y reportes en orden.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "ussoma01",
-  "text": "Abre tu enlace y toca Registrar mi empresa. Elige a qué se dedica, pon la razón social y tu primera sede u obra. Te propone áreas y requisitos según tu sector.",
+  "id": "upsico00",
+  "text": "Así se usa Psychometric PRO tres sesenta. Primero pone sus datos y su clave. Luego aplica las pruebas. Y al final arma su informe y guarda su respaldo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "ussoma02",
-  "text": "En Trabajadores, toca Cargar Excel y súbelos todos juntos. O registra uno: sus datos, su puesto y su sede.",
+  "id": "upsico01",
+  "text": "En Configuración, escriba su nombre, su número de colegiatura y suba su logo. Con eso sale el encabezado de sus informes.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "ussoma03",
-  "text": "En Íperc ves todos tus riesgos en un mapa de calor. Abre una matriz y mira cada peligro, con su riesgo inicial y el que queda. Con Nueva versión guardas el historial.",
+  "id": "upsico02",
+  "text": "En Seguridad y privacidad, toque Poner clave. Todo queda cifrado en su equipo. No se sube a ninguna nube: sus pacientes solo los ve usted.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "ussoma04",
-  "text": "En Mapa de riesgos pones tu plano, con zonas, señales, extintores y rutas de evacuación. Lo imprimes y lo pegas en obra.",
+  "id": "upsico03",
+  "text": "En Pacientes, toque Nuevo paciente. Ponga su nombre, su fecha de nacimiento y por qué viene. Toque Registrar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "ussoma05",
-  "text": "Toca Inspeccionar ahora y elige la lista. En cada punto marcas si cumple o no cumple, le agregas foto y al final firmas y cierras.",
+  "id": "upsico04",
+  "text": "En Documentos, toque Crear documento. Elija a la persona y el consentimiento informado. Sale listo para firmar. También hay constancias y derivaciones.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "ussoma06",
-  "text": "Lo que no cumple se vuelve una acción correctiva: quién la hace y hasta cuándo. Aquí ves las abiertas y las vencidas.",
+  "id": "upsico05",
+  "text": "En Agenda, toque Nueva cita. Elija al paciente y una hora libre. Toque Agendar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "ussoma07",
-  "text": "¿Pasó algo? Toca Registrar evento: accidente, incidente o condición insegura. Y con el código cu erre pegado en la obra, cualquiera avisa desde su celular, sin usuario.",
+  "id": "upsico06",
+  "text": "En el Banco tiene pruebas de uso libre, por tema: ansiedad, ánimo, personalidad, laboral, forense. En Ficha técnica ve para quién es, cómo se califica y su licencia.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "ussoma08",
-  "text": "Para trabajos de alto riesgo, toca Nuevo permiso. Elige cuál: altura, caliente, espacio confinado. Llenas la verificación y se autoriza con PIN.",
+  "id": "upsico07",
+  "text": "En Evaluaciones, toque Aplicar prueba. Elija a la persona y la prueba. Se la envía por WhatsApp, o la responde ahí mismo, en su consultorio.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "ussoma09",
-  "text": "En e pe pe ves a quién le toca cambio. Toca Reponer, el trabajador firma en la pantalla y queda su constancia.",
+  "id": "upsico08",
+  "text": "La persona acepta y toca Empezar. Contesta una pregunta a la vez, desde cualquier celular. No necesita usuario ni contraseña.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "ussoma10",
-  "text": "En Capacitaciones, programa la charla. Los asistentes firman con un código cu erre. Y en Pendientes por persona ves a quién le falta.",
+  "id": "upsico09",
+  "text": "Si la envió por WhatsApp, la persona le devuelve un enlace. Lo pega en Recibir respuestas, y el puntaje se calcula solo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "ussoma11",
-  "text": "En Contratistas ves qué documentos les faltan antes de dejarlos entrar. Las habilitadas y las observadas, a la vista.",
+  "id": "upsico10",
+  "text": "Trabaja por área: clínica, educativa, organizacional y forense. Cada una con sus entrevistas y sus pruebas sugeridas.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "ussoma12",
-  "text": "En Salud ocupacional ves quién está apto y a quién se le vence. Lo médico queda solo para el profesional de salud.",
+  "id": "upsico11",
+  "text": "Entre a la ficha del paciente y toque Evolución. Ve cómo cambió cada puntaje, de una fecha a otra.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "ussoma13",
-  "text": "En Emergencias tienes tu plan por sede, tus brigadas, tus extintores con su vencimiento y tus simulacros.",
+  "id": "upsico12",
+  "text": "En Informes, toque Crear informe. Elija a la persona y el tipo. El sistema trae los resultados y los antecedentes. La conclusión la escribe usted. Luego lo aprueba.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "ussoma14",
-  "text": "En Plan anual ves cada actividad, mes a mes, y cuánto llevas avanzado. También el comité, con sus actas y acuerdos.",
+  "id": "upsico13",
+  "text": "Con Vista previa lo revisa completo. Y toque Descargar PDF: sale con su logo y su colegiatura.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "ussoma15",
-  "text": "En Documentos ves lo que debes tener: lo vigente, lo que vence y lo que falta. Desde ahí mismo lo subes.",
+  "id": "upsico14",
+  "text": "En Indicadores ve cuántas personas atendió, cuántas pruebas aplicó y cuántos informes entregó.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "ussoma16",
-  "text": "En Reportes tienes frecuencia, severidad y avance. Lo bajas en Excel o en PDF. Y una vez por semana, en Configuración, Copias, descargas tu respaldo.",
+  "id": "upsico15",
+  "text": "Muy importante: cada semana, en Copias de seguridad, toque Descargar copia cifrada y guárdela en un lugar privado. Si falla su equipo, ahí está todo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "ussoma17",
-  "text": "Empieza hoy mismo. Carga a tus trabajadores y haz tu primera inspección. Si algo no te sale, escríbenos por WhatsApp.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "udocente00",
-  "text": "Así se usa Docente PRO tres sesenta. Primero creas tus cursos. Luego tomas lista y pones notas. Y al cierre, das seguimiento y descargas tus reportes.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "udocente01",
-  "text": "Abre tu enlace y toca Crear cuenta. Pones tu nombre, tu correo y una contraseña. Empiezas gratis, sin tarjeta.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "udocente02",
-  "text": "Entra a Cursos y toca Nuevo curso. Escribe el nombre y la sección. Con tu horario, el sistema te abre la lista del día.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "udocente03",
-  "text": "En Mis estudiantes, toca Agregar. Los escribes uno por uno, o pegas toda tu lista de una vez. Con el plan Pro también los traes desde Excel.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "udocente04",
-  "text": "En Planificación ves tu semana. Toca Nueva sesión, escribe el tema y tus actividades de inicio, desarrollo y cierre. Viene con el plan Pro.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "udocente05",
-  "text": "En Asistencia, toca Todos presentes. Luego cambia solo a quien faltó o llegó tarde. Se guarda solo, aunque no haya internet.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "udocente06",
-  "text": "En Por estudiante ves quién está bajando del mínimo. Y en Por fecha, cómo vino el aula cada día. Todo se exporta en Excel o PDF.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "udocente07",
-  "text": "En Evaluaciones, toca Nueva evaluación. Elige el tipo, ponle nombre y cuánto pesa. Si los pesos no suman cien, te avisa.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "udocente08",
-  "text": "Con las rúbricas marcas el nivel de cada criterio y el puntaje sale solo. Hay modelos listos para exposiciones, ensayos y proyectos. Vienen con el plan Pro.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "udocente09",
-  "text": "En Notas, toca la casilla y escribe. El promedio se calcula solo, con tus pesos. Si una nota está bajo el mínimo, sale en rojo.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "udocente10",
-  "text": "En el Banco guardas tus preguntas y armas cuestionarios para imprimir, con su hoja de respuestas. Está en el plan Premium.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "udocente11",
-  "text": "En Seguimiento ves quién necesita atención, y por qué. Toca su nombre y mira su avance, sus notas y sus faltas.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "udocente12",
-  "text": "En Comunicaciones, elige a quiénes: a los que están en alerta, por ejemplo. El mensaje sale con los datos de cada uno, y lo mandas por WhatsApp o por correo.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "udocente13",
-  "text": "En Reportes tienes el rendimiento del curso, los promedios y el ranking. Lo bajas en Excel o en PDF. El módulo completo viene con el plan Pro.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "udocente14",
-  "text": "Con el plan Premium tienes un asistente. Le pides un plan de clase, una rúbrica o preguntas de examen. Escribes el tema, y te lo prepara. Tú lo revisas.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "udocente15",
-  "text": "Tus datos están en tu cuenta. Y si quieres un respaldo, en Copias y datos toca Descargar copia.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "udocente16",
-  "text": "Empieza gratis. Crea tu primer curso, con hasta treinta estudiantes. Si algo no te sale, escríbenos por WhatsApp.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utaller00",
-  "text": "Así se usa Taller PRO tres sesenta. Primero preparas tu taller. Luego recibes, cotizas y entregas. Y al final ves tu caja, tus comisiones y tu ganancia.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utaller01",
-  "text": "Abre tu enlace y toca Registrar mi taller. Elige qué tipo de taller tienes, ponle nombre, y crea tu PIN. Ya viene con servicios y repuestos para empezar.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utaller02",
-  "text": "En Servicios ya tienes una lista. Toca Nuevo servicio para agregar los tuyos, con tu precio, y cada cuánto se repite. O cárgalos todos desde Excel.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utaller03",
-  "text": "En Más, entra a Repuestos y toca Nuevo repuesto. Pon el nombre, tu costo, tu precio y cuántos tienes hoy.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utaller04",
-  "text": "En Configuración, Usuarios, agrega a tus técnicos y a recepción. Cada uno entra con su PIN. Y tú decides si el técnico ve los precios.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utaller05",
-  "text": "Llega un cliente. Toca Nueva orden y escribe la placa. Si ya vino antes, salen sus datos. Marca por qué viene, pon el kilometraje y toca Continuar.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utaller06",
-  "text": "Marca los golpes que ya traía, qué dejó dentro y toma fotos. Así nadie reclama después. Al terminar, se crea la orden.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utaller07",
-  "text": "Abre la orden desde el tablero. Escribe qué encontraste y toca Terminar diagnóstico. Arriba ves en qué paso va.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utaller08",
-  "text": "En Cotizaciones, toca Nueva cotización. Elige el vehículo, agrega servicios y repuestos, y el total sale solo, con su IGV. Toca Guardar y enviar.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utaller09",
-  "text": "Tu cliente recibe el enlace por WhatsApp, ve el detalle y toca Aprobar. La orden avanza sola.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utaller10",
-  "text": "En Vehículos escribe una placa y ves todo lo que se le hizo: reparaciones, repuestos, kilometraje y pagos.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utaller11",
-  "text": "En Mantenimientos ves a quién ya le toca. Toca Recordar: el mensaje sale escrito y se lo mandas por WhatsApp.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utaller12",
-  "text": "Lo que usas en cada orden baja solo. En Qué pedir, el sistema te dice qué comprar y cuánto. Toca Crear pedidos.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utaller13",
-  "text": "En Caja cobras tus órdenes. Y si alguien solo compra un repuesto, toca Nueva venta. Búscalo, agrégalo y toca Cobrar.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utaller14",
-  "text": "En Técnicos ves en qué está cada uno y cuánto se ganó. Toca Pagar, y queda registrado.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utaller15",
-  "text": "Al terminar, toca Cerrar caja. Escribe lo que hay en efectivo, en Yape y en tarjeta. Te dice si falta o sobra.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utaller16",
-  "text": "En Reportes ves cuánto vendiste y cuánto te quedó. Lo bajas en Excel o en PDF.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utaller17",
-  "text": "Una vez por semana, en Configuración, Copias, toca Descargar copia y guárdala en tu Drive.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utaller18",
-  "text": "Empieza hoy mismo. Recibe tu próximo vehículo con el sistema; lo demás lo completas después. Si algo no te sale, escríbenos por WhatsApp.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ubeauty00",
-  "text": "Así se usa Beauty and Barber PRO tres sesenta. Primero preparas tu negocio. Luego das citas y cobras. Y al final ves tus comisiones, tus clientes y tu ganancia.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ubeauty01",
-  "text": "Abre tu enlace y toca Registrar mi negocio. Elige qué tipo de negocio tienes, ponle nombre, y crea tu PIN. Ya viene con servicios y productos para empezar.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ubeauty02",
-  "text": "En Servicios, toca Nuevo servicio. Pon el nombre, tu precio, cuánto dura y en cuántos días debería volver.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ubeauty03",
-  "text": "En Equipo, agrega a cada persona, con su PIN. Le pones su función y qué porcentaje gana. Cada uno ve solo lo que tú decides.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ubeauty04",
-  "text": "En Agenda, toca Nueva cita. Elige al cliente, el servicio y la hora libre. Si esa hora ya está tomada, no te deja cruzarla.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ubeauty05",
-  "text": "En Mi enlace tienes tu página de reservas. La mandas por WhatsApp o la pones en tu Instagram, o imprimes tu código cu erre.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ubeauty06",
-  "text": "Tu cliente entra desde su celular, elige el servicio, con quién y a qué hora. La cita entra sola a tu agenda.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ubeauty07",
-  "text": "Con Recordar, avisas a todos los de hoy y mañana. El mensaje ya sale escrito. Solo lo mandas.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ubeauty08",
-  "text": "En Ventas y caja ves las citas por cobrar. Tócala y elige cómo te paga: efectivo, Yape o los dos. El vuelto te lo calcula.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ubeauty09",
-  "text": "¿Se lleva una cera o un aceite? Toca Nueva venta, agrega el producto y cobra. El stock baja solo.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ubeauty10",
-  "text": "La comisión de cada persona se calcula sola. Toca Pagar comisiones y ves de dónde sale cada sol. Al pagar, queda registrado.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ubeauty11",
-  "text": "En Clientes, toca Por volver: son los que ya cumplieron su plazo. Toca Invitar, y el mensaje sale escrito.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ubeauty12",
-  "text": "Vende paquetes: tu cliente paga hoy y usa sus sesiones cuando quiera. O una membresía al mes, con su descuento y sus puntos.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ubeauty13",
-  "text": "En Galería guardas el antes y el después. Solo salen en tu página las fotos que tu cliente autorizó.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ubeauty14",
-  "text": "Lo que vendes y lo que usas en cada servicio baja solo. En Qué pedir ves qué comprar y cuánto.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ubeauty15",
-  "text": "Al terminar, toca Cerrar caja. Escribe lo que hay en cada medio de pago. Te dice si falta o sobra.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ubeauty16",
-  "text": "En Reportes ves cuánto vendiste y cuánto te quedó. También qué servicio te deja más. Lo bajas en Excel o en PDF.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ubeauty17",
-  "text": "Una vez por semana, en Configuración, Copias, toca Descargar copia y guárdala en tu Drive.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ubeauty18",
-  "text": "Empieza hoy mismo. Pon tus servicios y da tu primera cita; lo demás lo completas después. Si algo no te sale, escríbenos por WhatsApp.",
+  "id": "upsico16",
+  "text": "Empiece hoy mismo. Registre a su próximo paciente y aplique su primera prueba. Si algo no le sale, escríbanos por WhatsApp.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
