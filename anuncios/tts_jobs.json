@@ -1,70 +1,70 @@
 [
  {
-  "id": "odonto00",
-  "text": "¿Todavía dibujas el odontograma en papel?",
+  "id": "estudio00",
+  "text": "¿Llevas los vencimientos de tus clientes en un Excel?",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "odonto01",
-  "text": "Mira. Tocas el diente, eliges la cara, y queda marcada la caries. Con el historial de cada pieza.",
+  "id": "estudio01",
+  "text": "Mira. Todas tus empresas en una sola pantalla. Verde, ya está presentada. Ámbar, se acerca. Rojo, se pasó.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "odonto02",
-  "text": "De ahí sale el presupuesto. En cuotas, en PDF, y tu paciente lo firma en la pantalla.",
+  "id": "estudio02",
+  "text": "Subes tu Excel de compras, y lo revisa fila por fila. Lo que tiene error te lo marca, y no entra.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "odonto03",
-  "text": "La agenda te muestra a todos tus odontólogos, y no deja que dos citas se crucen.",
+  "id": "estudio03",
+  "text": "Cada compra arma su asiento sola. Y si el debe no es igual al haber, no pasa.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "odonto04",
-  "text": "Las radiografías y las fotos del antes y el después, en el mismo expediente.",
+  "id": "estudio04",
+  "text": "Los estados financieros salen al instante. Tocas una línea, y ves de qué cuentas viene.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "odonto05",
-  "text": "Los trabajos del laboratorio, con su fecha. Lo que se atrasa, sale en rojo.",
+  "id": "estudio05",
+  "text": "Le preguntas qué gastos aumentaron, y te responde con tus números.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "odonto06",
-  "text": "Y al cierre del mes: caja, comisiones, inventario, y cuánto te quedó.",
+  "id": "estudio06",
+  "text": "Y tus honorarios también. Quién te pagó, quién te debe, y el recordatorio listo para WhatsApp.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "odonto07",
-  "text": "Odonto PRO tres sesenta. Varias sedes. Funciona sin internet. En la computadora y en el celular. Todo, a solo veinticinco soles. Un solo pago.",
+  "id": "estudio07",
+  "text": "Estudio Contable PRO tres sesenta. Todas las empresas que administres. Cada cliente con su portal. En la computadora y en el celular. Todo, a solo veinticinco soles. Un solo pago.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "odonto08",
+  "id": "estudio08",
   "text": "Escríbeme por WhatsApp, y te paso la demostración para que la pruebes.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
@@ -72,135 +72,143 @@
   "rate": 1.0
  },
  {
-  "id": "uodonto00",
-  "text": "Así se usa Odonto PRO tres sesenta. Primero dejas listo tu consultorio. Luego atiendes, con el odontograma en la pantalla. Y al final ves tu caja y tus reportes.",
+  "id": "uestudio00",
+  "text": "Así se usa Estudio Contable PRO tres sesenta. Primero registras tus empresas. Luego llevas el mes: vencimientos, compras y banco. Y al final sacas los estados financieros y cobras tus honorarios.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "uodonto01",
-  "text": "Abre tu enlace y toca Crear mi clínica. Escribe el nombre de tu consultorio, cuántos sillones tienes y el precio de tu consulta. Luego tu nombre, tu colegiatura y tu PIN.",
+  "id": "uestudio01",
+  "text": "Abre tu enlace y toca Crear mi estudio. Escribe el nombre de tu estudio. Luego tu nombre, y un PIN de cuatro a seis números.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "uodonto02",
-  "text": "En Tratamientos, abre Catálogo y precios. Toca cualquiera y cambia su precio, o pega toda tu lista desde Excel.",
+  "id": "uestudio02",
+  "text": "En Clientes, toca Nueva empresa. Escribe su RUC, su razón social y su régimen. El sistema te propone sus obligaciones, y tú marcas las que lleva.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "uodonto03",
-  "text": "En Pacientes, toca Traer desde Excel y pega tu lista. El sistema reconoce las columnas y te muestra qué entendió, antes de guardar.",
+  "id": "uestudio03",
+  "text": "En Configuración, Usuarios, agrega a tu equipo. Cada uno entra con su PIN y ve solo las empresas que le asignas.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "uodonto04",
-  "text": "Abre al paciente y toca Nueva evolución. Toca el diente, elige la cara, y marca caries, corona, o lo que encuentres. El odontograma anterior no se toca.",
+  "id": "uestudio04",
+  "text": "En Gestión Tributaria, abre Panel del mes. Verde, ya está presentada. Ámbar, se acerca. Y rojo, se pasó.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "uodonto05",
-  "text": "Con Comparar ves qué cambió entre una visita y otra. Al terminar, tocas Firmar y pones tu PIN.",
+  "id": "uestudio05",
+  "text": "Cuando declares, toca la obligación y luego Registrar presentación. Anota la fecha y el número de constancia.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "uodonto06",
-  "text": "En Agenda, toca Nueva cita. Elige al paciente, el odontólogo y la hora. Si ya está ocupado, te avisa antes de guardar.",
+  "id": "uestudio06",
+  "text": "En Expediente, toca Subir documentos. Quedan ordenados por empresa, año y mes. Y con Pedir documentos, le escribes a tu cliente por WhatsApp.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "uodonto07",
-  "text": "Cuando llega, abre su cita y toca Llegó. Su consulta entra sola a la cuenta. Con Empezar consulta, escribes todo en una sola pantalla.",
+  "id": "uestudio07",
+  "text": "En Importar datos, elige Compras y sube tu Excel, tus XML o tu PDF. El sistema revisa fila por fila. Lo que tiene error te lo marca, y no entra.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "uodonto08",
-  "text": "Toca Nuevo tratamiento, elige al paciente, el servicio y las piezas. Queda en su plan, con su precio.",
+  "id": "uestudio08",
+  "text": "O toca Registrar compra. Escribes el total, y el sistema separa el IGV. Eliges la cuenta, y ves el asiento antes de guardar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "uodonto09",
-  "text": "El presupuesto lleva descuentos y cuotas. Se lo envías por WhatsApp. Y cuando acepta, tocas Aprobar y firma en la pantalla.",
+  "id": "uestudio09",
+  "text": "Lo importado puede quedar como borrador. Cuando lo revises, toca Contabilizar. Si el debe y el haber no son iguales, no te deja.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "uodonto10",
-  "text": "En Radiografías subes las placas y las fotos. Acercas, mides y dejas marcas. El archivo original nunca se toca.",
+  "id": "uestudio10",
+  "text": "En Conciliación, importa el estado de cuenta. Toca Unir coincidencias, y te queda solo lo que falta registrar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "uodonto11",
-  "text": "Las coronas y las prótesis van al tablero del laboratorio. Ves qué falta, qué llegó, y qué está atrasado.",
+  "id": "uestudio11",
+  "text": "Al terminar, abre Periodos y toca Cerrar. Antes te avisa lo que quedó pendiente. Un mes cerrado ya no se puede cambiar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "uodonto12",
-  "text": "En Pagos y caja, toca Cobrar. Puede pagar todo, una parte o una cuota. Al final del día, cierras caja contando el efectivo.",
+  "id": "uestudio12",
+  "text": "En Finanzas están tus estados financieros. Toca una línea y ves sus cuentas. Los descargas en Excel o en PDF.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "uodonto13",
-  "text": "En Inventario, cada insumo tiene su lote y su vencimiento. Sale primero el que vence antes, y te dice qué hay que reponer.",
+  "id": "uestudio13",
+  "text": "En Reportes tienes dieciséis. Filtra por empresa, por meses, por cuenta o por centro de costos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "uodonto14",
-  "text": "En Finanzas ves cuánto te quedó de verdad: lo realizado, menos insumos, laboratorio, comisiones y gastos. Y lo que le toca a cada odontólogo.",
+  "id": "uestudio14",
+  "text": "En I A Finanzas pregunta lo que quieras: qué gastos aumentaron, o quién me debe. Responde con lo que está contabilizado y te muestra cómo lo calculó.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "uodonto15",
-  "text": "Tienes dieciocho reportes, en Excel y en PDF. Y si quieres algo rápido, pregúntale al asistente cuánto cobraste o quién te debe.",
+  "id": "uestudio15",
+  "text": "En Honorarios, toca Generar del mes y salen los de todas tus empresas. El recordatorio de pago se abre en WhatsApp, ya escrito.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "uodonto16",
+  "id": "uestudio16",
+  "text": "Para que tu cliente vea su empresa, crea su usuario y envíale su enlace. No verá nada de las demás.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uestudio17",
   "text": "Y una vez por semana, en Configuración, entra a Copias e instalación y descarga tu respaldo, con contraseña.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
@@ -208,8 +216,8 @@
   "rate": 1.0
  },
  {
-  "id": "uodonto17",
-  "text": "Empieza hoy mismo. Trae a tus pacientes y marca tu primer odontograma. Si algo no te sale, escríbenos por WhatsApp.",
+  "id": "uestudio18",
+  "text": "Empieza hoy mismo. Registra tu primera empresa y mira sus vencimientos. Si algo no te sale, escríbenos por WhatsApp.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
