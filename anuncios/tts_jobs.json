@@ -1,143 +1,215 @@
 [
  {
-  "id": "ussoma00",
-  "text": "Así se usa Essoma PRO tres sesenta. Primero registras tu empresa y tus riesgos. Luego trabajas en campo, desde el celular. Y al final tienes tus documentos y reportes en orden.",
+  "id": "odonto00",
+  "text": "¿Todavía dibujas el odontograma en papel?",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "upsico00",
-  "text": "Así se usa Psychometric PRO tres sesenta. Primero pone sus datos y su clave. Luego aplica las pruebas. Y al final arma su informe y guarda su respaldo.",
+  "id": "odonto01",
+  "text": "Mira. Tocas el diente, eliges la cara, y queda marcada la caries. Con el historial de cada pieza.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "upsico01",
-  "text": "En Configuración, escriba su nombre, su número de colegiatura y suba su logo. Con eso sale el encabezado de sus informes.",
+  "id": "odonto02",
+  "text": "De ahí sale el presupuesto. En cuotas, en PDF, y tu paciente lo firma en la pantalla.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "upsico02",
-  "text": "En Seguridad y privacidad, toque Poner clave. Todo queda cifrado en su equipo. No se sube a ninguna nube: sus pacientes solo los ve usted.",
+  "id": "odonto03",
+  "text": "La agenda te muestra a todos tus odontólogos, y no deja que dos citas se crucen.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "upsico03",
-  "text": "En Pacientes, toque Nuevo paciente. Ponga su nombre, su fecha de nacimiento y por qué viene. Toque Registrar.",
+  "id": "odonto04",
+  "text": "Las radiografías y las fotos del antes y el después, en el mismo expediente.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "upsico04",
-  "text": "En Documentos, toque Crear documento. Elija a la persona y el consentimiento informado. Sale listo para firmar. También hay constancias y derivaciones.",
+  "id": "odonto05",
+  "text": "Los trabajos del laboratorio, con su fecha. Lo que se atrasa, sale en rojo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "upsico05",
-  "text": "En Agenda, toque Nueva cita. Elija al paciente y una hora libre. Toque Agendar.",
+  "id": "odonto06",
+  "text": "Y al cierre del mes: caja, comisiones, inventario, y cuánto te quedó.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "upsico06",
-  "text": "En el Banco tiene pruebas de uso libre, por tema: ansiedad, ánimo, personalidad, laboral, forense. En Ficha técnica ve para quién es, cómo se califica y su licencia.",
+  "id": "odonto07",
+  "text": "Odonto PRO tres sesenta. Varias sedes. Funciona sin internet. En la computadora y en el celular. Todo, a solo veinticinco soles. Un solo pago.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "upsico07",
-  "text": "En Evaluaciones, toque Aplicar prueba. Elija a la persona y la prueba. Se la envía por WhatsApp, o la responde ahí mismo, en su consultorio.",
+  "id": "odonto08",
+  "text": "Escríbeme por WhatsApp, y te paso la demostración para que la pruebes.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "upsico08",
-  "text": "La persona acepta y toca Empezar. Contesta una pregunta a la vez, desde cualquier celular. No necesita usuario ni contraseña.",
+  "id": "uodonto00",
+  "text": "Así se usa Odonto PRO tres sesenta. Primero dejas listo tu consultorio. Luego atiendes, con el odontograma en la pantalla. Y al final ves tu caja y tus reportes.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "upsico09",
-  "text": "Si la envió por WhatsApp, la persona le devuelve un enlace. Lo pega en Recibir respuestas, y el puntaje se calcula solo.",
+  "id": "uodonto01",
+  "text": "Abre tu enlace y toca Crear mi clínica. Escribe el nombre de tu consultorio, cuántos sillones tienes y el precio de tu consulta. Luego tu nombre, tu colegiatura y tu PIN.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "upsico10",
-  "text": "Trabaja por área: clínica, educativa, organizacional y forense. Cada una con sus entrevistas y sus pruebas sugeridas.",
+  "id": "uodonto02",
+  "text": "En Tratamientos, abre Catálogo y precios. Toca cualquiera y cambia su precio, o pega toda tu lista desde Excel.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "upsico11",
-  "text": "Entre a la ficha del paciente y toque Evolución. Ve cómo cambió cada puntaje, de una fecha a otra.",
+  "id": "uodonto03",
+  "text": "En Pacientes, toca Traer desde Excel y pega tu lista. El sistema reconoce las columnas y te muestra qué entendió, antes de guardar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "upsico12",
-  "text": "En Informes, toque Crear informe. Elija a la persona y el tipo. El sistema trae los resultados y los antecedentes. La conclusión la escribe usted. Luego lo aprueba.",
+  "id": "uodonto04",
+  "text": "Abre al paciente y toca Nueva evolución. Toca el diente, elige la cara, y marca caries, corona, o lo que encuentres. El odontograma anterior no se toca.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "upsico13",
-  "text": "Con Vista previa lo revisa completo. Y toque Descargar PDF: sale con su logo y su colegiatura.",
+  "id": "uodonto05",
+  "text": "Con Comparar ves qué cambió entre una visita y otra. Al terminar, tocas Firmar y pones tu PIN.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "upsico14",
-  "text": "En Indicadores ve cuántas personas atendió, cuántas pruebas aplicó y cuántos informes entregó.",
+  "id": "uodonto06",
+  "text": "En Agenda, toca Nueva cita. Elige al paciente, el odontólogo y la hora. Si ya está ocupado, te avisa antes de guardar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "upsico15",
-  "text": "Muy importante: cada semana, en Copias de seguridad, toque Descargar copia cifrada y guárdela en un lugar privado. Si falla su equipo, ahí está todo.",
+  "id": "uodonto07",
+  "text": "Cuando llega, abre su cita y toca Llegó. Su consulta entra sola a la cuenta. Con Empezar consulta, escribes todo en una sola pantalla.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "upsico16",
-  "text": "Empiece hoy mismo. Registre a su próximo paciente y aplique su primera prueba. Si algo no le sale, escríbanos por WhatsApp.",
+  "id": "uodonto08",
+  "text": "Toca Nuevo tratamiento, elige al paciente, el servicio y las piezas. Queda en su plan, con su precio.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uodonto09",
+  "text": "El presupuesto lleva descuentos y cuotas. Se lo envías por WhatsApp. Y cuando acepta, tocas Aprobar y firma en la pantalla.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uodonto10",
+  "text": "En Radiografías subes las placas y las fotos. Acercas, mides y dejas marcas. El archivo original nunca se toca.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uodonto11",
+  "text": "Las coronas y las prótesis van al tablero del laboratorio. Ves qué falta, qué llegó, y qué está atrasado.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uodonto12",
+  "text": "En Pagos y caja, toca Cobrar. Puede pagar todo, una parte o una cuota. Al final del día, cierras caja contando el efectivo.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uodonto13",
+  "text": "En Inventario, cada insumo tiene su lote y su vencimiento. Sale primero el que vence antes, y te dice qué hay que reponer.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uodonto14",
+  "text": "En Finanzas ves cuánto te quedó de verdad: lo realizado, menos insumos, laboratorio, comisiones y gastos. Y lo que le toca a cada odontólogo.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uodonto15",
+  "text": "Tienes dieciocho reportes, en Excel y en PDF. Y si quieres algo rápido, pregúntale al asistente cuánto cobraste o quién te debe.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uodonto16",
+  "text": "Y una vez por semana, en Configuración, entra a Copias e instalación y descarga tu respaldo, con contraseña.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uodonto17",
+  "text": "Empieza hoy mismo. Trae a tus pacientes y marca tu primer odontograma. Si algo no te sale, escríbenos por WhatsApp.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
