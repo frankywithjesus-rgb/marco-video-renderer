@@ -1,223 +1,23 @@
 [
  {
-  "id": "estudio00",
-  "text": "¿Llevas los vencimientos de tus clientes en un Excel?",
+  "id": "docente07b",
+  "text": "Llevas hasta veinte cursos, también sin internet, en tu compu y en tu celular. Todo por veinticinco soles. Un solo pago.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "estudio01",
-  "text": "Mira. Todas tus empresas en una sola pantalla. Verde, ya está presentada. Ámbar, se acerca. Rojo, se pasó.",
+  "id": "udocente01b",
+  "text": "Abre tu enlace y toca Crear cuenta. Pones tu nombre, tu correo y una contraseña, y ya estás dentro.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "estudio02",
-  "text": "Subes tu Excel de compras, y lo revisa fila por fila. Lo que tiene error te lo marca, y no entra.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "estudio03",
-  "text": "Cada compra arma su asiento sola. Y si el debe no es igual al haber, no pasa.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "estudio04",
-  "text": "Los estados financieros salen al instante. Tocas una línea, y ves de qué cuentas viene.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "estudio05",
-  "text": "Le preguntas qué gastos aumentaron, y te responde con tus números.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "estudio06",
-  "text": "Y tus honorarios también. Quién te pagó, quién te debe, y el recordatorio listo para WhatsApp.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "estudio07",
-  "text": "Estudio Contable PRO tres sesenta. Todas las empresas que administres. Cada cliente con su portal. En la computadora y en el celular. Todo, a solo veinticinco soles. Un solo pago.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "estudio08",
-  "text": "Escríbeme por WhatsApp, y te paso la demostración para que la pruebes.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uestudio00",
-  "text": "Así se usa Estudio Contable PRO tres sesenta. Primero registras tus empresas. Luego llevas el mes: vencimientos, compras y banco. Y al final sacas los estados financieros y cobras tus honorarios.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uestudio01",
-  "text": "Abre tu enlace y toca Crear mi estudio. Escribe el nombre de tu estudio. Luego tu nombre, y un PIN de cuatro a seis números.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uestudio02",
-  "text": "En Clientes, toca Nueva empresa. Escribe su RUC, su razón social y su régimen. El sistema te propone sus obligaciones, y tú marcas las que lleva.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uestudio03",
-  "text": "En Configuración, Usuarios, agrega a tu equipo. Cada uno entra con su PIN y ve solo las empresas que le asignas.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uestudio04",
-  "text": "En Gestión Tributaria, abre Panel del mes. Verde, ya está presentada. Ámbar, se acerca. Y rojo, se pasó.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uestudio05",
-  "text": "Cuando declares, toca la obligación y luego Registrar presentación. Anota la fecha y el número de constancia.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uestudio06",
-  "text": "En Expediente, toca Subir documentos. Quedan ordenados por empresa, año y mes. Y con Pedir documentos, le escribes a tu cliente por WhatsApp.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uestudio07",
-  "text": "En Importar datos, elige Compras y sube tu Excel, tus XML o tu PDF. El sistema revisa fila por fila. Lo que tiene error te lo marca, y no entra.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uestudio08",
-  "text": "O toca Registrar compra. Escribes el total, y el sistema separa el IGV. Eliges la cuenta, y ves el asiento antes de guardar.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uestudio09",
-  "text": "Lo importado puede quedar como borrador. Cuando lo revises, toca Contabilizar. Si el debe y el haber no son iguales, no te deja.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uestudio10",
-  "text": "En Conciliación, importa el estado de cuenta. Toca Unir coincidencias, y te queda solo lo que falta registrar.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uestudio11",
-  "text": "Al terminar, abre Periodos y toca Cerrar. Antes te avisa lo que quedó pendiente. Un mes cerrado ya no se puede cambiar.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uestudio12",
-  "text": "En Finanzas están tus estados financieros. Toca una línea y ves sus cuentas. Los descargas en Excel o en PDF.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uestudio13",
-  "text": "En Reportes tienes dieciséis. Filtra por empresa, por meses, por cuenta o por centro de costos.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uestudio14",
-  "text": "En I A Finanzas pregunta lo que quieras: qué gastos aumentaron, o quién me debe. Responde con lo que está contabilizado y te muestra cómo lo calculó.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uestudio15",
-  "text": "En Honorarios, toca Generar del mes y salen los de todas tus empresas. El recordatorio de pago se abre en WhatsApp, ya escrito.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uestudio16",
-  "text": "Para que tu cliente vea su empresa, crea su usuario y envíale su enlace. No verá nada de las demás.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uestudio17",
-  "text": "Y una vez por semana, en Configuración, entra a Copias e instalación y descarga tu respaldo, con contraseña.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uestudio18",
-  "text": "Empieza hoy mismo. Registra tu primera empresa y mira sus vencimientos. Si algo no te sale, escríbenos por WhatsApp.",
+  "id": "udocente16b",
+  "text": "Crea tu primer curso y empieza con la lista de hoy. Si algo no te sale, escríbenos por WhatsApp.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
