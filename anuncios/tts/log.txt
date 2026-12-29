@@ -1,3 +1,8 @@
-docente07b edge es-PE-AlexNeural
-udocente01b edge es-PE-AlexNeural
-udocente16b edge es-PE-AlexNeural
+colegio00 edge es-PE-AlexNeural
+colegio01 edge es-PE-AlexNeural
+colegio02 edge es-PE-AlexNeural
+colegio03 edge es-PE-AlexNeural
+colegio04 edge es-PE-AlexNeural
+colegio05 edge es-PE-AlexNeural
+colegio06 edge es-PE-AlexNeural
+colegio07 edge es-PE-AlexNeural
