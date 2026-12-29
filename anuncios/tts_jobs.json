@@ -1,63 +1,7 @@
 [
  {
-  "id": "colegio00",
-  "text": "Esto es lo que me pidió, y ya funciona. Sus alumnos ven sus notas, y usted ve cómo va cada docente.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "colegio01",
-  "text": "Cada alumno abre su página en el celular, sin crear cuenta. Ve su promedio, sus notas, su asistencia y lo que viene.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "colegio02",
-  "text": "El docente le manda el enlace por WhatsApp a él o a su apoderado. O imprime un código QR para toda la sección.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "colegio03",
-  "text": "Y este es su panel, como promotor. Cada docente aparece en verde, en amarillo o en rojo. De un vistazo sabe a quién le falta tomar lista y a quién le faltan notas.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "colegio04",
-  "text": "Toca a un docente y entra a sus cursos: las notas, la asistencia y las clases que planificó.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "colegio05",
-  "text": "Les pide algo con fecha, y ve quién ya lo hizo y quién falta.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "colegio06",
-  "text": "Y cuando lo necesite, descarga el reporte de todos sus docentes.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "colegio07",
-  "text": "Usted envía un solo enlace y cada docente crea su cuenta. ¿Lo dejamos listo para su colegio?",
+  "id": "ssoma07c",
+  "text": "Sirve para varias empresas, funciona aunque no haya señal, y cuesta cincuenta soles. Un solo pago.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
