@@ -1,1311 +1,1375 @@
 [
  {
-  "id": "gpsycho00a",
-  "text": "Hola. Bienvenido a Saicométric Pro tres sesenta, el sistema para sus pacientes, sus pruebas y sus informes.",
+  "id": "gteso00a",
+  "text": "Hola. Bienvenido a Tesorerito, el panel que le muestra cuánto entra, cuánto sale y cuánto le queda en su negocio.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho01c",
-  "text": "Antes de tocarlo, piense en qué equipo va a trabajar. Lo que registre se guarda en ese equipo, y no pasa solo a los demás.",
+  "id": "gteso00d",
+  "text": "Primero, tres dudas que todos tienen. ¿Es un Excel? No. Usted sube su Excel, y Tesorerito lo convierte en cuadros fáciles de leer.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho01f",
-  "text": "¿Le salió esta pantalla? No se preocupe. Toque Ya tengo mi acceso.",
+  "id": "gteso00e",
+  "text": "¿Tengo que descargar un programa? No. Se abre en internet, con una dirección que es solo de su negocio.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho01g",
-  "text": "Vuelva al mensaje de WhatsApp. Deje el dedo apretado sobre el enlace, y toque Copiar.",
+  "id": "gteso00f",
+  "text": "¿Necesito saber contabilidad? No. Si sabe llenar un Excel, ya sabe usar Tesorerito.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho01h",
-  "text": "Regrese aquí, deje el dedo apretado en esta casilla, y toque Pegar.",
+  "id": "gteso01t",
+  "text": "Paso uno. Cree su cuenta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho01i",
-  "text": "Y toque Activar.",
+  "id": "gteso01a",
+  "text": "¿Ya creó su cuenta? Entonces pase al paso tres. Si todavía no, hagámoslo juntos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho02t",
-  "text": "Paso dos. Conozca la pantalla.",
+  "id": "gteso01b",
+  "text": "Abra el WhatsApp donde conversó con nosotros, y toque el enlace para crear su cuenta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho02a",
-  "text": "Esta es la pantalla de Inicio. Le dice cuántos pacientes tiene, y qué citas hay hoy.",
+  "id": "gteso01c",
+  "text": "Si tiene un solo negocio, deje marcado Una empresa.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho02b",
-  "text": "Las personas que verá en este video son inventadas, solo para enseñarle.",
+  "id": "gteso01d",
+  "text": "Toque esta casilla, y escriba el nombre de su negocio.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho02e",
-  "text": "Agenda son sus citas.",
+  "id": "gteso01e",
+  "text": "Baje un poco, y elija qué tipo de negocio es.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho02f",
-  "text": "El botón morado del medio, el más, sirve para crear algo nuevo.",
+  "id": "gteso01f",
+  "text": "¿No encuentra el suyo? Toque Empresas de servicios. Sirve para cualquier negocio.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho02g",
-  "text": "Con él puede crear un paciente, una cita, una prueba o un informe.",
+  "id": "gteso01g",
+  "text": "Más abajo, revise que la moneda diga Sol peruano.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho02h",
-  "text": "Y Más, abajo a la derecha, abre todo lo demás. Tóquelo.",
+  "id": "gteso01h",
+  "text": "Toque Siguiente.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho03t",
-  "text": "Paso tres. Ponga sus datos.",
+  "id": "gteso01i",
+  "text": "¿Le salen letras rojas? Le faltó el nombre, o el tipo de negocio.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho03a",
-  "text": "Toque Más, y luego Configuración.",
+  "id": "gteso01j",
+  "text": "Aquí puede poner su logo y sus colores. Es opcional: lo puede hacer otro día.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho03b",
-  "text": "Escriba su nombre, con su título. Así saldrá en sus informes.",
+  "id": "gteso01k",
+  "text": "Toque Siguiente otra vez.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho03c",
-  "text": "Escriba su número de colegiatura.",
+  "id": "gteso02t",
+  "text": "Paso dos. Su usuario y su clave.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho03d",
-  "text": "Baje, y escriba su WhatsApp. No se lo salte: ahí le devolverán sus respuestas los pacientes.",
+  "id": "gteso02a",
+  "text": "Esta pantalla es la más importante. Vaya despacio.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho03e",
-  "text": "Toque Guardar cambios.",
+  "id": "gteso02b",
+  "text": "Arriba está la dirección de su negocio. Con ella va a entrar siempre.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho03f",
-  "text": "Cuando algo se guarda bien, aparece un aviso oscuro con un visto. Si lo ve, todo está bien.",
+  "id": "gteso02d",
+  "text": "Invente un usuario: una palabra corta y sin espacios, fácil de recordar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho03g",
-  "text": "Si tiene logo, toque Subir logo, y elija la foto.",
+  "id": "gteso02e",
+  "text": "Invente una clave. Tiene que tener ocho o más, con letras y números.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho03h",
-  "text": "Con esos datos, sus informes salen con su nombre y su colegiatura.",
+  "id": "gteso02f",
+  "text": "¿Quiere ver lo que escribió? Toque el ojito.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho03i",
-  "text": "¿Ve personas que usted no conoce? Son ejemplos. En esta misma pantalla, más abajo, toque Borrar ejemplos y empezar.",
+  "id": "gteso02g",
+  "text": "Ponga el mismo WhatsApp con el que nos escribe. Así encontramos su cuenta cuando usted paga.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho04t",
-  "text": "Paso cuatro. Póngale una clave.",
+  "id": "gteso02h",
+  "text": "Toque Crear mi dásbord. Espere unos segundos, y siga lo que le diga la pantalla.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho04a",
-  "text": "Aquí va a guardar cosas muy privadas de sus pacientes. Por eso conviene ponerle una clave.",
+  "id": "gteso02i",
+  "text": "Anote en un papel tres cosas: su dirección, su usuario y su clave. Los va a necesitar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho04b",
-  "text": "En Configuración hay una fila de nombres. Deslícela con el dedo, y toque Seguridad y privacidad.",
+  "id": "gteso03t",
+  "text": "Paso tres. Entre a su cuenta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho04c",
-  "text": "Toque Poner clave.",
+  "id": "gteso03a",
+  "text": "Cuando su pago queda confirmado, le llega este mensaje por WhatsApp.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho04d",
-  "text": "Invente una clave de ocho letras o números, o más. Escríbala dos veces, igualita.",
+  "id": "gteso03b",
+  "text": "Las letras azules son la dirección de su negocio. Tóquelas una sola vez.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho04e",
-  "text": "Anótela en un papel ahora mismo. Si la olvida, nadie puede recuperarla. Ni nosotros.",
+  "id": "gteso03c",
+  "text": "Escriba su usuario y su clave, los que puso al crear su cuenta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho04f",
-  "text": "Marque la casilla que dice que lo entiende.",
+  "id": "gteso03d",
+  "text": "Y toque Entrar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho04g",
-  "text": "Y toque Cifrar mis datos. Cifrar quiere decir guardar bajo llave.",
+  "id": "gteso03e",
+  "text": "Sirve en su celular y en su computadora. Es la misma dirección, el mismo usuario y la misma clave.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho05t",
-  "text": "Paso cinco. Deje un botón en su pantalla.",
+  "id": "gteso03f",
+  "text": "Y verá lo mismo en los dos, porque sus datos están en su cuenta, no en el aparato.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho05b",
-  "text": "En Configuración, deslice la fila de nombres, y toque Copias de seguridad.",
+  "id": "gteso04b",
+  "text": "Con su panel abierto, toque los tres puntitos de arriba. En un iPhone, toque el cuadrito con la flecha.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho05c",
-  "text": "Baje hasta donde dice Instalarlo y abrir sin internet, y toque el botón de ese cuadro. Si le pregunta si está seguro, diga que sí.",
+  "id": "gteso04c",
+  "text": "Busque la frase Agregar a la pantalla principal, o Agregar a inicio, y tóquela.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho05d",
-  "text": "Vea: ya tiene el dibujo del cerebro en su pantalla. Desde ahora, entre tocando ahí.",
+  "id": "gteso04d",
+  "text": "Vea: ya tiene su botón en la pantalla. Desde ahora, entre tocando ahí.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho06t",
-  "text": "Paso seis. Registre a su paciente.",
+  "id": "gteso05a",
+  "text": "Esta es la pantalla de Inicio. Los números que verá aquí son inventados, solo para enseñarle.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho06a",
-  "text": "Toque Pacientes, abajo.",
+  "id": "gteso05b",
+  "text": "Ingresos es toda la plata que entró.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho06b",
-  "text": "Toque Nuevo paciente.",
+  "id": "gteso05c",
+  "text": "Gastos es toda la que salió.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho06c",
-  "text": "Escriba su nombre completo. Es lo único obligatorio.",
+  "id": "gteso05d",
+  "text": "Utilidad es lo que le quedó. Es su ganancia.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho06d",
-  "text": "Ponga su fecha de nacimiento. Hay pruebas que dependen de la edad.",
+  "id": "gteso05e",
+  "text": "Margen: de cada cien soles que vendió, cuántos le quedaron. Aquí, veinte.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho06e",
-  "text": "Ponga su celular. Sirve para mandarle las pruebas por WhatsApp.",
+  "id": "gteso05f",
+  "text": "Caja y bancos es la plata que tiene hoy.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho06f",
-  "text": "Y escriba por qué viene, con sus propias palabras.",
+  "id": "gteso05g",
+  "text": "La palabra mil quiere decir miles de soles. Y la letra eme, millones.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho06g",
-  "text": "Toque Registrar.",
+  "id": "gteso05h",
+  "text": "La flechita compara con el año pasado. Verde es bueno. Rojo pide atención.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho06h",
-  "text": "Listo. El sistema le da un código a cada persona.",
+  "id": "gteso05i",
+  "text": "Abajo hay cinco botones. El primero, Inicio, siempre lo trae aquí.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho06i",
-  "text": "¿Es menor de edad? Baje, toque Apoderado, y escriba el nombre de su papá, su mamá o quien lo cuida.",
+  "id": "gteso05k",
+  "text": "Aquí están todas las pantallas. Baje con el dedo para ver el resto.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho07t",
-  "text": "Paso siete. Busque y corrija.",
+  "id": "gteso05l",
+  "text": "¿Ve una etiqueta que dice Pro, o Premium? Esas pantallas vienen en el plan Premium.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho07a",
-  "text": "¿Tiene muchos pacientes? Escriba aquí una parte del nombre.",
+  "id": "gteso06t",
+  "text": "Paso seis. Baje su plantilla.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho07b",
-  "text": "Y toque el nombre. Se abre su ficha, con todo lo de esa persona.",
+  "id": "gteso06a",
+  "text": "Tesorerito lee un Excel. Le damos uno ya armado, para que usted solo lo llene.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho07c",
-  "text": "Estos nombres se deslizan con el dedo: entrevistas, resultados, evolución, informes.",
+  "id": "gteso06b",
+  "text": "Toque Más, baje con el dedo, y toque Cargar Excel.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho07d",
-  "text": "¿Escribió algo mal? Toque Datos personales, y luego Editar.",
+  "id": "gteso06c",
+  "text": "Toque el botón que dice Plantilla. El archivo se guarda en su equipo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho07e",
-  "text": "Corrija lo que haga falta, y toque Guardar cambios.",
+  "id": "gteso06d",
+  "text": "¿Quiere ver uno ya lleno, para guiarse? Toque Ver un ejemplo lleno.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho08t",
-  "text": "Paso ocho. Agende una cita.",
+  "id": "gteso06e",
+  "text": "Para llenarlo es más cómodo una computadora. Busque el archivo en la carpeta Descargas.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho08a",
-  "text": "Toque Agenda, abajo.",
+  "id": "gteso07t",
+  "text": "Paso siete. Llene su Excel.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho08b",
-  "text": "Aquí ve sus citas de hoy. Con estos botones cambia a la semana o el mes.",
+  "id": "gteso07a",
+  "text": "Ábralo. Cada fila es un ingreso o un gasto. Los títulos de su plantilla pueden ser un poquito distintos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho08c",
-  "text": "Toque Nueva cita.",
+  "id": "gteso07b",
+  "text": "En Fecha, ponga el día.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho08d",
-  "text": "Elija a la persona.",
+  "id": "gteso07c",
+  "text": "En Tipo, escriba Ingreso, o escriba Gasto. Nada más.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho08e",
-  "text": "Ponga la fecha.",
+  "id": "gteso07d",
+  "text": "En Rubro, ponga de qué es: ventas, personal, alquiler.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho08f",
-  "text": "Y toque una hora libre, de las que salen aquí abajo.",
+  "id": "gteso07e",
+  "text": "Línea de servicio es opcional. Sirve para saber qué parte de su negocio deja más.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho08g",
-  "text": "Toque Agendar.",
+  "id": "gteso07f",
+  "text": "Y en Monto, cuánto fue. Solo el número.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho08h",
-  "text": "La cita ya está en su agenda.",
+  "id": "gteso07g",
+  "text": "Abajo hay otras hojas: Presupuesto, Por cobrar, Por pagar, Caja y bancos. Llene las que use.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho08i",
-  "text": "¿Cambió algo? Toque la cita. Aquí marca si vino, no vino, o canceló.",
+  "id": "gteso07h",
+  "text": "¿Ya lleva su propio Excel, con otros títulos? Súbalo igual. El sistema reconoce las columnas.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho08j",
-  "text": "Para moverla, cambie la hora, y toque Guardar.",
+  "id": "gteso07i",
+  "text": "Si puede, ponga también el año pasado. Así va a poder comparar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho08k",
-  "text": "Ojo: el sistema no manda recordatorios solo. Toque Recordar, y se abre WhatsApp con el mensaje escrito.",
+  "id": "gteso07j",
+  "text": "Al terminar, guarde el archivo, y ciérrelo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho09t",
-  "text": "Paso nueve. Encuentre la prueba.",
+  "id": "gteso08t",
+  "text": "Paso ocho. Suba su Excel.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho09a",
-  "text": "Toque Más, y luego Banco de pruebas.",
+  "id": "gteso08a",
+  "text": "Vuelva a Tesorerito. Toque Más, y luego Cargar Excel.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho09b",
-  "text": "Hay ciento dieciocho pruebas. Elija un tema, por ejemplo Ansiedad.",
+  "id": "gteso08b",
+  "text": "Baje hasta este cuadro, y tóquelo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho09c",
-  "text": "O escriba el nombre de la prueba.",
+  "id": "gteso08c",
+  "text": "Se abren sus archivos. Elija el Excel que usted llenó.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho09d",
-  "text": "Para saber para quién es, toque Ficha técnica.",
+  "id": "gteso08d",
+  "text": "El sistema lo revisa solo. Un visto verde quiere decir que esa hoja está bien.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho09e",
-  "text": "Ahí dice para qué edades es, cuánto demora y quién la hizo.",
+  "id": "gteso08e",
+  "text": "Aquí le dice cuántos movimientos leyó. Vea que sea parecido a lo que usted puso.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho09f",
-  "text": "Algunas pruebas tienen licencia. Esas se aplican con su material original, y aquí solo anota el puntaje.",
+  "id": "gteso08f",
+  "text": "¿Salen avisos amarillos? No son errores. Le avisan de una hoja que usted no llenó.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho10t",
-  "text": "Paso diez. Aplique la prueba en su consultorio.",
+  "id": "gteso08g",
+  "text": "Antes de aceptar, mire este resumen: ingresos, gastos y utilidad.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho10a",
-  "text": "Hay dos maneras de aplicar una prueba. Empecemos por la más fácil: con la persona a su lado.",
+  "id": "gteso08h",
+  "text": "¿Todo bien? Toque Usar estos datos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho10b",
-  "text": "Toque Más, y luego Evaluaciones.",
+  "id": "gteso08i",
+  "text": "Listo. Sus números ya están en su panel.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho10c",
-  "text": "Toque Aplicar prueba.",
+  "id": "gteso09t",
+  "text": "Paso nueve. Si sale una cruz roja.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho10d",
-  "text": "Elija a la persona, y elija la prueba.",
+  "id": "gteso09a",
+  "text": "Una cruz roja quiere decir que no entendió esa hoja. Ahí mismo le dice por qué.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho10f",
-  "text": "Toque Responder aquí.",
+  "id": "gteso09b",
+  "text": "En este ejemplo, no encontró los meses en la hoja de Presupuesto.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho10g",
-  "text": "Dele el equipo a la persona. Ella marca la casilla que dice Acepto responder.",
+  "id": "gteso09c",
+  "text": "Puede corregir su Excel, guardarlo, y subirlo otra vez. No se malogra nada.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho10h",
-  "text": "Y toca Empezar.",
+  "id": "gteso09d",
+  "text": "O toque esta casilla, y elija No usar esta hoja. Lo demás entra igual.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho10i",
-  "text": "Sale una pregunta a la vez. Ella toca su respuesta, y pasa sola a la siguiente.",
+  "id": "gteso09e",
+  "text": "La hoja queda aparte, y todo lo demás sale en verde.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho10j",
-  "text": "¿Se equivocó? Que toque Pregunta anterior.",
+  "id": "gteso09f",
+  "text": "¿Leyó mal una columna? Toque Ajustar columnas.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho10k",
-  "text": "Al final, le devuelve el equipo. Usted toca Guardar respuestas. No se olvide de este paso.",
+  "id": "gteso09g",
+  "text": "A la izquierda están los títulos de su Excel. A la derecha, lo que entendió el sistema.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho10l",
-  "text": "Listo. El puntaje sale al instante.",
+  "id": "gteso09h",
+  "text": "Si algo no calza, toque la casilla de la derecha, y elija qué es.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho11t",
-  "text": "Paso once. Mande la prueba por WhatsApp.",
+  "id": "gteso10t",
+  "text": "Paso diez. Actualice cada mes.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho11a",
-  "text": "La otra manera: la persona responde desde su casa, en su propio celular.",
+  "id": "gteso10a",
+  "text": "Cada mes, agregue a su Excel lo nuevo, y súbalo otra vez.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho11b",
-  "text": "Empiece igual: Aplicar prueba, elija a la persona y la prueba, y toque Continuar.",
+  "id": "gteso10b",
+  "text": "Al subirlo, usted elige si reemplaza lo anterior, o lo agrega. Si lo agrega, no se repite lo que ya estaba.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho11c",
-  "text": "Pero ahora toque Enviar por WhatsApp.",
+  "id": "gteso10c",
+  "text": "¿Su Excel tiene todo el año? Reemplace. ¿Tiene solo el mes nuevo? Agregue.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho11d",
-  "text": "Se abre WhatsApp con el mensaje ya escrito. Usted solo toca el botón de enviar.",
+  "id": "gteso10d",
+  "text": "Cada punto es un mes con datos. Así ve si le falta alguno.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho11e",
-  "text": "En la lista, la prueba queda como Enviada.",
+  "id": "gteso10e",
+  "text": "¿No se acuerda cuándo subió? Toque el relojito, arriba.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho11f",
-  "text": "La persona toca el enlace, y le sale esto. No necesita usuario ni contraseña.",
+  "id": "gteso10f",
+  "text": "Ahí está la última subida, con el día y la hora.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho11g",
-  "text": "Responde pregunta por pregunta. Al terminar, tiene que devolverle sus respuestas a usted, por WhatsApp.",
+  "id": "gteso11t",
+  "text": "Paso once. Elija el mes que quiere ver.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho11h",
-  "text": "Avísele antes. Dígale: cuando termine, no cierre la página sin mandarme sus respuestas.",
+  "id": "gteso11a",
+  "text": "Arriba dice de qué meses son los números. Tóquelo para cambiarlo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho12t",
-  "text": "Paso doce. Reciba las respuestas.",
+  "id": "gteso11b",
+  "text": "Toque Este mes, o Mes anterior. Cambia al instante.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho12a",
-  "text": "Esto es lo más importante, y donde más gente se confunde. El resultado no llega solo.",
+  "id": "gteso11c",
+  "text": "O toque un mes de este cuadro.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho12b",
-  "text": "La persona le manda por WhatsApp un enlace con sus respuestas. Tóquelo.",
+  "id": "gteso11d",
+  "text": "Y toque Aplicar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho12c",
-  "text": "Tiene que ser en el mismo equipo y el mismo navegador desde donde usted mandó la prueba.",
+  "id": "gteso11e",
+  "text": "Vea: ahora todo es solo de noviembre.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho12d",
-  "text": "¿No se abre? También puede pegarlo. Deje el dedo apretado sobre el enlace, y toque Copiar.",
+  "id": "gteso11f",
+  "text": "En ese mes, de ejemplo, le quedaron casi treinta mil soles.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho12e",
-  "text": "Vaya a Evaluaciones, y toque Recibir respuestas.",
+  "id": "gteso11g",
+  "text": "Para volver a ver todo, toque ahí mismo, y elija Año a la fecha.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho12f",
-  "text": "Deje el dedo apretado en esta casilla, y toque Pegar.",
+  "id": "gteso12t",
+  "text": "Paso doce. Vea en qué se va su plata.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho12g",
-  "text": "Y toque Guardar respuestas. El puntaje se calcula solo.",
+  "id": "gteso12a",
+  "text": "Toque Estados, abajo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho12h",
-  "text": "Si le sale este aviso rojo, está en otro equipo o en otro navegador. O no copió el enlace completo.",
+  "id": "gteso12b",
+  "text": "Este es el estado de resultados. Suena difícil, pero es una resta: lo que entró, menos lo que salió.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho13t",
-  "text": "Paso trece. Mire el resultado.",
+  "id": "gteso12c",
+  "text": "Baje hasta la tabla. La última fila, Utilidad neta, es lo que le quedó.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho13a",
-  "text": "En Evaluaciones, toque Pruebas y entrevistas. Ahí está todo lo que respondieron.",
+  "id": "gteso12d",
+  "text": "Los números entre paréntesis son gastos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho13b",
-  "text": "Toque el ojito de la prueba que quiere ver.",
+  "id": "gteso12e",
+  "text": "¿Quiere saber de dónde sale un número? Tóquelo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho13c",
-  "text": "Aquí está el puntaje y el nivel. En este ejemplo, diez de veintiuno, moderado.",
+  "id": "gteso12f",
+  "text": "Salen todos los movimientos que lo forman, uno por uno, con su fecha.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho13d",
-  "text": "Más abajo ve qué respondió en cada pregunta.",
+  "id": "gteso12g",
+  "text": "Para salir, toque la equis.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho13e",
-  "text": "Recuerde: una prueba orienta, no diagnostica. El diagnóstico lo hace usted.",
+  "id": "gteso12h",
+  "text": "Y en Inicio, bajando un poco, están sus cinco gastos más grandes.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho13f",
-  "text": "Si alguien marca que ha pensado en hacerse daño, el sistema le avisa en rojo en Inicio. Converse con esa persona ese mismo día.",
+  "id": "gteso13t",
+  "text": "Paso trece. Compare con su presupuesto.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho13g",
-  "text": "Después, toque Registrar evaluación, y anote lo que conversaron.",
+  "id": "gteso13a",
+  "text": "Toque Más, y luego Presupuesto.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho13h",
-  "text": "¿Le aplicó la misma prueba varias veces? En su ficha, toque Evolución, y vea cómo cambió.",
+  "id": "gteso13b",
+  "text": "Si llenó esa hoja en su Excel, aquí ve si se pasó. Este cuadro dice cuántos rubros tienen alerta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho14t",
-  "text": "Paso catorce. Escriba su informe.",
+  "id": "gteso13c",
+  "text": "En Inicio también lo ve. La barra roja es donde gastó más de lo que pensaba.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho14a",
-  "text": "Toque Más, y luego Informes.",
+  "id": "gteso14t",
+  "text": "Paso catorce. Quién le debe y a quién debe.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho14b",
-  "text": "Toque Crear informe.",
+  "id": "gteso14a",
+  "text": "Toque Más, y luego Cuentas por cobrar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho14c",
-  "text": "Elija a la persona.",
+  "id": "gteso14b",
+  "text": "Aquí ve cuánto le deben, y cuánto de eso ya se venció.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho14d",
-  "text": "Elija el tipo de informe. Hay once: clínico, educativo, laboral, y más.",
+  "id": "gteso14c",
+  "text": "Baje. La lista empieza por quienes tienen más plata vencida. A ellos llámelos primero.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho14f",
-  "text": "El sistema ya puso los resultados. Marque los que quiere incluir.",
+  "id": "gteso14d",
+  "text": "Toque Vencidos, para ver solo a los que ya se pasaron de la fecha.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho14g",
-  "text": "Baje, y escriba sus conclusiones y sus recomendaciones. Eso no lo inventa el sistema: lo escribe usted.",
+  "id": "gteso14e",
+  "text": "Ahora toque Más, y Cuentas por pagar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho14h",
-  "text": "Se guarda solo mientras escribe. Puede seguir otro día.",
+  "id": "gteso14f",
+  "text": "Es lo que usted debe. Mire primero lo que vence en siete días.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho15t",
-  "text": "Paso quince. Apruebe y entregue su informe.",
+  "id": "gteso14g",
+  "text": "Esto sale de las hojas Por cobrar y Por pagar de su Excel. Si no las llena, aquí no verá nada.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho15a",
-  "text": "Toque Vista previa, y léalo completo.",
+  "id": "gteso15t",
+  "text": "Paso quince. ¿Le alcanza la plata?.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho15b",
-  "text": "Así va a quedar. Mientras dice Borrador, todavía no está listo para entregar.",
+  "id": "gteso15a",
+  "text": "Toque Más, y luego Caja y proyección.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho15c",
-  "text": "Cierre esa ventana, y toque Aprobar informe.",
+  "id": "gteso15b",
+  "text": "Esto es lo que tiene hoy.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho15d",
-  "text": "Marque las dos casillas. Con eso usted dice que lo leyó, y que las conclusiones son suyas.",
+  "id": "gteso15c",
+  "text": "Y esto, para cuántos días le alcanza, si sigue gastando igual.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho15e",
-  "text": "Toque Aprobar.",
+  "id": "gteso15d",
+  "text": "Colchón es lo que conviene tener guardado: un mes de gastos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho15f",
-  "text": "Ahora toque Descargar pe de efe.",
+  "id": "gteso15e",
+  "text": "Y Punto más bajo le avisa en qué mes va a tener menos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho15g",
-  "text": "El archivo queda en su equipo. En la última hoja hay una línea para su firma. Imprímalo, y firme a mano.",
+  "id": "gteso16t",
+  "text": "Paso dieciséis. Pregúntele a Tesorerito.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho15h",
-  "text": "¿Encontró un error? Toque Volver a borrador, corrija, y apruébelo otra vez.",
+  "id": "gteso16a",
+  "text": "Esto viene en el plan Premium. Es un ayudante que le responde con los números de su negocio.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho16t",
-  "text": "Paso dieciséis. Entrevistas por área.",
+  "id": "gteso16b",
+  "text": "Toque la carita dorada, abajo al medio.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho16a",
-  "text": "También tiene entrevistas ya armadas: clínica, educativa, organizacional y forense. Están en el menú Más.",
+  "id": "gteso16c",
+  "text": "Puede tocar una de estas preguntas.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho16b",
-  "text": "Elija una, y toque Llenar.",
+  "id": "gteso16d",
+  "text": "O escribir la suya. Por ejemplo: ¿Cuánto gané?",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho16c",
-  "text": "Elija a la persona, y toque Empezar.",
+  "id": "gteso16e",
+  "text": "Y toque la flechita.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho16d",
-  "text": "Escriba lo que le cuenta. Puede dejar preguntas en blanco.",
+  "id": "gteso16f",
+  "text": "Le contesta con sus números, y hasta le pone un cuadro.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho16e",
-  "text": "Al acabar, toque Terminar entrevista. Queda en la ficha de esa persona.",
+  "id": "gteso16g",
+  "text": "¿No le gusta escribir? Toque el micrófono, y háblele.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho17t",
-  "text": "Paso diecisiete. Lo que trae el plan Completo.",
+  "id": "gteso16h",
+  "text": "Le habla de los meses que usted eligió arriba, en Inicio. Si quiere un solo mes, elíjalo primero.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho17a",
-  "text": "Esto viene solo en el plan Completo. Si tiene el Básico, puede pasar a la siguiente parte.",
+  "id": "gteso17t",
+  "text": "Paso diecisiete. Descargue su informe.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho17b",
-  "text": "Documentos: consentimientos, constancias y derivaciones. Toque el que necesita.",
+  "id": "gteso17a",
+  "text": "Toque Más, baje, y toque Informes. También viene en el plan Premium.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho17c",
-  "text": "Elija a la persona, y toque Crear y ver.",
+  "id": "gteso17b",
+  "text": "Elija si lo quiere del periodo, del mes, o comparando dos años.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho17d",
-  "text": "Sale listo para imprimir y firmar, o para mandarlo por WhatsApp.",
+  "id": "gteso17c",
+  "text": "Toque Descargar pe de efe.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho17e",
-  "text": "La lista le dice a quién le falta firmar.",
+  "id": "gteso17d",
+  "text": "Listo. El archivo queda en su equipo, para imprimirlo o mandarlo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho17f",
-  "text": "Indicadores: cuántas personas atendió, y cuántas pruebas aplicó. Lo baja en Excel o en pe de efe.",
+  "id": "gteso17e",
+  "text": "Excel completo le baja todos sus números. Guárdelo: le sirve de copia.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho17g",
-  "text": "En el Banco de pruebas puede crear su propio cuestionario. Da la suma, pero no dice niveles.",
+  "id": "gteso18t",
+  "text": "Paso dieciocho. Más pantallas del plan Premium.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho17h",
-  "text": "Y para una empresa, el informe grupal. Necesita cinco personas o más, y no salen nombres.",
+  "id": "gteso18a",
+  "text": "En Estados, toque Situación. Muestra lo que tiene, lo que debe, y lo que es suyo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho18a",
-  "text": "Esto es muy importante. Sus datos viven en ese equipo. Si borra el historial del navegador, o se malogra el equipo, se pierden.",
+  "id": "gteso18b",
+  "text": "Para que salga, llene también la hoja Balance de su Excel.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho18b",
-  "text": "Por eso, una vez por semana, vaya a Más, Configuración, y Copias de seguridad.",
+  "id": "gteso18c",
+  "text": "Indicadores, abajo, es como un examen de salud de su negocio.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho18c",
-  "text": "Toque Descargar copia cifrada.",
+  "id": "gteso18d",
+  "text": "Le pone una nota, de cero a cien.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho18d",
-  "text": "Le pide una clave para ese archivo. Escríbala dos veces, y anótela en su papel.",
+  "id": "gteso18e",
+  "text": "Verde está bien. Amarillo, tenga cuidado. Rojo, atiéndalo ya.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho18e",
-  "text": "Y toque Descargar.",
+  "id": "gteso18f",
+  "text": "Y más abajo le dice qué atender primero.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho18f",
-  "text": "Pase ese archivo a una memoria u ese be, y guárdela en un lugar privado.",
+  "id": "gteso19t",
+  "text": "Paso diecinueve. Ponga su logo y sus colores.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho19t",
-  "text": "Paso diecinueve. Si cambia de equipo.",
+  "id": "gteso19a",
+  "text": "Toque Más, baje, y toque Configuración.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho19a",
-  "text": "Lo que hace en un equipo no aparece solo en el otro. Por eso, use siempre el mismo.",
+  "id": "gteso19b",
+  "text": "Escriba el nombre que quiere que se vea.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho19b",
-  "text": "¿Se compró otro equipo? Primero, descargue la copia en el equipo antiguo.",
+  "id": "gteso19c",
+  "text": "Toque Subir logo, y elija la foto.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho19c",
-  "text": "Abra su enlace en el equipo nuevo. Vaya a Copias de seguridad, y toque Elegir archivo.",
+  "id": "gteso19d",
+  "text": "Baje, y elija un color.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho19d",
-  "text": "Cuidado: la copia reemplaza todo lo que haya en ese equipo.",
+  "id": "gteso19e",
+  "text": "Y toque Aplicar. Si no lo toca, no se guarda.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho20a",
-  "text": "No me sale el resultado. Busque en WhatsApp el enlace que le devolvió la persona, y tóquelo en el mismo equipo.",
+  "id": "gteso19f",
+  "text": "Listo. Cambia todo el panel, y también sus informes.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho20b",
-  "text": "Dice Falta este dato, en rojo. Le faltó llenar esa casilla. Llénela, y siga.",
+  "id": "gteso20t",
+  "text": "Paso veinte. Su equipo y su contador.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho20c",
-  "text": "¿Cerró sin querer? Le pregunta antes. Toque Cancelar, y sigue escribiendo.",
+  "id": "gteso20a",
+  "text": "En el plan Premium, cada persona entra con su propio usuario, y ve solo lo que le toca.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho20d",
-  "text": "Olvidé mi clave. Nadie la puede recuperar. Por eso, búsquela en el papel donde la anotó.",
+  "id": "gteso20b",
+  "text": "Por eso, no preste su clave. Busque Mi equipo en el menú Más, y cree un usuario para cada quien.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho20e",
-  "text": "No tengo internet. Siga trabajando. Solo lo necesita para mandar por WhatsApp.",
+  "id": "gteso20c",
+  "text": "Para su contador o su banco hay enlaces de solo lectura. Ellos miran, pero no cambian nada.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho20f",
-  "text": "Y si nada funciona, escríbanos al mismo WhatsApp donde recibió su enlace, y mándenos una foto de la pantalla, sin datos de sus pacientes.",
+  "id": "gteso20d",
+  "text": "¿Lleva varios negocios, o es contador? Puede tener varias empresas en la misma cuenta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho21a",
-  "text": "Repasemos su día. Al empezar: mire su agenda.",
+  "id": "gteso20e",
+  "text": "Toque el nombre de arriba, y elija la empresa que quiere ver.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho21b",
-  "text": "Cuando llega una persona nueva: regístrela, y aplique la prueba.",
+  "id": "gteso21t",
+  "text": "Paso veintiuno. Si algo sale mal.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho21c",
-  "text": "Si mandó la prueba por WhatsApp: abra el enlace que la persona le devuelve.",
+  "id": "gteso21a",
+  "text": "No puedo entrar. Revise que la dirección esté completa, con el nombre de su negocio al final.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho21d",
-  "text": "Para entregar: cree el informe, escriba su conclusión, apruébelo y descárguelo.",
+  "id": "gteso21b",
+  "text": "Mire también que no haya un espacio de más en el usuario, y que las mayúsculas de la clave estén igual.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho21e",
-  "text": "Y una vez por semana, descargue su copia.",
+  "id": "gteso21c",
+  "text": "Olvidé mi clave. Búsquela en su papel. Si no la encuentra, escríbanos al mismo WhatsApp.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gpsycho21f",
-  "text": "Eso es todo. Vaya despacio: en una semana le saldrá solo. Gracias por confiar en Saicométric Pro tres sesenta.",
+  "id": "gteso21d",
+  "text": "No veo mis números. Falta subir el Excel, o el mes que eligió no tiene datos.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gteso21e",
+  "text": "No me abre. Tesorerito necesita internet. Revise su señal, y pruebe otra vez.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gteso21f",
+  "text": "Y si nada funciona, escríbanos al mismo WhatsApp donde compró, y mándenos una foto de la pantalla.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gteso22t",
+  "text": "Paso veintidós. Su mes, en resumen.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gteso22a",
+  "text": "Repasemos. Durante el mes: anote en su Excel cada ingreso y cada gasto.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gteso22b",
+  "text": "Cuando cierre el mes: suba el Excel, y revise que salgan los vistos verdes.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gteso22c",
+  "text": "Después: mire cuánto le quedó, y en qué gastó más.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gteso22d",
+  "text": "Y una vez por semana: mire quién le debe, y qué tiene que pagar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gteso22e",
+  "text": "Eso es todo. Vaya despacio: en una semana le saldrá solo. Gracias por confiar en Tesorerito.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
