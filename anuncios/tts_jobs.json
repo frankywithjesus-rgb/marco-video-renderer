@@ -1,1519 +1,1167 @@
 [
  {
-  "id": "gssoma00a",
-  "text": "Hola. Bienvenido a Esóma Pro tres sesenta, el sistema que ordena la seguridad y la salud en su trabajo.",
+  "id": "gresto00a",
+  "text": "Hola. Bienvenido a Resto Pro tres sesenta, el sistema que le ayuda con sus mesas, su cocina y su caja.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma01e",
-  "text": "Ábralo en el celular o la computadora donde va a trabajar. Ese equipo queda activado.",
+  "id": "gresto01c",
+  "text": "Ábralo en el equipo donde va a cobrar. Ese equipo queda activado.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma02t",
-  "text": "Paso dos. Registre su empresa.",
+  "id": "gresto02t",
+  "text": "Paso dos. Cree su restaurante.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma02a",
-  "text": "Se abrirá esta pantalla. Toque Registrar mi empresa.",
+  "id": "gresto02a",
+  "text": "Se abrirá esta pantalla. Toque Crear mi restaurante.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma02b",
-  "text": "Le pregunta a qué se dedica su empresa. Toque el dibujo que más se parezca. Aquí, Construcción.",
+  "id": "gresto02b",
+  "text": "Escriba el nombre de su negocio.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma02c",
-  "text": "Toque Continuar.",
+  "id": "gresto02c",
+  "text": "Elija qué tipo de negocio es.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma02d",
-  "text": "Escriba la razón social. Es el nombre legal de su empresa, el que sale en sus facturas.",
+  "id": "gresto02d",
+  "text": "Ponga cuántas mesas tiene. Si solo vende para llevar, escriba cero.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma02e",
-  "text": "Debajo va su ruc. Son once números. Revíselos uno por uno.",
+  "id": "gresto02f",
+  "text": "Aquí va el i ge uve de sus precios. Si no sabe cuál le toca, pregúntele a su contador. Después se puede cambiar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma02f",
-  "text": "Las casillas que dicen opcional las puede dejar vacías.",
+  "id": "gresto03a",
+  "text": "Escriba su nombre.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma02g",
-  "text": "Aquí va su primera sede u obra. Es el lugar donde trabaja su gente.",
+  "id": "gresto03f",
+  "text": "Y toque Entrar a mi restaurante.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma02h",
-  "text": "El sistema ya le propone las áreas. Si una no le sirve, toque la equis para quitarla.",
+  "id": "gresto04d",
+  "text": "Arriba hay una fila de nombres. Deslícela con el dedo hasta el final, y toque Copias e instalación.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma02i",
-  "text": "Cuando esté bien, toque Continuar.",
+  "id": "gresto04f",
+  "text": "Vea: ya tiene el gorro de cocinero en su pantalla. Desde ahora, entre tocando ese gorro.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma03t",
-  "text": "Paso tres. Cree su PIN.",
+  "id": "gresto05a",
+  "text": "Esta es la pantalla de Inicio. Le dice cuánto vendió hoy, y cuántas mesas están ocupadas.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma03b",
-  "text": "Tiene que tener de cuatro a seis números. No use uno, dos, tres, cuatro, porque es la primera que cualquiera prueba.",
+  "id": "gresto05b",
+  "text": "Los números que verá son inventados, solo para enseñarle. La suya empezará en cero, y eso está bien.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma03c",
-  "text": "Ese PIN sirve para dos cosas: para entrar, y para firmar. Cuídelo como su firma.",
+  "id": "gresto05d",
+  "text": "Vender abre su carta, para tomar pedidos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma03d",
-  "text": "Anote su PIN en un papel y guárdelo en su casa.",
+  "id": "gresto05e",
+  "text": "Mesas es el dibujo de su salón.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma04t",
-  "text": "Paso cuatro. Deje un botón en su pantalla.",
+  "id": "gresto05f",
+  "text": "Pedidos es la lista de todo lo que le pidieron hoy.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma04b",
-  "text": "Abajo a la derecha, toque Más.",
+  "id": "gresto06t",
+  "text": "Paso seis. Ponga sus platos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma04c",
-  "text": "Baje, y toque Configuración.",
+  "id": "gresto06a",
+  "text": "Lo primero es su carta. Toque Más, y luego Menú.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma04d",
-  "text": "Arriba hay una fila de nombres. Deslícela con el dedo, y toque Copias.",
+  "id": "gresto06b",
+  "text": "Toque Nuevo plato.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma04e",
-  "text": "Más abajo, toque Instalar. Si le pregunta si está seguro, diga que sí.",
+  "id": "gresto06c",
+  "text": "Escriba el nombre del plato.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma04f",
-  "text": "Vea: ya tiene el casco en su pantalla. Desde ahora, entre tocando ese casco.",
+  "id": "gresto06d",
+  "text": "Si quiere, toque Subir foto. Así el cliente lo ve en su carta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma05t",
-  "text": "Paso cinco. Conozca la pantalla.",
+  "id": "gresto06e",
+  "text": "Elija la categoría: entradas, fondos, bebidas.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma05a",
-  "text": "Esta es la pantalla de Inicio. Arriba le dice cuántos días lleva sin accidentes.",
+  "id": "gresto06f",
+  "text": "Ponga el precio, con el i ge uve ya incluido.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma05d",
-  "text": "Trabajadores es la lista de su gente.",
+  "id": "gresto06g",
+  "text": "Lo demás puede quedar como está. Toque Crear plato.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma05e",
-  "text": "Inspecciones es para revisar la obra.",
+  "id": "gresto06i",
+  "text": "¿Subió un precio? Toque el plato, y se abre su ficha.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma05f",
-  "text": "Eventos es para anotar un accidente, o un peligro que alguien vio.",
+  "id": "gresto06j",
+  "text": "Cambie el número, y toque Guardar cambios.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma05g",
-  "text": "Y Más abre todo lo demás. Tóquelo.",
+  "id": "gresto06k",
+  "text": "¿Se le acabó un plato? Apague el botoncito que dice Se vende. Desaparece de la carta hasta que lo prenda otra vez.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma05h",
-  "text": "Aquí están todas las pantallas. Si se pierde, toque Inicio, y vuelve al comienzo. No se malogra nada por mirar.",
+  "id": "gresto07t",
+  "text": "Paso siete. Acomode sus mesas.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma06t",
-  "text": "Paso seis. Registre a sus trabajadores.",
+  "id": "gresto07a",
+  "text": "Toque Mesas, abajo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma06a",
-  "text": "Lo primero es su gente. Toque Trabajadores, abajo.",
+  "id": "gresto07b",
+  "text": "Cada color dice cómo está la mesa. La blanca está libre. Abajo le explica los demás colores.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma06b",
-  "text": "Toque Nuevo trabajador.",
+  "id": "gresto07c",
+  "text": "Para cambiar el dibujo, toque Editar plano.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma06c",
-  "text": "Escriba sus nombres.",
+  "id": "gresto07d",
+  "text": "Con Mesa, agrega una más.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma06d",
-  "text": "Y sus apellidos.",
+  "id": "gresto07e",
+  "text": "Arrástrela con el dedo hasta su sitio. Si la toca, le cambia el nombre y cuántas personas entran.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma06e",
-  "text": "Aquí va el número de su documento. Tiene que ser igual al de su de ene i, porque con él firmará sus charlas.",
+  "id": "gresto07f",
+  "text": "Cuando quede como su salón, toque Terminar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma06f",
-  "text": "Elija su sede, su área y su puesto.",
+  "id": "gresto08t",
+  "text": "Paso ocho. Abra la caja.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma06g",
-  "text": "Toque Guardar.",
+  "id": "gresto08a",
+  "text": "Antes de cobrar, tiene que abrir la caja. Hágalo cada mañana. Toque Más, y luego Caja.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma06h",
-  "text": "Si le falta algo, sale un mensaje rojo que le dice qué casilla llenar. Llénela, y guarde otra vez.",
+  "id": "gresto08c",
+  "text": "Cuente el sencillo que tiene para dar vuelto, y escríbalo aquí.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma06j",
-  "text": "¿Son muchos? Toque Cargar Excel.",
+  "id": "gresto08d",
+  "text": "Toque el botón de abajo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma06k",
-  "text": "Primero toque Descargar plantilla. Es una hoja lista para llenar en su computadora.",
+  "id": "gresto08e",
+  "text": "Listo. La caja está abierta, y ya puede cobrar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma06l",
-  "text": "Cuando la tenga llena, toque Elegir archivo. Antes de guardar, le muestra las filas que tienen problemas.",
+  "id": "gresto09t",
+  "text": "Paso nueve. Tome un pedido.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma07t",
-  "text": "Paso siete. Arme su IPERC.",
+  "id": "gresto09a",
+  "text": "Llegó un cliente. Toque Mesas, y luego su mesa.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma07a",
-  "text": "El IPERC es una tabla con los peligros de su trabajo. Dice qué tan grave es cada uno, y qué hace usted para controlarlo.",
+  "id": "gresto09b",
+  "text": "Toque cuántas personas son.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma07b",
-  "text": "Toque Más, y luego IPERC y riesgos.",
+  "id": "gresto09c",
+  "text": "Se abre su carta. Toque el plato que pidió.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma07c",
-  "text": "Este cuadro de colores junta sus riesgos. Rojo es lo más grave, y verde lo más leve.",
+  "id": "gresto09d",
+  "text": "Sale un número encima del plato. Es cuántos lleva.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma07d",
-  "text": "Toque Nueva matriz. Así se llama cada tabla.",
+  "id": "gresto09e",
+  "text": "Toque los demás platos. Arriba puede ir directo a Fondos o Bebidas.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma07e",
-  "text": "Póngale un nombre. Por ejemplo: Estructuras.",
+  "id": "gresto09f",
+  "text": "Cuando termine, toque Ver pedido.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma07f",
-  "text": "Elija la sede y el área. Lo demás ya viene puesto.",
+  "id": "gresto09g",
+  "text": "Aquí está todo lo que pidieron. ¿Quiere dos? Toque el más.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma07g",
-  "text": "Toque Crear matriz.",
+  "id": "gresto09h",
+  "text": "¿Lo quiere sin cebolla? Toque el lapicito de ese plato.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma07h",
-  "text": "Ahora, los peligros. Toque Agregar peligro.",
+  "id": "gresto09i",
+  "text": "Toque Sin cebolla, o escriba otra cosa. Y toque Aceptar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma07i",
-  "text": "En Tarea, escriba qué está haciendo la persona.",
+  "id": "gresto09j",
+  "text": "Lea el pedido en voz alta al cliente. Si está bien, toque A cocina.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma07j",
-  "text": "En Peligro, escriba qué puede causar daño.",
+  "id": "gresto09k",
+  "text": "Listo. La cocina ya lo tiene. Si después piden algo más, vuelva a entrar a la mesa, y agréguelo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma07k",
-  "text": "Y en Riesgo, qué puede pasar.",
+  "id": "gresto10t",
+  "text": "Paso diez. La pantalla de cocina.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma07l",
-  "text": "Baje. En Probabilidad, elija qué tan fácil es que ocurra. En Severidad, qué tan grave sería.",
+  "id": "gresto10a",
+  "text": "En la cocina, toque Más, y luego Cocina.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma07m",
-  "text": "El sistema hace la cuenta solo. Aquí salió Alto.",
+  "id": "gresto10b",
+  "text": "Lo mejor es tener una tablet ahí, siempre con esta pantalla abierta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma07n",
-  "text": "Escriba qué va a hacer para controlarlo. Lo de arriba protege más, y el equipo personal va al final.",
+  "id": "gresto10c",
+  "text": "Cada cuadro es un pedido. Arriba dice la mesa, y cuánto tiempo lleva esperando.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma07o",
-  "text": "Elija otra vez, pensando ya con esas medidas. Vea: bajó a verde.",
+  "id": "gresto10d",
+  "text": "Cuando empieza a cocinar, toca Empezar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma07p",
-  "text": "Toque Guardar.",
+  "id": "gresto10e",
+  "text": "Cuando el plato sale, toca Todo listo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma07q",
-  "text": "Cuando termine con todos los peligros, toque Enviar a revisión.",
+  "id": "gresto10f",
+  "text": "Se pone verde. El mozo lo lleva, y se toca Entregado al mozo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma07r",
-  "text": "Otra persona la lee, y toca Aprobar con su propio PIN.",
+  "id": "gresto11t",
+  "text": "Paso once. Cobre la cuenta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma07s",
-  "text": "Una matriz aprobada ya no se cambia. Si algo cambió en el trabajo, ábrala, y toque Nueva versión. La anterior queda guardada.",
+  "id": "gresto11a",
+  "text": "Le piden la cuenta. Toque Mesas, y luego la mesa.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma08t",
-  "text": "Paso ocho. Haga una inspección.",
+  "id": "gresto11b",
+  "text": "Toque Cobrar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma08a",
-  "text": "Una inspección es salir a mirar, y anotar qué está bien y qué está mal. Toque Inspecciones, abajo.",
+  "id": "gresto11c",
+  "text": "Elija cómo le pagan. Aquí, en efectivo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma08b",
-  "text": "Toque Inspeccionar ahora.",
+  "id": "gresto11d",
+  "text": "Escriba con cuánto paga. El cliente le dio ciento veinte.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma08c",
-  "text": "En Lista de verificación, elija qué va a revisar. Ya vienen las preguntas listas.",
+  "id": "gresto11e",
+  "text": "El sistema le dice cuánto vuelto dar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma08d",
-  "text": "Elija el área, y escriba el lugar exacto.",
+  "id": "gresto11f",
+  "text": "Toque Registrar pago.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma08e",
-  "text": "Toque Empezar ahora.",
+  "id": "gresto11g",
+  "text": "Cuenta cobrada. Si tiene impresora, puede imprimir el ticket. Y toque Listo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma08f",
-  "text": "Lea cada punto con calma. Si está bien, toque Cumple.",
+  "id": "gresto11h",
+  "text": "La mesa queda azul: hay que limpiarla. Cuando esté limpia, tóquela.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma08g",
-  "text": "Si está mal, toque No cumple.",
+  "id": "gresto11i",
+  "text": "Y toque Ya está limpia. Queda blanca, para el siguiente cliente.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma08h",
-  "text": "Escriba qué encontró.",
+  "id": "gresto12t",
+  "text": "Paso doce. Yape, dividir y boleta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma08i",
-  "text": "Toque la cámara, y tome una foto. Vale más que muchas palabras.",
+  "id": "gresto12a",
+  "text": "Si le pagan con Yape, tóquelo en la pantalla de cobrar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma08j",
-  "text": "Ahí mismo toque Crear acción, para que alguien lo corrija.",
+  "id": "gresto12b",
+  "text": "Cuidado: el sistema no revisa su Yape. Mire en su celular que la plata llegó, y recién registre el pago.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma08k",
-  "text": "Escriba qué se va a hacer.",
+  "id": "gresto12c",
+  "text": "¿Cada uno paga su parte? Toque Partes, y ponga entre cuántos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma08l",
-  "text": "Toque Crear acción.",
+  "id": "gresto12d",
+  "text": "¿Cada uno paga lo que comió? Toque Por platos, y marque los de esa persona.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma08m",
-  "text": "Listo. El sistema le puso un número, para que no se pierda.",
+  "id": "gresto12e",
+  "text": "Ojo: el ticket no es una boleta. La boleta o la factura la emite donde siempre lo hace.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma08n",
-  "text": "Responda todos los puntos. Si se salta uno, no le deja terminar.",
+  "id": "gresto12f",
+  "text": "Después anota aquí su número, en Anotar boleta o factura.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma08o",
-  "text": "Al final toque Firmar y cerrar.",
+  "id": "gresto13t",
+  "text": "Paso trece. Para llevar y delivery.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma08p",
-  "text": "Escriba su PIN, y toque el visto bueno. Esa es su firma. Después ya nadie lo puede cambiar.",
+  "id": "gresto13a",
+  "text": "Si es para llevar, toque Vender, elija los platos, y arriba marque Para llevar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma09t",
-  "text": "Paso nueve. Corrija lo que falla.",
+  "id": "gresto13b",
+  "text": "Si es delivery, toque Más, y luego Delivery.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma09a",
-  "text": "Todo lo que salió mal está en un solo sitio. Toque Más, y luego Acciones correctivas.",
+  "id": "gresto13c",
+  "text": "Toque Pedido por teléfono, y elija los platos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma09b",
-  "text": "Aquí ve cuántas están abiertas, y cuántas ya se vencieron.",
+  "id": "gresto13d",
+  "text": "Toque Datos de entrega.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma09c",
-  "text": "Toque una para abrirla.",
+  "id": "gresto13e",
+  "text": "Escriba el celular, el nombre y la dirección. Elija la zona, y el sistema suma el envío.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma09d",
-  "text": "Si todavía no tiene responsable, toque Editar.",
+  "id": "gresto13f",
+  "text": "Toque Guardar, y después A cocina.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma09e",
-  "text": "Elija quién la va a corregir, y hasta qué día.",
+  "id": "gresto13g",
+  "text": "Cuando está listo, toque Asignar, y elija quién lo lleva.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma09f",
-  "text": "Toque Guardar.",
+  "id": "gresto13h",
+  "text": "Al salir el repartidor, toque Sale a entregar. Y cuando llegó, Entregado.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma09g",
-  "text": "Para que se entere, use Avisar al responsable. Se abre su WhatsApp con el mensaje escrito, y usted lo envía.",
+  "id": "gresto13i",
+  "text": "Lo que cobra por cada zona se pone en Zonas y tarifas.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma09h",
-  "text": "Quien la corrige toca Empezar.",
+  "id": "gresto14t",
+  "text": "Paso catorce. Su carta con código QR.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma09i",
-  "text": "Cuando termina, agrega la foto de cómo quedó.",
+  "id": "gresto14a",
+  "text": "El cliente puede ver su carta, y hasta pedir, con su propio celular.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma09j",
-  "text": "Y toca Pedir validación.",
+  "id": "gresto14b",
+  "text": "Primero hay que conectar el sistema a internet. En Configuración, Equipos y carta, toque Conectar ahora.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma09k",
-  "text": "Sin foto o sin un avance escrito, no lo deja seguir. Así nadie dice que hizo algo, sin mostrarlo.",
+  "id": "gresto14c",
+  "text": "Después vaya a Menú, y toque Carta y cu erre.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma09l",
-  "text": "Al final, otra persona va al lugar, comprueba, y toca Validar cierre.",
+  "id": "gresto14d",
+  "text": "Toque Imprimir cu erre de cada mesa, y pegue uno en cada mesa.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma10t",
-  "text": "Paso diez. Registre un accidente o un peligro.",
+  "id": "gresto14e",
+  "text": "Si quiere que pidan solos, prenda Recibir pedidos desde la carta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma10a",
-  "text": "Si pasó algo, o si vio un peligro, toque Eventos, abajo.",
+  "id": "gresto14f",
+  "text": "El cliente apunta con su cámara, elige, y toca Enviar pedido.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma10b",
-  "text": "Toque Registrar evento.",
+  "id": "gresto14g",
+  "text": "A usted le llega en Pedidos. Nada va a la cocina hasta que usted toque Aceptar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma10c",
-  "text": "Elija qué ocurrió. Accidente, si alguien se lastimó. Incidente, si casi pasa.",
+  "id": "gresto15t",
+  "text": "Paso quince. Cierre la caja.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma10d",
-  "text": "Aquí vimos algo peligroso, y nadie se cayó. Tocamos Condición insegura.",
+  "id": "gresto15a",
+  "text": "Si durante el día saca plata, por ejemplo para el gas, anótelo. En Caja, toque Salida.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma10e",
-  "text": "Ponga el área, y el lugar exacto.",
+  "id": "gresto15b",
+  "text": "Ponga cuánto y para qué, y toque Registrar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma10f",
-  "text": "En Descripción, cuente qué pasó, en orden y sin echarle la culpa a nadie.",
+  "id": "gresto15c",
+  "text": "En la noche, toque Cerrar caja.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma10g",
-  "text": "Y debajo, qué se hizo en ese momento.",
+  "id": "gresto15d",
+  "text": "Cuente los billetes y las monedas, y escriba cuánto hay de verdad.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma10h",
-  "text": "Si puede, agregue una foto.",
+  "id": "gresto15e",
+  "text": "El sistema compara. Si la diferencia es cero, todo cuadra. Toque Cerrar caja.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma10i",
-  "text": "Toque Guardar.",
+  "id": "gresto15f",
+  "text": "Si falta o sobra plata, le pide que escriba por qué. No se asuste: a todos les pasa. Escríbalo, y siga.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma10j",
-  "text": "Ya quedó con su número. Para buscar la causa, toque Atender, y conteste lo que le pregunta.",
+  "id": "gresto15g",
+  "text": "Sale el resumen de su día. Puede imprimirlo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma10k",
-  "text": "Cuidado con esto. Un accidente mortal, o un incidente peligroso, tiene un plazo de veinticuatro horas para avisar. El sistema se lo recuerda, pero el aviso oficial lo hace usted.",
+  "id": "gresto16t",
+  "text": "Paso dieciséis. Inventario y recetas.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma11t",
-  "text": "Paso once. Que cualquiera pueda avisar.",
+  "id": "gresto16a",
+  "text": "Esto es opcional, pero le dice cuánto gana de verdad. Toque Más, y luego Inventario.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma11a",
-  "text": "Sus trabajadores también pueden avisar, sin usuario y sin clave. En Eventos, toque Código cu erre.",
+  "id": "gresto16b",
+  "text": "Toque Nuevo insumo. Un insumo es lo que compra: papa, pollo, aceite.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma11b",
-  "text": "Elija la obra.",
+  "id": "gresto16c",
+  "text": "Ponga el nombre, cuánto le cuesta, y cuánto tiene hoy. Toque Guardar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma11c",
-  "text": "Sale este cuadro de puntitos. Toque Imprimir, y péguelo donde todos lo vean.",
+  "id": "gresto16d",
+  "text": "La receta dice cuánto lleva cada plato. Así, al cobrar, el almacén baja solo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma11d",
-  "text": "El trabajador le apunta con la cámara de su celular, cuenta qué vio, y lo envía. A usted le llega en Eventos.",
+  "id": "gresto16e",
+  "text": "Toque Más, Recetas, y Nueva receta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma11e",
-  "text": "Si el cuadro no abre en otro celular, es porque su sistema no está conectado. Más adelante le enseño a conectarlo.",
+  "id": "gresto16f",
+  "text": "Elija cada ingrediente, y la cantidad. Abajo sale cuánto le cuesta una porción.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma12t",
-  "text": "Paso doce. Saque un permiso de trabajo.",
+  "id": "gresto16g",
+  "text": "Cuando algo se malogra, anótelo en Merma. Y una vez al mes, cuente todo en Conteo físico.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma12a",
-  "text": "Para trabajos peligrosos, como altura o soldadura, se pide permiso antes. Toque Más, y luego Permisos de trabajo.",
+  "id": "gresto17t",
+  "text": "Paso diecisiete. Su personal.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma12b",
-  "text": "Toque Nuevo permiso.",
+  "id": "gresto17a",
+  "text": "Cada persona debe tener su propio PIN. Toque Más, y luego Personal.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma12c",
-  "text": "Elija qué trabajo es. Aquí, Trabajo en altura.",
+  "id": "gresto17b",
+  "text": "Toque Nueva persona.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma12d",
-  "text": "Escriba la tarea.",
+  "id": "gresto17c",
+  "text": "Escriba su nombre, y elija qué hace: mozo, cajero, cocina.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma12e",
-  "text": "Ponga el día, y desde qué hora hasta qué hora.",
+  "id": "gresto17d",
+  "text": "Que esa persona invente su PIN, y que solo ella lo sepa. Toque Guardar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma12f",
-  "text": "Elija quiénes van a trabajar, y toque Listo.",
+  "id": "gresto17e",
+  "text": "En Roles y permisos, usted decide quién puede cobrar, y quién puede hacer descuentos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma12g",
-  "text": "Si a alguien le falta algo, el sistema le avisa en amarillo. Avisa, pero quien decide es la persona que firma.",
+  "id": "gresto17f",
+  "text": "El plan Básico permite hasta cuatro usuarios. El Completo, los que quiera.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma12h",
-  "text": "Conteste cada pregunta. Marque Sí solamente si usted lo revisó con sus propios ojos.",
+  "id": "gresto18t",
+  "text": "Paso dieciocho. Gastos y reportes.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma12i",
-  "text": "Suba, y toque Pedir autorización.",
+  "id": "gresto18a",
+  "text": "Los gastos grandes, como alquiler, luz y sueldos, van en Finanzas. Toque el botón Gasto.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma12j",
-  "text": "Firme con su PIN.",
+  "id": "gresto18b",
+  "text": "Ahí mismo ve el resultado del mes: lo que vendió, menos lo que gastó.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma12k",
-  "text": "Ahora otra persona lo revisa, y lo autoriza con su PIN. Si lo pidió usted, no lo puede autorizar usted mismo.",
+  "id": "gresto18c",
+  "text": "Para ver sus ventas, toque Más, y luego Reportes be i.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma12l",
-  "text": "Cuando termine el trabajo, abra el permiso, y toque Cerrar permiso.",
+  "id": "gresto18d",
+  "text": "Elija las fechas, y aquí, qué quiere ver.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma13t",
-  "text": "Paso trece. Entregue equipos con firma.",
+  "id": "gresto18e",
+  "text": "Este dice cuáles son sus platos más vendidos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma13a",
-  "text": "Los e pe pe son los cascos, lentes, guantes y botas. Toque Más, y luego e pe pe.",
+  "id": "gresto18f",
+  "text": "Para guardarlo o entregarlo, toque Excel o pe de efe.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma13b",
-  "text": "Cuando le llegan equipos nuevos, toque Ingreso, y anote cuántos son.",
+  "id": "gresto19t",
+  "text": "Paso diecinueve. Úselo en otro equipo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma13c",
-  "text": "Aquí le dice a quién ya le toca cambio.",
+  "id": "gresto19a",
+  "text": "¿Quiere que el mozo use su celular, y la cocina una tablet? Sí se puede. Hay que conectar los equipos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma13d",
-  "text": "En el nombre de la persona, toque Reponer.",
+  "id": "gresto19b",
+  "text": "En el equipo principal, vaya a Más, Configuración, y Equipos y carta. La primera vez, toque Conectar ahora.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma13e",
-  "text": "Revise qué le va a entregar, y cuántos.",
+  "id": "gresto19d",
+  "text": "Elija uso completo, o solo salón y cocina.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma13f",
-  "text": "Dele el celular al trabajador, para que firme con el dedo en este cuadro.",
+  "id": "gresto19f",
+  "text": "En el otro equipo, apunte la cámara a ese cuadro. O toque Unir este equipo a mi restaurante, y escriba el código.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma13g",
-  "text": "Toque Registrar entrega.",
+  "id": "gresto19g",
+  "text": "Todos ven lo mismo. Si uno se queda sin internet, sigue vendiendo, y se pone al día cuando vuelve la señal.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma13h",
-  "text": "Sale su constancia, ya firmada. Puede imprimirla, o descargarla.",
+  "id": "gresto20t",
+  "text": "Paso veinte. Guarde una copia.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma14t",
-  "text": "Paso catorce. Capacite a su gente.",
+  "id": "gresto20b",
+  "text": "Por eso, una vez por semana, vaya a Más, Configuración, y Copias e instalación.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma14a",
-  "text": "Toque Más, y luego Capacitaciones.",
+  "id": "gresto20c",
+  "text": "Toque Descargar copia. Se guarda un archivo en su equipo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma14b",
-  "text": "Toque Programar.",
+  "id": "gresto20d",
+  "text": "Pase ese archivo a una memoria u ese be, o a su Google Drive.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma14c",
-  "text": "Elija el curso o la charla.",
+  "id": "gresto21t",
+  "text": "Paso veintiuno. Si olvidó su PIN.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma14d",
-  "text": "Ponga el día y la hora.",
+  "id": "gresto22t",
+  "text": "Paso veintidós. Si algo sale mal.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma14e",
-  "text": "Para decir quiénes van, toque Elegir.",
+  "id": "gresto22a",
+  "text": "Si dice Sin internet, siga vendiendo tranquilo. Se guarda en su equipo, y se envía solo cuando vuelve la señal.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma14f",
-  "text": "Marque a cada persona, y toque Listo.",
+  "id": "gresto22b",
+  "text": "Si no le deja cobrar, seguro falta abrir la caja.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma14g",
-  "text": "Toque Programar, abajo.",
+  "id": "gresto22c",
+  "text": "Si un plato no aparece, revise en Menú que Se vende esté encendido.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma14h",
-  "text": "Ya está. El día de la charla, ábrala, y toque Firmar por cu erre.",
+  "id": "gresto22d",
+  "text": "Si abre el enlace en otro celular y no ve sus platos, no se asuste. Están en el primer equipo. Conéctelo como le enseñé.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma14i",
-  "text": "Cada persona le apunta con su celular, escribe su documento, y firma su asistencia.",
+  "id": "gresto23t",
+  "text": "Paso veintitrés. Su día, en resumen.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma14j",
-  "text": "Cuando todos firmaron, toque Cerrar y firmar. Ahí mismo salen la lista y los certificados.",
+  "id": "gresto23a",
+  "text": "Repasemos su día. Antes de abrir: entre con su PIN, y abra la caja.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma14k",
-  "text": "En Pendientes por persona, ve a quién le falta un curso.",
+  "id": "gresto23b",
+  "text": "Cuando llega un cliente: toque la mesa, los platos, y A cocina.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma15t",
-  "text": "Paso quince. Contratistas y documentos.",
+  "id": "gresto23c",
+  "text": "Cuando pide la cuenta: toque la mesa, Cobrar, y después Ya está limpia.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma15a",
-  "text": "Si trabaja con otras empresas, toque Más, y luego Contratistas.",
+  "id": "gresto23e",
+  "text": "Las compras y proveedores, los varios locales y la ayuda con inteligencia artificial vienen solo en el plan Completo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gssoma15b",
-  "text": "Aquí ve cuáles están en regla, y cuáles tienen observaciones.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma15c",
-  "text": "Al abrir una, ve cada documento: el que está vigente, y el que falta.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma15d",
-  "text": "Con Pedir documentos, se abre su WhatsApp con la lista de lo que falta. Usted lo envía.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma15e",
-  "text": "Ahora los papeles de su propia empresa. Toque Más, y luego Documentos y normativa.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma15f",
-  "text": "Es una lista de lo que debe tener. Le dice qué está vigente, y qué venció.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma15g",
-  "text": "Donde dice Falta, toque Subir.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma15h",
-  "text": "Escriba el nombre, y ponga hasta cuándo vale. Así le avisa antes de que venza.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma15i",
-  "text": "Toque Adjuntar, y elija el archivo o la foto.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma15j",
-  "text": "Y toque Guardar.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma16t",
-  "text": "Paso dieciséis. Descargue sus reportes.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma16a",
-  "text": "Para mostrarle a su jefe cómo van, toque Más, y luego Reportes e indicadores.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma16b",
-  "text": "Arriba elige las fechas. Abajo ve los accidentes, las inspecciones y lo que se corrigió.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma16c",
-  "text": "Para entregarlo, toque Excel o pe de efe.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma16d",
-  "text": "Los índices de frecuencia y severidad necesitan las horas trabajadas de cada mes. Se anotan en la pestaña Accidentabilidad.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma17t",
-  "text": "Paso diecisiete. Úselo en otro equipo.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma17a",
-  "text": "¿Quiere verlo también en su computadora, o en el celular de otra persona? Sí se puede. Hay que conectar los equipos.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma17b",
-  "text": "En su celular, el primero, toque Más, Configuración, y Equipos. La primera vez, toque Conectar ahora.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma17c",
-  "text": "Después toque Agregar equipo.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma17d",
-  "text": "Elija Oficina, o Solo campo. Solo campo no recibe los datos de salud.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma17e",
-  "text": "Sale un cuadro de puntitos y un código. Dura quince minutos, y sirve una sola vez.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma17f",
-  "text": "En el otro equipo, apunte la cámara a ese cuadro. O toque Unir este equipo a mi empresa, y escriba el código.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma17g",
-  "text": "Los dos equipos ven lo mismo. Si uno se queda sin internet, sigue trabajando, y se pone al día cuando vuelve la señal.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma17h",
-  "text": "A cada persona, créele su propio usuario. En Configuración, Usuarios y permisos, toque Usuario, elija su cargo, y su PIN.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma18t",
-  "text": "Paso dieciocho. Guarde una copia.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma18a",
-  "text": "Esto es muy importante. Si usa un solo equipo, sus datos viven en ese equipo. Si se pierde o se malogra, sin copia no se recuperan.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma18b",
-  "text": "Por eso, una vez por semana, vaya a Más, Configuración, y Copias.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma18c",
-  "text": "Toque Descargar copia.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma18d",
-  "text": "Invente una contraseña para la copia, y escríbala dos veces. Toque Continuar, y se descarga un archivo.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma18e",
-  "text": "Ojo: esa contraseña es solo de la copia. Anótela también. Si la olvida, nadie la puede abrir.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma18f",
-  "text": "Guarde el archivo en una memoria u ese be, o envíeselo a su propio correo.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma19t",
-  "text": "Paso diecinueve. Si olvidó su PIN.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma19a",
-  "text": "Prepárese hoy, mientras todavía lo recuerda. En Configuración, Usuarios y permisos, baje hasta el final.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma19b",
-  "text": "Toque Crear mi código.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma20t",
-  "text": "Paso veinte. Si algo sale mal.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma20b",
-  "text": "Si no le deja firmar, falta un dato, o su usuario no tiene ese permiso. Lea el mensaje de abajo.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma20c",
-  "text": "Si la pantalla se queda quieta, cierre el sistema, y vuelva a abrirlo desde el casco. Lo guardado sigue ahí.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma20d",
-  "text": "Si abre el enlace en otro celular y no ve a sus trabajadores, no se asuste. Están en el primer equipo. Conéctelo como le enseñé.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma21t",
-  "text": "Paso veintiuno. Su día, en resumen.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma21a",
-  "text": "Repasemos. En la mañana: entre con su PIN, y mire qué está atrasado.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma21b",
-  "text": "En la obra: toque Inspeccionar ahora, y lo que falla, conviértalo en una acción.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma21c",
-  "text": "Si pasa algo: toque Eventos, y regístrelo el mismo día.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma21d",
-  "text": "Una vez por semana: mire las acciones vencidas, y descargue su copia.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma21e",
-  "text": "El mapa de riesgos, la salud ocupacional, el plan anual y otras pantallas vienen solo en el plan Completo.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma21f",
-  "text": "El sistema le ayuda a tener todo en orden. Pero lo que usted registra y firma es su responsabilidad.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gssoma21g",
-  "text": "Eso es todo. Vaya despacio: en una semana le saldrá solo. Gracias por confiar en Esóma Pro tres sesenta.",
+  "id": "gresto23f",
+  "text": "Eso es todo. Vaya despacio: en una semana le saldrá solo. Gracias por confiar en Resto Pro tres sesenta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
