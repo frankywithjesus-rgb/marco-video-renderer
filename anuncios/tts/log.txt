@@ -1,6 +1,2 @@
-rgx_p1 edge es-PE-AlexNeural
-rgx_p2 edge es-PE-AlexNeural
-rgx_p3 edge es-PE-AlexNeural
-rgx_i1 edge es-PE-AlexNeural
-rgx_i2 edge es-PE-AlexNeural
-rgx_i3 edge es-PE-AlexNeural
+godonto06e2 edge es-PE-AlexNeural
+godonto06g2 edge es-PE-AlexNeural
