@@ -1,1255 +1,1191 @@
 [
  {
-  "id": "gtaller00a",
-  "text": "Hola. Bienvenido a Taller Pro tres sesenta, el sistema que le ayuda con sus vehículos, sus repuestos y su caja.",
+  "id": "gterapia00a",
+  "text": "Hola. Bienvenido a Terapia Pro tres sesenta, el sistema que le ayuda con sus pacientes, sus citas y sus pagos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller01c",
-  "text": "Ábralo en su equipo principal, el que más va a usar en el taller.",
+  "id": "gterapia01c",
+  "text": "Ábralo en su equipo principal, el que más va a usar. Ese equipo queda activado.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller01d",
-  "text": "Toque el enlace una sola vez y espere unos segundos. Su plan se activa solo.",
+  "id": "gterapia02t",
+  "text": "Paso dos. Cree su centro.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller02t",
-  "text": "Paso dos. Registre su taller.",
+  "id": "gterapia02a",
+  "text": "Se abrirá esta pantalla. Toque Crear mi centro.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller02a",
-  "text": "Se abrirá esta pantalla. Toque Registrar mi taller.",
+  "id": "gterapia02b",
+  "text": "Marque todas las áreas que atiende. Puede ser una, o varias.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller02b",
-  "text": "Elija qué tipo de taller tiene. Toque el que más se parece.",
+  "id": "gterapia02c",
+  "text": "Cada área trae sus propias fichas. Después puede agregar otras. Toque Continuar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller02c",
-  "text": "Deje esto en verde. Así su taller empieza con una lista de servicios y repuestos, y usted solo cambia los precios.",
+  "id": "gterapia02d",
+  "text": "Escriba el nombre de su centro o consultorio.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller02e",
-  "text": "Escriba el nombre de su taller.",
+  "id": "gterapia02f",
+  "text": "Ponga cuántos consultorios tiene, y cuánto cobra por una sesión. Con eso se crean sus precios.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller02f",
-  "text": "Las casillas que dicen opcional las puede dejar vacías. Toque Continuar.",
+  "id": "gterapia03a",
+  "text": "Escriba su nombre. Si usted atiende pacientes, marque también sus áreas.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller03f",
-  "text": "Y toque Entrar a mi taller.",
+  "id": "gterapia03e",
+  "text": "Con ese PIN entra, y también firma sus informes. Anótelo en un papel, y guárdelo en su casa.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller03g",
-  "text": "Cada vez que entre, le pedirá su PIN. Escríbalo, toque el visto bueno, y ya está adentro.",
+  "id": "gterapia03f",
+  "text": "Y toque Entrar a mi centro.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller04b",
-  "text": "Con su taller abierto, toque los tres puntitos de arriba. En un iPhone, toque el cuadrito con la flecha.",
+  "id": "gterapia04f",
+  "text": "Vea: ya tiene la cabecita con la flor en su pantalla. Desde ahora, entre tocando ahí.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller04d",
-  "text": "Vea: ya tiene el carrito en su pantalla. Desde ahora, entre tocando ese carrito.",
+  "id": "gterapia05a",
+  "text": "Esta es la pantalla de Inicio. Le dice cuántos pacientes atiende, y cuánto cobró en el mes.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller05a",
-  "text": "Esta es la pantalla de Inicio. Le dice cuántos vehículos tiene en el taller, y cuánto vendió en el mes.",
+  "id": "gterapia05d",
+  "text": "Pacientes es la lista de todas las personas que atiende.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller05b",
-  "text": "Los números que verá son inventados, solo para enseñarle. Los suyos empezarán en cero, y eso está bien.",
+  "id": "gterapia05f",
+  "text": "Sesiones es donde escribe lo que hizo con cada paciente.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller05d",
-  "text": "Órdenes son los vehículos que están ahora en su taller.",
+  "id": "gterapia06t",
+  "text": "Paso seis. Agregue a su equipo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller05e",
-  "text": "Cotizaciones son los precios que le pasó a cada cliente.",
+  "id": "gterapia06a",
+  "text": "Si trabaja solo, pase al siguiente paso. Si no, toque Más, y luego Equipo profesional.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller05f",
-  "text": "Vehículos guarda la historia de cada placa.",
+  "id": "gterapia06b",
+  "text": "Toque Agregar persona.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller06t",
-  "text": "Paso seis. Ponga sus precios.",
+  "id": "gterapia06c",
+  "text": "Escriba su nombre, y en Rol elija qué hace: terapeuta, psicólogo, recepción.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller06a",
-  "text": "Lo primero son sus precios. Toque Más, y luego Servicios y precios.",
+  "id": "gterapia06d",
+  "text": "Que esa persona invente su PIN, y que solo ella lo sepa.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller06b",
-  "text": "Ya hay una lista. Son precios de referencia: revíselos, y ponga los suyos.",
+  "id": "gterapia06e",
+  "text": "Marque qué especialidad atiende.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller06c",
-  "text": "Para cambiar uno, tóquelo.",
+  "id": "gterapia06f",
+  "text": "Arriba, en Horario, ponga qué días y a qué horas trabaja. Así el sistema sabe cuándo está libre.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller06d",
-  "text": "Borre el precio anterior, y escriba el suyo, con el i ge uve ya incluido.",
+  "id": "gterapia06g",
+  "text": "En Foto y firma, la persona firma con el dedo. Esa firma sale en sus informes.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller06g",
-  "text": "¿Falta uno? Toque Nuevo servicio.",
+  "id": "gterapia06i",
+  "text": "En Permisos por rol, usted decide qué puede ver cada uno. De fábrica, cada profesional solo ve lo clínico de sus pacientes.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller06h",
-  "text": "Escriba el nombre, y su precio de mano de obra.",
+  "id": "gterapia07t",
+  "text": "Paso siete. Registre a un paciente.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller06i",
-  "text": "Si ese trabajo se repite cada cierto tiempo, prenda este botoncito. En el plan Completo, el sistema le avisa a quién le toca volver.",
+  "id": "gterapia07a",
+  "text": "Toque Pacientes, y luego Nuevo paciente.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller06j",
-  "text": "Si le sale en rojo Escribe el nombre, llene esa casilla, y toque Guardar otra vez.",
+  "id": "gterapia07b",
+  "text": "Escriba sus nombres y sus apellidos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller06k",
-  "text": "¿Tiene muchos servicios? Con Cargar los sube todos juntos desde un Excel.",
+  "id": "gterapia07c",
+  "text": "Ponga su fecha de nacimiento, su documento y su celular.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller07t",
-  "text": "Paso siete. Ponga sus repuestos.",
+  "id": "gterapia07d",
+  "text": "Más abajo, anote a la mamá, al papá o a quien lo cuida. Si es menor de edad, no se lo salte.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller07a",
-  "text": "Ahora, lo que tiene en su almacén. Toque Más, y luego Repuestos e inventario.",
+  "id": "gterapia07e",
+  "text": "Elija qué especialidad necesita, quién lo atiende, y por qué viene.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller07b",
-  "text": "Toque Nuevo repuesto.",
+  "id": "gterapia07f",
+  "text": "Toque Registrar paciente.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller07c",
-  "text": "Escriba el nombre.",
+  "id": "gterapia07g",
+  "text": "Si le sale en rojo Escribe nombres y apellidos, suba, y llene esas casillas.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller07d",
-  "text": "Ponga cuánto le cuesta a usted, y a cuánto lo vende.",
+  "id": "gterapia07h",
+  "text": "Esta es su ficha. Aquí queda todo: citas, sesiones, informes y pagos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller07e",
-  "text": "Aquí, cuántos tiene hoy en el estante.",
+  "id": "gterapia07i",
+  "text": "¿Se equivocó en algo? Toque Editar, corrija, y guarde.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller07f",
-  "text": "En stock mínimo ponga con cuántos quiere que le avise. Aquí, cuando queden dos.",
+  "id": "gterapia08t",
+  "text": "Paso ocho. El permiso firmado.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller07g",
-  "text": "Lo demás puede quedar vacío. Toque Guardar.",
+  "id": "gterapia08a",
+  "text": "Antes de atender, haga firmar la autorización. En la ficha, deslice la fila, y toque Familia.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller07h",
-  "text": "¿Contó, y no hay los que dice el sistema? Toque el repuesto, y luego Ajustar stock.",
+  "id": "gterapia08b",
+  "text": "En Autorizaciones, toque Nueva.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller07i",
-  "text": "Escriba cuántos hay de verdad, y el motivo. El motivo es obligatorio.",
+  "id": "gterapia08c",
+  "text": "Elija quién firma. El texto ya viene escrito. Léalo, y cámbielo si hace falta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller08t",
-  "text": "Paso ocho. Reciba un vehículo.",
+  "id": "gterapia08d",
+  "text": "Dele el celular para que firme con el dedo. Y toque Guardar autorización.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller08a",
-  "text": "Llegó un cliente. Toque Órdenes, y luego Nueva orden.",
+  "id": "gterapia08e",
+  "text": "Queda guardada. La puede imprimir, o bajar en pe de efe.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller08b",
-  "text": "Escriba la placa, y toque Buscar.",
+  "id": "gterapia09t",
+  "text": "Paso nueve. Programe una cita.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller08c",
-  "text": "Si ese carro ya vino antes, sus datos salen solos. No tiene que escribirlos.",
+  "id": "gterapia09a",
+  "text": "Toque Agenda, y luego Nueva cita.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller08d",
-  "text": "Si es la primera vez, se abre esta ficha. Ponga la marca, el modelo y el año.",
+  "id": "gterapia09b",
+  "text": "Toque Elegir paciente, y búsquelo por su nombre.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller08e",
-  "text": "Y más abajo, el nombre y el celular del dueño. Toque Guardar.",
+  "id": "gterapia09c",
+  "text": "Tóquelo en la lista.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller08f",
-  "text": "Ahora, por qué viene. Toque una de estas frases, o escríbalo usted.",
+  "id": "gterapia09d",
+  "text": "Si sale este aviso rojo, no se asuste: esa hora ya está ocupada.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller08g",
-  "text": "Anote el kilometraje, y para cuándo lo prometió.",
+  "id": "gterapia09e",
+  "text": "Abajo le muestra las horas libres. Toque la que le quede bien.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller09t",
-  "text": "Paso nueve. Anote cómo llegó.",
+  "id": "gterapia09f",
+  "text": "Y toque Programar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller09a",
-  "text": "Este paso lo protege de reclamos. Hágalo con el cliente al lado.",
+  "id": "gterapia09g",
+  "text": "¿Viene todas las semanas? Prenda Repetir cada semana, y elija los días y cuántas citas.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller09b",
-  "text": "Marque cuánta gasolina trae.",
+  "id": "gterapia09h",
+  "text": "Se crean todas de una vez.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller09c",
-  "text": "¿Tiene un golpe? Toque Golpe, y después toque en el dibujo, donde está.",
+  "id": "gterapia09i",
+  "text": "¿Es un taller con varios? Arriba, toque Grupal, y agregue a los pacientes.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller09d",
-  "text": "Si trae todo completo, toque Todo conforme. Si algo falta, márquelo en su fila.",
+  "id": "gterapia10t",
+  "text": "Paso diez. Mire y recuerde sus citas.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller09e",
-  "text": "Más abajo, escriba qué deja adentro, y tome fotos.",
+  "id": "gterapia10a",
+  "text": "En Agenda puede ver sus citas por día, por semana, o en una lista.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller09f",
-  "text": "Dele el celular al cliente para que firme con el dedo.",
+  "id": "gterapia10b",
+  "text": "Horas libres le dice cuándo tiene espacio, si alguien lo llama.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller09g",
-  "text": "Y toque Recibir vehículo.",
+  "id": "gterapia10c",
+  "text": "Para que no se olviden, toque Recordar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller09h",
-  "text": "Listo. Ese número es su orden de trabajo.",
+  "id": "gterapia10d",
+  "text": "Toque el botón verde. Se abre su WhatsApp con el mensaje ya escrito, y usted lo envía.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller10t",
-  "text": "Paso diez. Escriba qué tiene.",
+  "id": "gterapia10e",
+  "text": "Si le contesta que sí, toque Confirmó.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller10a",
-  "text": "Arriba ve nueve pasos. El azul es el que toca ahora. No tiene que memorizarlos: el sistema lo va llevando.",
+  "id": "gterapia11t",
+  "text": "Paso once. Cuando llega el paciente.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller10b",
-  "text": "Revise el carro, y escriba qué encontró.",
+  "id": "gterapia11a",
+  "text": "Toque su cita en la agenda. Se abre esta ventana.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller10c",
-  "text": "En Hallazgos anote cada problema, y marque si es urgente, si puede esperar, o si está bien.",
+  "id": "gterapia11b",
+  "text": "Si vino, toque Asistió.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller10d",
-  "text": "Baje, y toque Terminar diagnóstico.",
+  "id": "gterapia11c",
+  "text": "Si tiene un paquete, se descuenta una sesión sola, y le dice cuántas quedan.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller11t",
-  "text": "Paso once. Haga la cotización.",
+  "id": "gterapia11d",
+  "text": "Si no llegó, toque No vino.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller11a",
-  "text": "Ahora el precio. Toque Preparar cotización.",
+  "id": "gterapia11e",
+  "text": "Si le avisó que no puede, toque Cancelar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller11b",
-  "text": "Aquí busque el trabajo. Escriba unas letras, por ejemplo, pastillas.",
+  "id": "gterapia11f",
+  "text": "Elija por qué. El motivo es obligatorio. Y toque Aceptar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller11c",
-  "text": "Toque el servicio que va a hacer.",
+  "id": "gterapia11g",
+  "text": "Ojo: si la cita se repite, le pregunta por las siguientes. Si solo cancela la de hoy, cierre esta ventana con la equis.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller11d",
-  "text": "Vea: los repuestos entraron solos. Puede cambiar la cantidad y el precio.",
+  "id": "gterapia12t",
+  "text": "Paso doce. Haga la evaluación.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller11e",
-  "text": "Abajo sale el total, con el i ge uve incluido.",
+  "id": "gterapia12a",
+  "text": "La evaluación dice cómo llega su paciente. Toque Más, y luego Evaluaciones.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller11f",
-  "text": "Toque Guardar y enviar. Se abre su WhatsApp con el mensaje ya escrito.",
+  "id": "gterapia12b",
+  "text": "Toque Nueva evaluación, y elija al paciente.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller11g",
-  "text": "Ojo: el mensaje no se va solo. En WhatsApp, toque usted el botón de enviar.",
+  "id": "gterapia12c",
+  "text": "Marque cómo está en cada tema. Aquí, si tiene dificultad para dormir, o con su ánimo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller12t",
-  "text": "Paso doce. El cliente aprueba.",
+  "id": "gterapia12d",
+  "text": "¿Aplicó una prueba? El sistema no trae pruebas ni las califica. Toque Agregar, y escriba usted el resultado.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller12a",
-  "text": "Le muestro lo que ve su cliente. Es otro carro, de ejemplo. No tiene que instalar nada.",
+  "id": "gterapia12e",
+  "text": "Cuando termine, toque Finalizar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller12b",
-  "text": "Puede quitar lo que no quiere hacer ahora.",
+  "id": "gterapia12f",
+  "text": "Unos meses después haga otra. Con Comparar, ve las dos juntas, y cuánto avanzó.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller12c",
-  "text": "Si está de acuerdo, toca Aprobar todo, y pone su nombre.",
+  "id": "gterapia13t",
+  "text": "Paso trece. Arme su plan.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller12d",
-  "text": "Queda aprobada, con la fecha y la hora.",
+  "id": "gterapia13a",
+  "text": "El plan dice qué quiere lograr. Toque Más, y luego Planes de tratamiento.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller12e",
-  "text": "¿Le aprobó por teléfono, o en persona? Abra la cotización, y toque Registrar respuesta.",
+  "id": "gterapia13b",
+  "text": "Toque Nuevo plan, y elija al paciente.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller12f",
-  "text": "Deje marcado lo que aceptó, y toque Registrar aprobación.",
+  "id": "gterapia13c",
+  "text": "Ponga cuántas semanas va a durar, y cuántas veces por semana.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller13t",
-  "text": "Paso trece. Repare el vehículo.",
+  "id": "gterapia13d",
+  "text": "Baje. Hay ideas ya escritas. Toque la que le sirve.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller13a",
-  "text": "Con la cotización aprobada, abra la orden, y toque Asignar técnico.",
+  "id": "gterapia13e",
+  "text": "Se llena sola. Cámbiela con sus palabras, y diga cómo está hoy.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller13b",
-  "text": "Elija quién hará el trabajo, y toque Asignar.",
+  "id": "gterapia13f",
+  "text": "Toque Guardar y activar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller13c",
-  "text": "Cuando saque los repuestos, toque Entregar repuestos al técnico. El almacén baja solo.",
+  "id": "gterapia14t",
+  "text": "Paso catorce. Escriba la sesión.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller13d",
-  "text": "El técnico toca Empezar.",
+  "id": "gterapia14a",
+  "text": "Al terminar de atender, abra la cita, y toque Escribir sesión.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller13e",
-  "text": "Y cuando acaba, toca Terminar.",
+  "id": "gterapia14b",
+  "text": "Salen los objetivos de su plan. Marque los que trabajó hoy.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller13f",
-  "text": "Después, toque Pasar a control de calidad.",
+  "id": "gterapia14c",
+  "text": "Diga cómo le salió: con mucha ayuda, con poca, o solo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller13g",
-  "text": "Revise punto por punto. Si todo está bien, toque Todo conforme.",
+  "id": "gterapia14d",
+  "text": "Baje, y escriba lo que observó, y cómo participó.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller13h",
-  "text": "Baje, y toque Aprobar calidad. El carro ya está listo para cobrar.",
+  "id": "gterapia14e",
+  "text": "En Tareas para casa, escriba qué tiene que practicar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller14t",
-  "text": "Paso catorce. Cobre el trabajo.",
+  "id": "gterapia14f",
+  "text": "Toque Finalizar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller14a",
-  "text": "Aquí sale cuánto falta cobrar.",
+  "id": "gterapia14g",
+  "text": "Piénselo bien: ya firmada, no se puede cambiar. Solo podrá agregar notas. Si le falta algo, toque Volver.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller14b",
-  "text": "¿Le deja solo un adelanto? Toque Recibir una parte.",
+  "id": "gterapia14h",
+  "text": "¿Le quedó alguna a medias? En Sesiones, toque Por completar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller14c",
-  "text": "Elija cómo le paga, escriba cuánto, y toque el botón azul.",
+  "id": "gterapia15t",
+  "text": "Paso quince. Saque el informe.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller14d",
-  "text": "El saldo baja solo. Antes debía setecientos cincuenta, y ahora cuatrocientos cincuenta.",
+  "id": "gterapia15a",
+  "text": "Toque Más, y luego Informes y documentos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller14e",
-  "text": "Cuidado con Yape y Plin: el sistema no revisa si le llegó. Mire primero su celular, y recién registre el pago.",
+  "id": "gterapia15b",
+  "text": "Toque Nuevo informe.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller14f",
-  "text": "Para cobrar el resto, toque Cobrar.",
+  "id": "gterapia15c",
+  "text": "Elija al paciente, qué tipo de informe, y desde cuándo hasta cuándo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller14g",
-  "text": "Si es en efectivo, escriba con cuánto le paga. Le dice el vuelto.",
+  "id": "gterapia15d",
+  "text": "Toque Crear borrador. El sistema junta lo que usted ya escribió.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller14h",
-  "text": "Y toque Cobrar. Listo, ya está pagado.",
+  "id": "gterapia15e",
+  "text": "Las conclusiones y las recomendaciones las escribe usted. Donde dice Por completar, llénelo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller14i",
-  "text": "Ojo: el sistema no emite boletas ni facturas. Hágalas donde siempre, y aquí solo anote el número.",
+  "id": "gterapia15g",
+  "text": "Si está bien, toque Aprobar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller15t",
-  "text": "Paso quince. Entregue el vehículo.",
+  "id": "gterapia15h",
+  "text": "Ponga su PIN. Es su firma. Después ya no se puede cambiar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller15a",
-  "text": "Toque Entregar vehículo.",
+  "id": "gterapia15i",
+  "text": "Y toque Descargar pe de efe, para imprimirlo o enviarlo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller15b",
-  "text": "Ponga quién lo recoge, el kilometraje, y cuántos días de garantía le da.",
+  "id": "gterapia16t",
+  "text": "Paso dieciséis. Actividades listas.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller15c",
-  "text": "Que firme, y toque Entregar.",
+  "id": "gterapia16a",
+  "text": "¿No sabe qué hacer hoy? Toque Más, y luego Biblioteca y materiales.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller15d",
-  "text": "Terminado. Queda escrito a quién se entregó, y hasta cuándo tiene garantía.",
+  "id": "gterapia16b",
+  "text": "Hay sesenta y dos actividades. Búsquelas por tema, por área o por edad.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller16t",
-  "text": "Paso dieciséis. Venda solo un repuesto.",
+  "id": "gterapia16c",
+  "text": "Toque una. Le dice qué materiales necesita, y cómo se hace.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller16a",
-  "text": "Si alguien solo quiere comprar algo, no hace falta una orden. Toque Más, y luego Caja y ventas.",
+  "id": "gterapia16d",
+  "text": "Con Ficha la imprime. Con el corazón, la guarda entre sus favoritas.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller16b",
-  "text": "Toque Nueva venta.",
+  "id": "gterapia16e",
+  "text": "¿Tiene una propia? Toque Crear actividad.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller16c",
-  "text": "Busque el producto, y tóquelo.",
+  "id": "gterapia17t",
+  "text": "Paso diecisiete. La familia.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller16d",
-  "text": "Toque Cobrar, elija cómo le paga, y cobre.",
+  "id": "gterapia17a",
+  "text": "Toque Más, y luego Familia y apoderados.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller16e",
-  "text": "Venta registrada. Si quiere el papelito, toque Ticket. No es una boleta: es un comprobante suyo.",
+  "id": "gterapia17b",
+  "text": "Aquí ve quién ya firmó la autorización, y quién falta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller17t",
-  "text": "Paso diecisiete. Su caja.",
+  "id": "gterapia17c",
+  "text": "Si habló con la mamá, anótelo en Registrar comunicación. Así no se olvida.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller17a",
-  "text": "La caja se abre sola con el primer cobro del día.",
+  "id": "gterapia17d",
+  "text": "También puede abrirle un portal: una página donde la familia ve lo que usted decida.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller17b",
-  "text": "Si saca plata para algo, anótelo. Toque Gasto.",
+  "id": "gterapia17e",
+  "text": "En la ficha del paciente, Familia, Portal familiar, prenda solo lo que quiere mostrar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller17c",
-  "text": "Ponga en qué, y cuánto. Y toque Guardar.",
+  "id": "gterapia17f",
+  "text": "Lo que usted escribe en sus sesiones nunca se muestra.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller17f",
-  "text": "Revise también Yape, Plin y tarjeta. Si algo no cuadra, escriba por qué en Observación. No se asuste: a todos les pasa.",
+  "id": "gterapia17g",
+  "text": "La familia entra con una clave. Anótela cuando salga, porque no se vuelve a mostrar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller17g",
-  "text": "Y toque Cerrar caja.",
+  "id": "gterapia18t",
+  "text": "Paso dieciocho. Venda un paquete.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller17h",
-  "text": "En Cierres quedan todos los días. Si dice Cuadra, está perfecto.",
+  "id": "gterapia18a",
+  "text": "Un paquete son varias sesiones pagadas juntas. Toque Más, y luego Facturación y pagos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller18t",
-  "text": "Paso dieciocho. Quién le debe.",
+  "id": "gterapia18b",
+  "text": "Toque Vender paquete, y elija al paciente.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller18a",
-  "text": "En Caja y ventas, toque Por cobrar.",
+  "id": "gterapia18c",
+  "text": "Elija cuántas sesiones, y revise el precio.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller18b",
-  "text": "Le dice quién debe, cuánto, y desde cuándo. En rojo, lo que ya se venció.",
+  "id": "gterapia18d",
+  "text": "Si va a pagar por partes, elija en cuántas cuotas.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller18c",
-  "text": "Con Recordar se abre su WhatsApp, con un mensaje amable ya escrito. Usted lo envía.",
+  "id": "gterapia18e",
+  "text": "Toque Crear paquete.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller19t",
-  "text": "Paso diecinueve. La historia de cada placa.",
+  "id": "gterapia18f",
+  "text": "Se abre la ventana para cobrar. Si paga por cuotas, cambie el monto, y ponga solo lo que paga hoy.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller19a",
-  "text": "Toque Vehículos, escriba la placa, y toque Buscar.",
+  "id": "gterapia18g",
+  "text": "Elija cómo le paga, y toque el botón verde.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller19b",
-  "text": "Sale todo lo que se le hizo: trabajos, repuestos, pagos y kilometraje.",
+  "id": "gterapia18i",
+  "text": "Si es por Yape o tarjeta, le pide el número de operación. Está en su comprobante.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller19c",
-  "text": "Si el cliente se la pide, toque Historial en pe de efe.",
+  "id": "gterapia18j",
+  "text": "Listo. Puede imprimir el recibo, o mandarlo por WhatsApp.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller20t",
-  "text": "Paso veinte. Su personal.",
+  "id": "gterapia18k",
+  "text": "Ojo: ese recibo no es una boleta. La boleta la emite donde siempre lo hace.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller20a",
-  "text": "Cada persona debe tener su propio PIN. Toque Más, y luego Configuración.",
+  "id": "gterapia19t",
+  "text": "Paso diecinueve. Quién le debe.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller20b",
-  "text": "Toque Usuarios, y luego Agregar usuario.",
+  "id": "gterapia19a",
+  "text": "En Facturación y pagos, toque Por cobrar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller20c",
-  "text": "Escriba su nombre, y elija qué hace: técnico, almacén, caja.",
+  "id": "gterapia19b",
+  "text": "Le dice quién debe, y cuánto. Con el botón verde le escribe por WhatsApp.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller20e",
-  "text": "El técnico solo ve sus trabajos. No ve los precios ni la caja.",
+  "id": "gterapia19c",
+  "text": "Cuando le pague, toque Cobrar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller20f",
-  "text": "En Permisos, usted decide qué puede hacer cada uno.",
+  "id": "gterapia20t",
+  "text": "Paso veinte. Su caja.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller20g",
-  "text": "El plan Básico permite hasta tres usuarios. El Completo, hasta cien.",
+  "id": "gterapia20a",
+  "text": "En la misma pantalla, deslice la fila, y toque Caja.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller21t",
-  "text": "Paso veintiuno. Más pantallas del Completo.",
+  "id": "gterapia20b",
+  "text": "En la mañana, cuente el sencillo que tiene, y escríbalo aquí. Toque Abrir caja.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller21a",
-  "text": "Estas cuatro pantallas vienen solo en el plan Completo. Si tiene el Básico, pase al siguiente paso.",
+  "id": "gterapia20c",
+  "text": "Si saca plata para algo, toque Registrar gasto.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller21b",
-  "text": "Mantenimientos le dice a quién ya le toca volver. Toque Recordar, y le escribe por WhatsApp.",
+  "id": "gterapia20e",
+  "text": "En la noche, toque Cerrar caja, y escriba cuánto hay de verdad. El sistema le dice si falta o sobra.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller21c",
-  "text": "Técnicos y comisiones dice en qué está cada uno, y cuánto se ganó.",
+  "id": "gterapia21a",
+  "text": "Lo que sigue viene solo en el plan Completo. Si tiene el Básico, pase al siguiente paso.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller21d",
-  "text": "En Repuestos, Qué pedir le dice qué comprar y cuánto.",
+  "id": "gterapia21b",
+  "text": "Reportes le dice cómo va su centro. Elija cuál quiere ver, y las fechas.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller21e",
-  "text": "Marque lo que quiere, y toque Crear pedidos.",
+  "id": "gterapia21d",
+  "text": "BIENESTAR a i es un ayudante. Toque una pregunta, o escríbale la suya.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller21f",
-  "text": "Cuando llega, abra el pedido, toque Recibir, y el almacén sube solo.",
+  "id": "gterapia21e",
+  "text": "Le contesta con sus datos. No diagnostica: eso lo decide usted.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller21g",
-  "text": "Y Reportes le dice cuánto vendió, y cuánto le quedó de verdad.",
+  "id": "gterapia21f",
+  "text": "Y si tiene varios locales, los agrega en Configuración, Sedes y consultorios.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller21h",
-  "text": "Lo puede bajar en Excel o en pe de efe.",
+  "id": "gterapia22a",
+  "text": "¿Quiere que recepción use la computadora, y usted su celular? Sí se puede. Hay que conectar los equipos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller22t",
-  "text": "Paso veintidós. Úselo en otro equipo.",
+  "id": "gterapia22b",
+  "text": "En el equipo principal, vaya a Más, Configuración, y Equipos. La primera vez, toque Conectar ahora.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller22a",
-  "text": "¿Quiere que el técnico use su celular, y recepción la computadora? Sí se puede.",
+  "id": "gterapia22d",
+  "text": "Elija si es para un consultorio, o solo para recepción. Recepción no recibe nada clínico.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller22b",
-  "text": "En el equipo principal, vaya a Más, Configuración, y Equipos. Está al final de la fila: deslícela con el dedo.",
+  "id": "gterapia22f",
+  "text": "En el otro equipo, apunte la cámara a ese cuadro. O toque Unir este equipo a mi centro.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller22c",
-  "text": "Toque Agregar equipo. Si antes le pide conectarse, diga que sí.",
+  "id": "gterapia23b",
+  "text": "Por eso, una vez por semana, vaya a Más, Configuración, Copias e instalación, y toque Descargar copia.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller22e",
-  "text": "En el otro equipo, apunte la cámara a ese cuadro. O toque Unir este equipo a mi taller.",
+  "id": "gterapia23c",
+  "text": "Le pide una contraseña para esa copia. Anótela: sin ella, nadie la puede abrir.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller22f",
-  "text": "Escriba ahí el código, póngale un nombre al equipo, y toque Unir.",
+  "id": "gterapia25b",
+  "text": "Si un botón se ve clarito y no responde, falta llenar algo. Revise las casillas de arriba.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller22g",
-  "text": "Todos ven lo mismo. Si uno se queda sin internet, sigue trabajando, y se pone al día cuando vuelve la señal.",
+  "id": "gterapia25c",
+  "text": "Si no ve a un paciente, seguro lo atiende otra persona. Pídale permiso al administrador.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller23t",
-  "text": "Paso veintitrés. Guarde una copia.",
+  "id": "gterapia25d",
+  "text": "Si abre el enlace en otro celular y no ve sus datos, no se asuste. Están en el primer equipo. Conéctelo como le enseñé.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller23a",
-  "text": "Sus datos se guardan en su equipo, y también en internet. Aun así, guarde una copia por si acaso.",
+  "id": "gterapia26a",
+  "text": "Repasemos su día. En la mañana: abra la caja, y mire su agenda.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller23b",
-  "text": "Una vez por semana, vaya a Más, Configuración, y Copias. Está al final de la fila.",
+  "id": "gterapia26b",
+  "text": "Cuando llega el paciente: toque Asistió. Al terminar, escriba la sesión.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller24t",
-  "text": "Paso veinticuatro. Si olvidó su PIN.",
+  "id": "gterapia26c",
+  "text": "Antes de cerrar: recuerde las citas de mañana, y cierre la caja.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller24a",
-  "text": "Prepárese hoy, mientras todavía lo recuerda. Vaya a Configuración, Usuarios, baje, y toque Crear mi código.",
+  "id": "gterapia26d",
+  "text": "Una vez por semana: mire quién le debe, y descargue su copia.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gtaller25t",
-  "text": "Paso veinticinco. Si algo sale mal.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gtaller25b",
-  "text": "Si no le deja pasar a control de calidad, falta tocar Terminar en algún trabajo.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gtaller25c",
-  "text": "Si un botón no aparece, seguro su usuario no tiene ese permiso. Pídaselo al administrador.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gtaller25d",
-  "text": "Si abre el enlace en otro celular y no ve sus vehículos, no se asuste. Están en el primer equipo. Conéctelo como le enseñé.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gtaller26t",
-  "text": "Paso veintiséis. Su día, en resumen.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gtaller26a",
-  "text": "Repasemos. Cuando llega un carro: Nueva orden, la placa, por qué viene, y cómo llegó.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gtaller26b",
-  "text": "Después: escriba qué tiene, mande la cotización, y espere que la aprueben.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gtaller26c",
-  "text": "Cuando está listo: revise la calidad, cobre, y entregue.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gtaller26e",
-  "text": "Eso es todo. Vaya despacio: en una semana le saldrá solo. Gracias por confiar en Taller Pro tres sesenta.",
+  "id": "gterapia26e",
+  "text": "Eso es todo. Vaya despacio: en una semana le saldrá solo. Gracias por confiar en Terapia Pro tres sesenta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
