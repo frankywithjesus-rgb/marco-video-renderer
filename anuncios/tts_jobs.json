@@ -1,1375 +1,1255 @@
 [
  {
-  "id": "gteso00a",
-  "text": "Hola. Bienvenido a Tesorerito, el panel que le muestra cuánto entra, cuánto sale y cuánto le queda en su negocio.",
+  "id": "gtaller00a",
+  "text": "Hola. Bienvenido a Taller Pro tres sesenta, el sistema que le ayuda con sus vehículos, sus repuestos y su caja.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso00d",
-  "text": "Primero, tres dudas que todos tienen. ¿Es un Excel? No. Usted sube su Excel, y Tesorerito lo convierte en cuadros fáciles de leer.",
+  "id": "gtaller01c",
+  "text": "Ábralo en su equipo principal, el que más va a usar en el taller.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso00e",
-  "text": "¿Tengo que descargar un programa? No. Se abre en internet, con una dirección que es solo de su negocio.",
+  "id": "gtaller01d",
+  "text": "Toque el enlace una sola vez y espere unos segundos. Su plan se activa solo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso00f",
-  "text": "¿Necesito saber contabilidad? No. Si sabe llenar un Excel, ya sabe usar Tesorerito.",
+  "id": "gtaller02t",
+  "text": "Paso dos. Registre su taller.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso01t",
-  "text": "Paso uno. Cree su cuenta.",
+  "id": "gtaller02a",
+  "text": "Se abrirá esta pantalla. Toque Registrar mi taller.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso01a",
-  "text": "¿Ya creó su cuenta? Entonces pase al paso tres. Si todavía no, hagámoslo juntos.",
+  "id": "gtaller02b",
+  "text": "Elija qué tipo de taller tiene. Toque el que más se parece.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso01b",
-  "text": "Abra el WhatsApp donde conversó con nosotros, y toque el enlace para crear su cuenta.",
+  "id": "gtaller02c",
+  "text": "Deje esto en verde. Así su taller empieza con una lista de servicios y repuestos, y usted solo cambia los precios.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso01c",
-  "text": "Si tiene un solo negocio, deje marcado Una empresa.",
+  "id": "gtaller02e",
+  "text": "Escriba el nombre de su taller.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso01d",
-  "text": "Toque esta casilla, y escriba el nombre de su negocio.",
+  "id": "gtaller02f",
+  "text": "Las casillas que dicen opcional las puede dejar vacías. Toque Continuar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso01e",
-  "text": "Baje un poco, y elija qué tipo de negocio es.",
+  "id": "gtaller03f",
+  "text": "Y toque Entrar a mi taller.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso01f",
-  "text": "¿No encuentra el suyo? Toque Empresas de servicios. Sirve para cualquier negocio.",
+  "id": "gtaller03g",
+  "text": "Cada vez que entre, le pedirá su PIN. Escríbalo, toque el visto bueno, y ya está adentro.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso01g",
-  "text": "Más abajo, revise que la moneda diga Sol peruano.",
+  "id": "gtaller04b",
+  "text": "Con su taller abierto, toque los tres puntitos de arriba. En un iPhone, toque el cuadrito con la flecha.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso01h",
-  "text": "Toque Siguiente.",
+  "id": "gtaller04d",
+  "text": "Vea: ya tiene el carrito en su pantalla. Desde ahora, entre tocando ese carrito.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso01i",
-  "text": "¿Le salen letras rojas? Le faltó el nombre, o el tipo de negocio.",
+  "id": "gtaller05a",
+  "text": "Esta es la pantalla de Inicio. Le dice cuántos vehículos tiene en el taller, y cuánto vendió en el mes.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso01j",
-  "text": "Aquí puede poner su logo y sus colores. Es opcional: lo puede hacer otro día.",
+  "id": "gtaller05b",
+  "text": "Los números que verá son inventados, solo para enseñarle. Los suyos empezarán en cero, y eso está bien.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso01k",
-  "text": "Toque Siguiente otra vez.",
+  "id": "gtaller05d",
+  "text": "Órdenes son los vehículos que están ahora en su taller.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso02t",
-  "text": "Paso dos. Su usuario y su clave.",
+  "id": "gtaller05e",
+  "text": "Cotizaciones son los precios que le pasó a cada cliente.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso02a",
-  "text": "Esta pantalla es la más importante. Vaya despacio.",
+  "id": "gtaller05f",
+  "text": "Vehículos guarda la historia de cada placa.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso02b",
-  "text": "Arriba está la dirección de su negocio. Con ella va a entrar siempre.",
+  "id": "gtaller06t",
+  "text": "Paso seis. Ponga sus precios.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso02d",
-  "text": "Invente un usuario: una palabra corta y sin espacios, fácil de recordar.",
+  "id": "gtaller06a",
+  "text": "Lo primero son sus precios. Toque Más, y luego Servicios y precios.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso02e",
-  "text": "Invente una clave. Tiene que tener ocho o más, con letras y números.",
+  "id": "gtaller06b",
+  "text": "Ya hay una lista. Son precios de referencia: revíselos, y ponga los suyos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso02f",
-  "text": "¿Quiere ver lo que escribió? Toque el ojito.",
+  "id": "gtaller06c",
+  "text": "Para cambiar uno, tóquelo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso02g",
-  "text": "Ponga el mismo WhatsApp con el que nos escribe. Así encontramos su cuenta cuando usted paga.",
+  "id": "gtaller06d",
+  "text": "Borre el precio anterior, y escriba el suyo, con el i ge uve ya incluido.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso02h",
-  "text": "Toque Crear mi dásbord. Espere unos segundos, y siga lo que le diga la pantalla.",
+  "id": "gtaller06g",
+  "text": "¿Falta uno? Toque Nuevo servicio.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso02i",
-  "text": "Anote en un papel tres cosas: su dirección, su usuario y su clave. Los va a necesitar.",
+  "id": "gtaller06h",
+  "text": "Escriba el nombre, y su precio de mano de obra.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso03t",
-  "text": "Paso tres. Entre a su cuenta.",
+  "id": "gtaller06i",
+  "text": "Si ese trabajo se repite cada cierto tiempo, prenda este botoncito. En el plan Completo, el sistema le avisa a quién le toca volver.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso03a",
-  "text": "Cuando su pago queda confirmado, le llega este mensaje por WhatsApp.",
+  "id": "gtaller06j",
+  "text": "Si le sale en rojo Escribe el nombre, llene esa casilla, y toque Guardar otra vez.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso03b",
-  "text": "Las letras azules son la dirección de su negocio. Tóquelas una sola vez.",
+  "id": "gtaller06k",
+  "text": "¿Tiene muchos servicios? Con Cargar los sube todos juntos desde un Excel.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso03c",
-  "text": "Escriba su usuario y su clave, los que puso al crear su cuenta.",
+  "id": "gtaller07t",
+  "text": "Paso siete. Ponga sus repuestos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso03d",
-  "text": "Y toque Entrar.",
+  "id": "gtaller07a",
+  "text": "Ahora, lo que tiene en su almacén. Toque Más, y luego Repuestos e inventario.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso03e",
-  "text": "Sirve en su celular y en su computadora. Es la misma dirección, el mismo usuario y la misma clave.",
+  "id": "gtaller07b",
+  "text": "Toque Nuevo repuesto.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso03f",
-  "text": "Y verá lo mismo en los dos, porque sus datos están en su cuenta, no en el aparato.",
+  "id": "gtaller07c",
+  "text": "Escriba el nombre.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso04b",
-  "text": "Con su panel abierto, toque los tres puntitos de arriba. En un iPhone, toque el cuadrito con la flecha.",
+  "id": "gtaller07d",
+  "text": "Ponga cuánto le cuesta a usted, y a cuánto lo vende.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso04c",
-  "text": "Busque la frase Agregar a la pantalla principal, o Agregar a inicio, y tóquela.",
+  "id": "gtaller07e",
+  "text": "Aquí, cuántos tiene hoy en el estante.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso04d",
-  "text": "Vea: ya tiene su botón en la pantalla. Desde ahora, entre tocando ahí.",
+  "id": "gtaller07f",
+  "text": "En stock mínimo ponga con cuántos quiere que le avise. Aquí, cuando queden dos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso05a",
-  "text": "Esta es la pantalla de Inicio. Los números que verá aquí son inventados, solo para enseñarle.",
+  "id": "gtaller07g",
+  "text": "Lo demás puede quedar vacío. Toque Guardar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso05b",
-  "text": "Ingresos es toda la plata que entró.",
+  "id": "gtaller07h",
+  "text": "¿Contó, y no hay los que dice el sistema? Toque el repuesto, y luego Ajustar stock.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso05c",
-  "text": "Gastos es toda la que salió.",
+  "id": "gtaller07i",
+  "text": "Escriba cuántos hay de verdad, y el motivo. El motivo es obligatorio.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso05d",
-  "text": "Utilidad es lo que le quedó. Es su ganancia.",
+  "id": "gtaller08t",
+  "text": "Paso ocho. Reciba un vehículo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso05e",
-  "text": "Margen: de cada cien soles que vendió, cuántos le quedaron. Aquí, veinte.",
+  "id": "gtaller08a",
+  "text": "Llegó un cliente. Toque Órdenes, y luego Nueva orden.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso05f",
-  "text": "Caja y bancos es la plata que tiene hoy.",
+  "id": "gtaller08b",
+  "text": "Escriba la placa, y toque Buscar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso05g",
-  "text": "La palabra mil quiere decir miles de soles. Y la letra eme, millones.",
+  "id": "gtaller08c",
+  "text": "Si ese carro ya vino antes, sus datos salen solos. No tiene que escribirlos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso05h",
-  "text": "La flechita compara con el año pasado. Verde es bueno. Rojo pide atención.",
+  "id": "gtaller08d",
+  "text": "Si es la primera vez, se abre esta ficha. Ponga la marca, el modelo y el año.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso05i",
-  "text": "Abajo hay cinco botones. El primero, Inicio, siempre lo trae aquí.",
+  "id": "gtaller08e",
+  "text": "Y más abajo, el nombre y el celular del dueño. Toque Guardar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso05k",
-  "text": "Aquí están todas las pantallas. Baje con el dedo para ver el resto.",
+  "id": "gtaller08f",
+  "text": "Ahora, por qué viene. Toque una de estas frases, o escríbalo usted.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso05l",
-  "text": "¿Ve una etiqueta que dice Pro, o Premium? Esas pantallas vienen en el plan Premium.",
+  "id": "gtaller08g",
+  "text": "Anote el kilometraje, y para cuándo lo prometió.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso06t",
-  "text": "Paso seis. Baje su plantilla.",
+  "id": "gtaller09t",
+  "text": "Paso nueve. Anote cómo llegó.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso06a",
-  "text": "Tesorerito lee un Excel. Le damos uno ya armado, para que usted solo lo llene.",
+  "id": "gtaller09a",
+  "text": "Este paso lo protege de reclamos. Hágalo con el cliente al lado.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso06b",
-  "text": "Toque Más, baje con el dedo, y toque Cargar Excel.",
+  "id": "gtaller09b",
+  "text": "Marque cuánta gasolina trae.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso06c",
-  "text": "Toque el botón que dice Plantilla. El archivo se guarda en su equipo.",
+  "id": "gtaller09c",
+  "text": "¿Tiene un golpe? Toque Golpe, y después toque en el dibujo, donde está.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso06d",
-  "text": "¿Quiere ver uno ya lleno, para guiarse? Toque Ver un ejemplo lleno.",
+  "id": "gtaller09d",
+  "text": "Si trae todo completo, toque Todo conforme. Si algo falta, márquelo en su fila.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso06e",
-  "text": "Para llenarlo es más cómodo una computadora. Busque el archivo en la carpeta Descargas.",
+  "id": "gtaller09e",
+  "text": "Más abajo, escriba qué deja adentro, y tome fotos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso07t",
-  "text": "Paso siete. Llene su Excel.",
+  "id": "gtaller09f",
+  "text": "Dele el celular al cliente para que firme con el dedo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso07a",
-  "text": "Ábralo. Cada fila es un ingreso o un gasto. Los títulos de su plantilla pueden ser un poquito distintos.",
+  "id": "gtaller09g",
+  "text": "Y toque Recibir vehículo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso07b",
-  "text": "En Fecha, ponga el día.",
+  "id": "gtaller09h",
+  "text": "Listo. Ese número es su orden de trabajo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso07c",
-  "text": "En Tipo, escriba Ingreso, o escriba Gasto. Nada más.",
+  "id": "gtaller10t",
+  "text": "Paso diez. Escriba qué tiene.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso07d",
-  "text": "En Rubro, ponga de qué es: ventas, personal, alquiler.",
+  "id": "gtaller10a",
+  "text": "Arriba ve nueve pasos. El azul es el que toca ahora. No tiene que memorizarlos: el sistema lo va llevando.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso07e",
-  "text": "Línea de servicio es opcional. Sirve para saber qué parte de su negocio deja más.",
+  "id": "gtaller10b",
+  "text": "Revise el carro, y escriba qué encontró.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso07f",
-  "text": "Y en Monto, cuánto fue. Solo el número.",
+  "id": "gtaller10c",
+  "text": "En Hallazgos anote cada problema, y marque si es urgente, si puede esperar, o si está bien.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso07g",
-  "text": "Abajo hay otras hojas: Presupuesto, Por cobrar, Por pagar, Caja y bancos. Llene las que use.",
+  "id": "gtaller10d",
+  "text": "Baje, y toque Terminar diagnóstico.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso07h",
-  "text": "¿Ya lleva su propio Excel, con otros títulos? Súbalo igual. El sistema reconoce las columnas.",
+  "id": "gtaller11t",
+  "text": "Paso once. Haga la cotización.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso07i",
-  "text": "Si puede, ponga también el año pasado. Así va a poder comparar.",
+  "id": "gtaller11a",
+  "text": "Ahora el precio. Toque Preparar cotización.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso07j",
-  "text": "Al terminar, guarde el archivo, y ciérrelo.",
+  "id": "gtaller11b",
+  "text": "Aquí busque el trabajo. Escriba unas letras, por ejemplo, pastillas.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso08t",
-  "text": "Paso ocho. Suba su Excel.",
+  "id": "gtaller11c",
+  "text": "Toque el servicio que va a hacer.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso08a",
-  "text": "Vuelva a Tesorerito. Toque Más, y luego Cargar Excel.",
+  "id": "gtaller11d",
+  "text": "Vea: los repuestos entraron solos. Puede cambiar la cantidad y el precio.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso08b",
-  "text": "Baje hasta este cuadro, y tóquelo.",
+  "id": "gtaller11e",
+  "text": "Abajo sale el total, con el i ge uve incluido.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso08c",
-  "text": "Se abren sus archivos. Elija el Excel que usted llenó.",
+  "id": "gtaller11f",
+  "text": "Toque Guardar y enviar. Se abre su WhatsApp con el mensaje ya escrito.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso08d",
-  "text": "El sistema lo revisa solo. Un visto verde quiere decir que esa hoja está bien.",
+  "id": "gtaller11g",
+  "text": "Ojo: el mensaje no se va solo. En WhatsApp, toque usted el botón de enviar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso08e",
-  "text": "Aquí le dice cuántos movimientos leyó. Vea que sea parecido a lo que usted puso.",
+  "id": "gtaller12t",
+  "text": "Paso doce. El cliente aprueba.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso08f",
-  "text": "¿Salen avisos amarillos? No son errores. Le avisan de una hoja que usted no llenó.",
+  "id": "gtaller12a",
+  "text": "Le muestro lo que ve su cliente. Es otro carro, de ejemplo. No tiene que instalar nada.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso08g",
-  "text": "Antes de aceptar, mire este resumen: ingresos, gastos y utilidad.",
+  "id": "gtaller12b",
+  "text": "Puede quitar lo que no quiere hacer ahora.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso08h",
-  "text": "¿Todo bien? Toque Usar estos datos.",
+  "id": "gtaller12c",
+  "text": "Si está de acuerdo, toca Aprobar todo, y pone su nombre.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso08i",
-  "text": "Listo. Sus números ya están en su panel.",
+  "id": "gtaller12d",
+  "text": "Queda aprobada, con la fecha y la hora.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso09t",
-  "text": "Paso nueve. Si sale una cruz roja.",
+  "id": "gtaller12e",
+  "text": "¿Le aprobó por teléfono, o en persona? Abra la cotización, y toque Registrar respuesta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso09a",
-  "text": "Una cruz roja quiere decir que no entendió esa hoja. Ahí mismo le dice por qué.",
+  "id": "gtaller12f",
+  "text": "Deje marcado lo que aceptó, y toque Registrar aprobación.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso09b",
-  "text": "En este ejemplo, no encontró los meses en la hoja de Presupuesto.",
+  "id": "gtaller13t",
+  "text": "Paso trece. Repare el vehículo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso09c",
-  "text": "Puede corregir su Excel, guardarlo, y subirlo otra vez. No se malogra nada.",
+  "id": "gtaller13a",
+  "text": "Con la cotización aprobada, abra la orden, y toque Asignar técnico.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso09d",
-  "text": "O toque esta casilla, y elija No usar esta hoja. Lo demás entra igual.",
+  "id": "gtaller13b",
+  "text": "Elija quién hará el trabajo, y toque Asignar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso09e",
-  "text": "La hoja queda aparte, y todo lo demás sale en verde.",
+  "id": "gtaller13c",
+  "text": "Cuando saque los repuestos, toque Entregar repuestos al técnico. El almacén baja solo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso09f",
-  "text": "¿Leyó mal una columna? Toque Ajustar columnas.",
+  "id": "gtaller13d",
+  "text": "El técnico toca Empezar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso09g",
-  "text": "A la izquierda están los títulos de su Excel. A la derecha, lo que entendió el sistema.",
+  "id": "gtaller13e",
+  "text": "Y cuando acaba, toca Terminar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso09h",
-  "text": "Si algo no calza, toque la casilla de la derecha, y elija qué es.",
+  "id": "gtaller13f",
+  "text": "Después, toque Pasar a control de calidad.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso10t",
-  "text": "Paso diez. Actualice cada mes.",
+  "id": "gtaller13g",
+  "text": "Revise punto por punto. Si todo está bien, toque Todo conforme.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso10a",
-  "text": "Cada mes, agregue a su Excel lo nuevo, y súbalo otra vez.",
+  "id": "gtaller13h",
+  "text": "Baje, y toque Aprobar calidad. El carro ya está listo para cobrar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso10b",
-  "text": "Al subirlo, usted elige si reemplaza lo anterior, o lo agrega. Si lo agrega, no se repite lo que ya estaba.",
+  "id": "gtaller14t",
+  "text": "Paso catorce. Cobre el trabajo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso10c",
-  "text": "¿Su Excel tiene todo el año? Reemplace. ¿Tiene solo el mes nuevo? Agregue.",
+  "id": "gtaller14a",
+  "text": "Aquí sale cuánto falta cobrar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso10d",
-  "text": "Cada punto es un mes con datos. Así ve si le falta alguno.",
+  "id": "gtaller14b",
+  "text": "¿Le deja solo un adelanto? Toque Recibir una parte.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso10e",
-  "text": "¿No se acuerda cuándo subió? Toque el relojito, arriba.",
+  "id": "gtaller14c",
+  "text": "Elija cómo le paga, escriba cuánto, y toque el botón azul.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso10f",
-  "text": "Ahí está la última subida, con el día y la hora.",
+  "id": "gtaller14d",
+  "text": "El saldo baja solo. Antes debía setecientos cincuenta, y ahora cuatrocientos cincuenta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso11t",
-  "text": "Paso once. Elija el mes que quiere ver.",
+  "id": "gtaller14e",
+  "text": "Cuidado con Yape y Plin: el sistema no revisa si le llegó. Mire primero su celular, y recién registre el pago.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso11a",
-  "text": "Arriba dice de qué meses son los números. Tóquelo para cambiarlo.",
+  "id": "gtaller14f",
+  "text": "Para cobrar el resto, toque Cobrar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso11b",
-  "text": "Toque Este mes, o Mes anterior. Cambia al instante.",
+  "id": "gtaller14g",
+  "text": "Si es en efectivo, escriba con cuánto le paga. Le dice el vuelto.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso11c",
-  "text": "O toque un mes de este cuadro.",
+  "id": "gtaller14h",
+  "text": "Y toque Cobrar. Listo, ya está pagado.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso11d",
-  "text": "Y toque Aplicar.",
+  "id": "gtaller14i",
+  "text": "Ojo: el sistema no emite boletas ni facturas. Hágalas donde siempre, y aquí solo anote el número.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso11e",
-  "text": "Vea: ahora todo es solo de noviembre.",
+  "id": "gtaller15t",
+  "text": "Paso quince. Entregue el vehículo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso11f",
-  "text": "En ese mes, de ejemplo, le quedaron casi treinta mil soles.",
+  "id": "gtaller15a",
+  "text": "Toque Entregar vehículo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso11g",
-  "text": "Para volver a ver todo, toque ahí mismo, y elija Año a la fecha.",
+  "id": "gtaller15b",
+  "text": "Ponga quién lo recoge, el kilometraje, y cuántos días de garantía le da.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso12t",
-  "text": "Paso doce. Vea en qué se va su plata.",
+  "id": "gtaller15c",
+  "text": "Que firme, y toque Entregar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso12a",
-  "text": "Toque Estados, abajo.",
+  "id": "gtaller15d",
+  "text": "Terminado. Queda escrito a quién se entregó, y hasta cuándo tiene garantía.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso12b",
-  "text": "Este es el estado de resultados. Suena difícil, pero es una resta: lo que entró, menos lo que salió.",
+  "id": "gtaller16t",
+  "text": "Paso dieciséis. Venda solo un repuesto.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso12c",
-  "text": "Baje hasta la tabla. La última fila, Utilidad neta, es lo que le quedó.",
+  "id": "gtaller16a",
+  "text": "Si alguien solo quiere comprar algo, no hace falta una orden. Toque Más, y luego Caja y ventas.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso12d",
-  "text": "Los números entre paréntesis son gastos.",
+  "id": "gtaller16b",
+  "text": "Toque Nueva venta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso12e",
-  "text": "¿Quiere saber de dónde sale un número? Tóquelo.",
+  "id": "gtaller16c",
+  "text": "Busque el producto, y tóquelo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso12f",
-  "text": "Salen todos los movimientos que lo forman, uno por uno, con su fecha.",
+  "id": "gtaller16d",
+  "text": "Toque Cobrar, elija cómo le paga, y cobre.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso12g",
-  "text": "Para salir, toque la equis.",
+  "id": "gtaller16e",
+  "text": "Venta registrada. Si quiere el papelito, toque Ticket. No es una boleta: es un comprobante suyo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso12h",
-  "text": "Y en Inicio, bajando un poco, están sus cinco gastos más grandes.",
+  "id": "gtaller17t",
+  "text": "Paso diecisiete. Su caja.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso13t",
-  "text": "Paso trece. Compare con su presupuesto.",
+  "id": "gtaller17a",
+  "text": "La caja se abre sola con el primer cobro del día.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso13a",
-  "text": "Toque Más, y luego Presupuesto.",
+  "id": "gtaller17b",
+  "text": "Si saca plata para algo, anótelo. Toque Gasto.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso13b",
-  "text": "Si llenó esa hoja en su Excel, aquí ve si se pasó. Este cuadro dice cuántos rubros tienen alerta.",
+  "id": "gtaller17c",
+  "text": "Ponga en qué, y cuánto. Y toque Guardar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso13c",
-  "text": "En Inicio también lo ve. La barra roja es donde gastó más de lo que pensaba.",
+  "id": "gtaller17f",
+  "text": "Revise también Yape, Plin y tarjeta. Si algo no cuadra, escriba por qué en Observación. No se asuste: a todos les pasa.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso14t",
-  "text": "Paso catorce. Quién le debe y a quién debe.",
+  "id": "gtaller17g",
+  "text": "Y toque Cerrar caja.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso14a",
-  "text": "Toque Más, y luego Cuentas por cobrar.",
+  "id": "gtaller17h",
+  "text": "En Cierres quedan todos los días. Si dice Cuadra, está perfecto.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso14b",
-  "text": "Aquí ve cuánto le deben, y cuánto de eso ya se venció.",
+  "id": "gtaller18t",
+  "text": "Paso dieciocho. Quién le debe.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso14c",
-  "text": "Baje. La lista empieza por quienes tienen más plata vencida. A ellos llámelos primero.",
+  "id": "gtaller18a",
+  "text": "En Caja y ventas, toque Por cobrar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso14d",
-  "text": "Toque Vencidos, para ver solo a los que ya se pasaron de la fecha.",
+  "id": "gtaller18b",
+  "text": "Le dice quién debe, cuánto, y desde cuándo. En rojo, lo que ya se venció.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso14e",
-  "text": "Ahora toque Más, y Cuentas por pagar.",
+  "id": "gtaller18c",
+  "text": "Con Recordar se abre su WhatsApp, con un mensaje amable ya escrito. Usted lo envía.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso14f",
-  "text": "Es lo que usted debe. Mire primero lo que vence en siete días.",
+  "id": "gtaller19t",
+  "text": "Paso diecinueve. La historia de cada placa.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso14g",
-  "text": "Esto sale de las hojas Por cobrar y Por pagar de su Excel. Si no las llena, aquí no verá nada.",
+  "id": "gtaller19a",
+  "text": "Toque Vehículos, escriba la placa, y toque Buscar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso15t",
-  "text": "Paso quince. ¿Le alcanza la plata?.",
+  "id": "gtaller19b",
+  "text": "Sale todo lo que se le hizo: trabajos, repuestos, pagos y kilometraje.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso15a",
-  "text": "Toque Más, y luego Caja y proyección.",
+  "id": "gtaller19c",
+  "text": "Si el cliente se la pide, toque Historial en pe de efe.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso15b",
-  "text": "Esto es lo que tiene hoy.",
+  "id": "gtaller20t",
+  "text": "Paso veinte. Su personal.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso15c",
-  "text": "Y esto, para cuántos días le alcanza, si sigue gastando igual.",
+  "id": "gtaller20a",
+  "text": "Cada persona debe tener su propio PIN. Toque Más, y luego Configuración.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso15d",
-  "text": "Colchón es lo que conviene tener guardado: un mes de gastos.",
+  "id": "gtaller20b",
+  "text": "Toque Usuarios, y luego Agregar usuario.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso15e",
-  "text": "Y Punto más bajo le avisa en qué mes va a tener menos.",
+  "id": "gtaller20c",
+  "text": "Escriba su nombre, y elija qué hace: técnico, almacén, caja.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso16t",
-  "text": "Paso dieciséis. Pregúntele a Tesorerito.",
+  "id": "gtaller20e",
+  "text": "El técnico solo ve sus trabajos. No ve los precios ni la caja.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso16a",
-  "text": "Esto viene en el plan Premium. Es un ayudante que le responde con los números de su negocio.",
+  "id": "gtaller20f",
+  "text": "En Permisos, usted decide qué puede hacer cada uno.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso16b",
-  "text": "Toque la carita dorada, abajo al medio.",
+  "id": "gtaller20g",
+  "text": "El plan Básico permite hasta tres usuarios. El Completo, hasta cien.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso16c",
-  "text": "Puede tocar una de estas preguntas.",
+  "id": "gtaller21t",
+  "text": "Paso veintiuno. Más pantallas del Completo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso16d",
-  "text": "O escribir la suya. Por ejemplo: ¿Cuánto gané?",
+  "id": "gtaller21a",
+  "text": "Estas cuatro pantallas vienen solo en el plan Completo. Si tiene el Básico, pase al siguiente paso.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso16e",
-  "text": "Y toque la flechita.",
+  "id": "gtaller21b",
+  "text": "Mantenimientos le dice a quién ya le toca volver. Toque Recordar, y le escribe por WhatsApp.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso16f",
-  "text": "Le contesta con sus números, y hasta le pone un cuadro.",
+  "id": "gtaller21c",
+  "text": "Técnicos y comisiones dice en qué está cada uno, y cuánto se ganó.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso16g",
-  "text": "¿No le gusta escribir? Toque el micrófono, y háblele.",
+  "id": "gtaller21d",
+  "text": "En Repuestos, Qué pedir le dice qué comprar y cuánto.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso16h",
-  "text": "Le habla de los meses que usted eligió arriba, en Inicio. Si quiere un solo mes, elíjalo primero.",
+  "id": "gtaller21e",
+  "text": "Marque lo que quiere, y toque Crear pedidos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso17t",
-  "text": "Paso diecisiete. Descargue su informe.",
+  "id": "gtaller21f",
+  "text": "Cuando llega, abra el pedido, toque Recibir, y el almacén sube solo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso17a",
-  "text": "Toque Más, baje, y toque Informes. También viene en el plan Premium.",
+  "id": "gtaller21g",
+  "text": "Y Reportes le dice cuánto vendió, y cuánto le quedó de verdad.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso17b",
-  "text": "Elija si lo quiere del periodo, del mes, o comparando dos años.",
+  "id": "gtaller21h",
+  "text": "Lo puede bajar en Excel o en pe de efe.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso17c",
-  "text": "Toque Descargar pe de efe.",
+  "id": "gtaller22t",
+  "text": "Paso veintidós. Úselo en otro equipo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso17d",
-  "text": "Listo. El archivo queda en su equipo, para imprimirlo o mandarlo.",
+  "id": "gtaller22a",
+  "text": "¿Quiere que el técnico use su celular, y recepción la computadora? Sí se puede.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso17e",
-  "text": "Excel completo le baja todos sus números. Guárdelo: le sirve de copia.",
+  "id": "gtaller22b",
+  "text": "En el equipo principal, vaya a Más, Configuración, y Equipos. Está al final de la fila: deslícela con el dedo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso18t",
-  "text": "Paso dieciocho. Más pantallas del plan Premium.",
+  "id": "gtaller22c",
+  "text": "Toque Agregar equipo. Si antes le pide conectarse, diga que sí.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso18a",
-  "text": "En Estados, toque Situación. Muestra lo que tiene, lo que debe, y lo que es suyo.",
+  "id": "gtaller22e",
+  "text": "En el otro equipo, apunte la cámara a ese cuadro. O toque Unir este equipo a mi taller.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso18b",
-  "text": "Para que salga, llene también la hoja Balance de su Excel.",
+  "id": "gtaller22f",
+  "text": "Escriba ahí el código, póngale un nombre al equipo, y toque Unir.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso18c",
-  "text": "Indicadores, abajo, es como un examen de salud de su negocio.",
+  "id": "gtaller22g",
+  "text": "Todos ven lo mismo. Si uno se queda sin internet, sigue trabajando, y se pone al día cuando vuelve la señal.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso18d",
-  "text": "Le pone una nota, de cero a cien.",
+  "id": "gtaller23t",
+  "text": "Paso veintitrés. Guarde una copia.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso18e",
-  "text": "Verde está bien. Amarillo, tenga cuidado. Rojo, atiéndalo ya.",
+  "id": "gtaller23a",
+  "text": "Sus datos se guardan en su equipo, y también en internet. Aun así, guarde una copia por si acaso.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso18f",
-  "text": "Y más abajo le dice qué atender primero.",
+  "id": "gtaller23b",
+  "text": "Una vez por semana, vaya a Más, Configuración, y Copias. Está al final de la fila.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso19t",
-  "text": "Paso diecinueve. Ponga su logo y sus colores.",
+  "id": "gtaller24t",
+  "text": "Paso veinticuatro. Si olvidó su PIN.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso19a",
-  "text": "Toque Más, baje, y toque Configuración.",
+  "id": "gtaller24a",
+  "text": "Prepárese hoy, mientras todavía lo recuerda. Vaya a Configuración, Usuarios, baje, y toque Crear mi código.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso19b",
-  "text": "Escriba el nombre que quiere que se vea.",
+  "id": "gtaller25t",
+  "text": "Paso veinticinco. Si algo sale mal.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso19c",
-  "text": "Toque Subir logo, y elija la foto.",
+  "id": "gtaller25b",
+  "text": "Si no le deja pasar a control de calidad, falta tocar Terminar en algún trabajo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso19d",
-  "text": "Baje, y elija un color.",
+  "id": "gtaller25c",
+  "text": "Si un botón no aparece, seguro su usuario no tiene ese permiso. Pídaselo al administrador.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso19e",
-  "text": "Y toque Aplicar. Si no lo toca, no se guarda.",
+  "id": "gtaller25d",
+  "text": "Si abre el enlace en otro celular y no ve sus vehículos, no se asuste. Están en el primer equipo. Conéctelo como le enseñé.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso19f",
-  "text": "Listo. Cambia todo el panel, y también sus informes.",
+  "id": "gtaller26t",
+  "text": "Paso veintiséis. Su día, en resumen.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso20t",
-  "text": "Paso veinte. Su equipo y su contador.",
+  "id": "gtaller26a",
+  "text": "Repasemos. Cuando llega un carro: Nueva orden, la placa, por qué viene, y cómo llegó.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso20a",
-  "text": "En el plan Premium, cada persona entra con su propio usuario, y ve solo lo que le toca.",
+  "id": "gtaller26b",
+  "text": "Después: escriba qué tiene, mande la cotización, y espere que la aprueben.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso20b",
-  "text": "Por eso, no preste su clave. Busque Mi equipo en el menú Más, y cree un usuario para cada quien.",
+  "id": "gtaller26c",
+  "text": "Cuando está listo: revise la calidad, cobre, y entregue.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gteso20c",
-  "text": "Para su contador o su banco hay enlaces de solo lectura. Ellos miran, pero no cambian nada.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gteso20d",
-  "text": "¿Lleva varios negocios, o es contador? Puede tener varias empresas en la misma cuenta.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gteso20e",
-  "text": "Toque el nombre de arriba, y elija la empresa que quiere ver.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gteso21t",
-  "text": "Paso veintiuno. Si algo sale mal.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gteso21a",
-  "text": "No puedo entrar. Revise que la dirección esté completa, con el nombre de su negocio al final.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gteso21b",
-  "text": "Mire también que no haya un espacio de más en el usuario, y que las mayúsculas de la clave estén igual.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gteso21c",
-  "text": "Olvidé mi clave. Búsquela en su papel. Si no la encuentra, escríbanos al mismo WhatsApp.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gteso21d",
-  "text": "No veo mis números. Falta subir el Excel, o el mes que eligió no tiene datos.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gteso21e",
-  "text": "No me abre. Tesorerito necesita internet. Revise su señal, y pruebe otra vez.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gteso21f",
-  "text": "Y si nada funciona, escríbanos al mismo WhatsApp donde compró, y mándenos una foto de la pantalla.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gteso22t",
-  "text": "Paso veintidós. Su mes, en resumen.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gteso22a",
-  "text": "Repasemos. Durante el mes: anote en su Excel cada ingreso y cada gasto.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gteso22b",
-  "text": "Cuando cierre el mes: suba el Excel, y revise que salgan los vistos verdes.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gteso22c",
-  "text": "Después: mire cuánto le quedó, y en qué gastó más.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gteso22d",
-  "text": "Y una vez por semana: mire quién le debe, y qué tiene que pagar.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gteso22e",
-  "text": "Eso es todo. Vaya despacio: en una semana le saldrá solo. Gracias por confiar en Tesorerito.",
+  "id": "gtaller26e",
+  "text": "Eso es todo. Vaya despacio: en una semana le saldrá solo. Gracias por confiar en Taller Pro tres sesenta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
