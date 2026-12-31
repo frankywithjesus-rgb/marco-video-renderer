@@ -1,182 +1,222 @@
 [
  {
-  "id": "gdocente00a",
-  "text": "Hola. Bienvenido a Docente Pro tres sesenta, el sistema que le ayuda con sus clases, su asistencia y sus notas.",
+  "id": "gssoma00a",
+  "text": "Hola. Bienvenido a Esóma Pro tres sesenta, el sistema que ordena la seguridad y la salud en su trabajo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente01e",
-  "text": "Se abrirá esta pantalla. Las letras verdes le dicen que su compra está lista.",
+  "id": "gssoma01e",
+  "text": "Ábralo en el celular o la computadora donde va a trabajar. Ese equipo queda activado.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente02t",
-  "text": "Paso dos. Cree su cuenta.",
+  "id": "gssoma02t",
+  "text": "Paso dos. Registre su empresa.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente02a",
-  "text": "Como es la primera vez, toque donde dice Crear cuenta.",
+  "id": "gssoma02a",
+  "text": "Se abrirá esta pantalla. Toque Registrar mi empresa.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente02b",
-  "text": "Toque la primera casilla, y escriba su nombre.",
+  "id": "gssoma02b",
+  "text": "Le pregunta a qué se dedica su empresa. Toque el dibujo que más se parezca. Aquí, Construcción.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente02c",
-  "text": "En la segunda, escriba su correo. Use uno que abra seguido, y revise que cada letra esté bien.",
+  "id": "gssoma02c",
+  "text": "Toque Continuar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente02d",
-  "text": "Ahora su contraseña. Es una clave secreta que usted inventa. Tiene que tener ocho letras o números, por lo menos.",
+  "id": "gssoma02d",
+  "text": "Escriba la razón social. Es el nombre legal de su empresa, el que sale en sus facturas.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente02e",
-  "text": "Anótela en un papel, y guárdela en su casa. La va a usar para entrar.",
+  "id": "gssoma02e",
+  "text": "Debajo va su ruc. Son once números. Revíselos uno por uno.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente02f",
-  "text": "Y toque Crear mi cuenta.",
+  "id": "gssoma02f",
+  "text": "Las casillas que dicen opcional las puede dejar vacías.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente02g",
-  "text": "Atención con esto. Al crear la cuenta le sale un código de recuperación. Sale una sola vez.",
+  "id": "gssoma02g",
+  "text": "Aquí va su primera sede u obra. Es el lugar donde trabaja su gente.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente02h",
-  "text": "Cópielo en su papel antes de seguir. Es la única forma de poner otra contraseña, si un día la olvida.",
+  "id": "gssoma02h",
+  "text": "El sistema ya le propone las áreas. Si una no le sirve, toque la equis para quitarla.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente02i",
-  "text": "¡Listo! Ya está adentro. Desde ahora, entra con su correo y su contraseña.",
+  "id": "gssoma02i",
+  "text": "Cuando esté bien, toque Continuar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente03b",
-  "text": "Con el sistema abierto, mire arriba a la derecha. Toque los tres puntitos.",
+  "id": "gssoma03t",
+  "text": "Paso tres. Cree su PIN.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente03c",
-  "text": "Se abre una lista. Busque Agregar a pantalla de inicio, o Instalar, y tóquelo.",
+  "id": "gssoma03b",
+  "text": "Tiene que tener de cuatro a seis números. No use uno, dos, tres, cuatro, porque es la primera que cualquiera prueba.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente03d",
-  "text": "Si le pregunta si está seguro, diga que sí. Vea: ya tiene el birrete en su pantalla. Tóquelo para entrar.",
+  "id": "gssoma03c",
+  "text": "Ese PIN sirve para dos cosas: para entrar, y para firmar. Cuídelo como su firma.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente03e",
-  "text": "¿Usa iPhone? Abra su enlace en Safari, y toque el cuadrito con la flecha, abajo en el medio.",
+  "id": "gssoma03d",
+  "text": "Anote su PIN en un papel y guárdelo en su casa.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente03f",
-  "text": "En la lista que sale, elija Agregar a inicio. Y listo, también tendrá su botón.",
+  "id": "gssoma04t",
+  "text": "Paso cuatro. Deje un botón en su pantalla.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente03g",
-  "text": "Si le pide entrar, escriba su correo y su contraseña, y toque Ingresar.",
+  "id": "gssoma04b",
+  "text": "Abajo a la derecha, toque Más.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente04a",
-  "text": "Esta es la pantalla de Inicio. Le muestra sus cursos, sus estudiantes y sus próximas clases.",
+  "id": "gssoma04c",
+  "text": "Baje, y toque Configuración.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente04d",
-  "text": "Cursos son las materias que usted enseña.",
+  "id": "gssoma04d",
+  "text": "Arriba hay una fila de nombres. Deslícela con el dedo, y toque Copias.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente04e",
-  "text": "Asistencia es para tomar lista.",
+  "id": "gssoma04e",
+  "text": "Más abajo, toque Instalar. Si le pregunta si está seguro, diga que sí.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente04f",
-  "text": "Notas es para poner las calificaciones.",
+  "id": "gssoma04f",
+  "text": "Vea: ya tiene el casco en su pantalla. Desde ahora, entre tocando ese casco.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente04g",
+  "id": "gssoma05t",
+  "text": "Paso cinco. Conozca la pantalla.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma05a",
+  "text": "Esta es la pantalla de Inicio. Arriba le dice cuántos días lleva sin accidentes.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma05d",
+  "text": "Trabajadores es la lista de su gente.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma05e",
+  "text": "Inspecciones es para revisar la obra.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma05f",
+  "text": "Eventos es para anotar un accidente, o un peligro que alguien vio.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma05g",
   "text": "Y Más abre todo lo demás. Tóquelo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
@@ -184,7 +224,7 @@
   "rate": 1.0
  },
  {
-  "id": "gdocente04h",
+  "id": "gssoma05h",
   "text": "Aquí están todas las pantallas. Si se pierde, toque Inicio, y vuelve al comienzo. No se malogra nada por mirar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
@@ -192,831 +232,1151 @@
   "rate": 1.0
  },
  {
-  "id": "gdocente05t",
-  "text": "Paso cinco. Cree su primer curso.",
+  "id": "gssoma06t",
+  "text": "Paso seis. Registre a sus trabajadores.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente05a",
-  "text": "Lo primero es crear su curso. Toque Cursos, abajo.",
+  "id": "gssoma06a",
+  "text": "Lo primero es su gente. Toque Trabajadores, abajo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente05b",
-  "text": "Arriba, toque el botón Nuevo curso.",
+  "id": "gssoma06b",
+  "text": "Toque Nuevo trabajador.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente05c",
-  "text": "Escriba el nombre del curso. Por ejemplo: Matemática.",
+  "id": "gssoma06c",
+  "text": "Escriba sus nombres.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente05d",
-  "text": "En Sección, ponga la letra o el grado. Puede dejarla vacía.",
+  "id": "gssoma06d",
+  "text": "Y sus apellidos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente05e",
-  "text": "Ahora el horario. Toque Agregar día.",
+  "id": "gssoma06e",
+  "text": "Aquí va el número de su documento. Tiene que ser igual al de su de ene i, porque con él firmará sus charlas.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente05f",
-  "text": "Elija el día, la hora en que empieza y la hora en que termina.",
+  "id": "gssoma06f",
+  "text": "Elija su sede, su área y su puesto.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente05g",
-  "text": "Con el horario, el sistema sabe qué clase le toca, y le abre la lista solo.",
+  "id": "gssoma06g",
+  "text": "Toque Guardar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente05h",
-  "text": "Si quiere, elija un color y un dibujo. Y toque Crear curso.",
+  "id": "gssoma06h",
+  "text": "Si le falta algo, sale un mensaje rojo que le dice qué casilla llenar. Llénela, y guarde otra vez.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente05j",
-  "text": "Repita lo mismo con cada curso. Si enseña dos secciones, cree un curso para cada una.",
+  "id": "gssoma06j",
+  "text": "¿Son muchos? Toque Cargar Excel.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente06t",
-  "text": "Paso seis. Ponga a sus estudiantes.",
+  "id": "gssoma06k",
+  "text": "Primero toque Descargar plantilla. Es una hoja lista para llenar en su computadora.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente06a",
-  "text": "Ahora, sus estudiantes. Toque Más, y luego Mis estudiantes.",
+  "id": "gssoma06l",
+  "text": "Cuando la tenga llena, toque Elegir archivo. Antes de guardar, le muestra las filas que tienen problemas.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente06b",
-  "text": "Revise que arriba diga el curso correcto. Si no, tóquelo y elija el suyo.",
+  "id": "gssoma07t",
+  "text": "Paso siete. Arme su IPERC.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente06c",
-  "text": "Toque el botón Agregar.",
+  "id": "gssoma07a",
+  "text": "El IPERC es una tabla con los peligros de su trabajo. Dice qué tan grave es cada uno, y qué hace usted para controlarlo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente06d",
-  "text": "Puede escribirlos uno por uno. Aquí va el nombre.",
+  "id": "gssoma07b",
+  "text": "Toque Más, y luego IPERC y riesgos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente06e",
-  "text": "Y aquí los apellidos. Esos dos son obligatorios.",
+  "id": "gssoma07c",
+  "text": "Este cuadro de colores junta sus riesgos. Rojo es lo más grave, y verde lo más leve.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente06f",
-  "text": "Lo demás es opcional. Pero si pone el celular, después podrá escribirle por WhatsApp.",
+  "id": "gssoma07d",
+  "text": "Toque Nueva matriz. Así se llama cada tabla.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente06g",
-  "text": "Toque Guardar y agregar otro para seguir con el siguiente. O Guardar y cerrar, si ya terminó.",
+  "id": "gssoma07e",
+  "text": "Póngale un nombre. Por ejemplo: Estructuras.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente06h",
-  "text": "¿Son muchos? Hay una forma más rápida. En ese mismo cuadro, toque Pegar lista.",
+  "id": "gssoma07f",
+  "text": "Elija la sede y el área. Lo demás ya viene puesto.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente06i",
-  "text": "Copie los nombres de su lista, y péguelos aquí, uno debajo de otro.",
+  "id": "gssoma07g",
+  "text": "Toque Crear matriz.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente06j",
-  "text": "Toque Revisar lista.",
+  "id": "gssoma07h",
+  "text": "Ahora, los peligros. Toque Agregar peligro.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente06k",
-  "text": "El sistema le muestra cómo quedarán. Si están bien, toque Agregar.",
+  "id": "gssoma07i",
+  "text": "En Tarea, escriba qué está haciendo la persona.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente06l",
-  "text": "¡Listo! El aviso le dice cuántos estudiantes nuevos tiene.",
+  "id": "gssoma07j",
+  "text": "En Peligro, escriba qué puede causar daño.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente06m",
-  "text": "Y si su lista está en un Excel, use la pestaña Desde Excel, y elija su archivo.",
+  "id": "gssoma07k",
+  "text": "Y en Riesgo, qué puede pasar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente07t",
-  "text": "Paso siete. Planifique su clase.",
+  "id": "gssoma07l",
+  "text": "Baje. En Probabilidad, elija qué tan fácil es que ocurra. En Severidad, qué tan grave sería.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente07a",
-  "text": "Para preparar su clase, toque Más, y luego Planificación.",
+  "id": "gssoma07m",
+  "text": "El sistema hace la cuenta solo. Aquí salió Alto.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente07b",
-  "text": "Aquí ve su semana, con las clases que le tocan. Toque Nueva sesión.",
+  "id": "gssoma07n",
+  "text": "Escriba qué va a hacer para controlarlo. Lo de arriba protege más, y el equipo personal va al final.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente07c",
-  "text": "Una sesión es una clase. En la casilla Tema, escriba de qué va a tratar.",
+  "id": "gssoma07o",
+  "text": "Elija otra vez, pensando ya con esas medidas. Vea: bajó a verde.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente07d",
-  "text": "El curso, la fecha y la hora ya vienen puestos. Revíselos, por si acaso.",
+  "id": "gssoma07p",
+  "text": "Toque Guardar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente07e",
-  "text": "¿No sabe qué poner en las actividades? Toque Proponer sesión.",
+  "id": "gssoma07q",
+  "text": "Cuando termine con todos los peligros, toque Enviar a revisión.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente07f",
-  "text": "Toque Con plantilla, y el sistema le arma un borrador.",
+  "id": "gssoma07r",
+  "text": "Otra persona la lee, y toca Aprobar con su propio PIN.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente07g",
-  "text": "Aquí está: el inicio, el desarrollo y el cierre. Léalo, y cámbielo a su manera.",
+  "id": "gssoma07s",
+  "text": "Una matriz aprobada ya no se cambia. Si algo cambió en el trabajo, ábrala, y toque Nueva versión. La anterior queda guardada.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente07h",
-  "text": "Cuando esté a su gusto, toque Guardar sesión.",
+  "id": "gssoma08t",
+  "text": "Paso ocho. Haga una inspección.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente07i",
-  "text": "Su clase ya aparece en la semana, con su tema.",
+  "id": "gssoma08a",
+  "text": "Una inspección es salir a mirar, y anotar qué está bien y qué está mal. Toque Inspecciones, abajo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente08t",
-  "text": "Paso ocho. Tome lista.",
+  "id": "gssoma08b",
+  "text": "Toque Inspeccionar ahora.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente08a",
-  "text": "Llegó la hora de la clase. Toque Asistencia, abajo.",
+  "id": "gssoma08c",
+  "text": "En Lista de verificación, elija qué va a revisar. Ya vienen las preguntas listas.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente08b",
-  "text": "Arriba, vea que esté marcado su curso y la fecha de hoy.",
+  "id": "gssoma08d",
+  "text": "Elija el área, y escriba el lugar exacto.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente08c",
-  "text": "Toque Todos presentes. Así los marca a todos de una vez.",
+  "id": "gssoma08e",
+  "text": "Toque Empezar ahora.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente08d",
-  "text": "Ahora cambie solo a quien faltó o llegó tarde. Diego llegó tarde: tocamos Tardanza en su nombre.",
+  "id": "gssoma08f",
+  "text": "Lea cada punto con calma. Si está bien, toque Cumple.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente08e",
-  "text": "Carla no vino: tocamos Ausente. Si trae su permiso, se marca Justificado.",
+  "id": "gssoma08g",
+  "text": "Si está mal, toque No cumple.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente08f",
-  "text": "No hay que tocar ningún botón de guardar. Se guarda solo, y abajo se lo dice.",
+  "id": "gssoma08h",
+  "text": "Escriba qué encontró.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente08g",
-  "text": "¿Quiere ver los días anteriores? Toque Por fecha.",
+  "id": "gssoma08i",
+  "text": "Toque la cámara, y tome una foto. Vale más que muchas palabras.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente08h",
-  "text": "Y en Por estudiante ve quién está faltando más.",
+  "id": "gssoma08j",
+  "text": "Ahí mismo toque Crear acción, para que alguien lo corrija.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente08i",
-  "text": "Para imprimir o entregar la lista, toque Exportar, y elija Excel o pe de efe.",
+  "id": "gssoma08k",
+  "text": "Escriba qué se va a hacer.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente09t",
-  "text": "Paso nueve. Cree sus evaluaciones.",
+  "id": "gssoma08l",
+  "text": "Toque Crear acción.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente09a",
-  "text": "Antes de poner notas, dígale al sistema qué va a evaluar. Toque Más, y luego Evaluaciones.",
+  "id": "gssoma08m",
+  "text": "Listo. El sistema le puso un número, para que no se pierda.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente09b",
-  "text": "Toque Nueva evaluación.",
+  "id": "gssoma08n",
+  "text": "Responda todos los puntos. Si se salta uno, no le deja terminar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente09c",
-  "text": "Elija qué es: un examen, un trabajo, una exposición.",
+  "id": "gssoma08o",
+  "text": "Al final toque Firmar y cerrar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente09d",
-  "text": "Póngale un nombre. Por ejemplo: Examen uno.",
+  "id": "gssoma08p",
+  "text": "Escriba su PIN, y toque el visto bueno. Esa es su firma. Después ya nadie lo puede cambiar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente09e",
-  "text": "El peso es cuánto vale en la nota final. Si vale cuarenta de cada cien, escriba cuarenta.",
+  "id": "gssoma09t",
+  "text": "Paso nueve. Corrija lo que falla.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente09f",
-  "text": "El puntaje máximo es la nota más alta. Casi siempre es veinte.",
+  "id": "gssoma09a",
+  "text": "Todo lo que salió mal está en un solo sitio. Toque Más, y luego Acciones correctivas.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente09g",
-  "text": "Y toque Crear evaluación.",
+  "id": "gssoma09b",
+  "text": "Aquí ve cuántas están abiertas, y cuántas ya se vencieron.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente09h",
-  "text": "Arriba le dice cuánto suman sus pesos. Aquí van cuarenta, y faltan sesenta.",
+  "id": "gssoma09c",
+  "text": "Toque una para abrirla.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente09i",
-  "text": "Siga creando las demás, hasta que sumen cien. Cuando está completo, la barra se llena.",
+  "id": "gssoma09d",
+  "text": "Si todavía no tiene responsable, toque Editar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente10t",
-  "text": "Paso diez. Ponga sus notas.",
+  "id": "gssoma09e",
+  "text": "Elija quién la va a corregir, y hasta qué día.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente10a",
-  "text": "Para poner notas, toque Notas, abajo.",
+  "id": "gssoma09f",
+  "text": "Toque Guardar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente10b",
-  "text": "Es como un cuaderno: a la izquierda están los nombres, y arriba, sus evaluaciones.",
+  "id": "gssoma09g",
+  "text": "Para que se entere, use Avisar al responsable. Se abre su WhatsApp con el mensaje escrito, y usted lo envía.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente10c",
-  "text": "Toque la casilla vacía, en la fila del estudiante.",
+  "id": "gssoma09h",
+  "text": "Quien la corrige toca Empezar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente10d",
-  "text": "Escriba la nota, y toque Enter, la flechita del teclado. Pasa solo al estudiante que sigue.",
+  "id": "gssoma09i",
+  "text": "Cuando termina, agrega la foto de cómo quedó.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente10e",
-  "text": "El promedio se calcula solo, con los pesos que usted puso.",
+  "id": "gssoma09j",
+  "text": "Y toca Pedir validación.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente10f",
-  "text": "Las notas se guardan solas. No hay botón de guardar.",
+  "id": "gssoma09k",
+  "text": "Sin foto o sin un avance escrito, no lo deja seguir. Así nadie dice que hizo algo, sin mostrarlo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente10g",
-  "text": "Si un estudiante no se presentó, escriba ene pe: vale cero. Si está exonerado, escriba e equis: no cuenta.",
+  "id": "gssoma09l",
+  "text": "Al final, otra persona va al lugar, comprueba, y toca Validar cierre.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente10h",
-  "text": "Las notas desaprobadas salen en rojo. Así las ve rápido.",
+  "id": "gssoma10t",
+  "text": "Paso diez. Registre un accidente o un peligro.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente10i",
-  "text": "Para entregarlas, toque Exportar, y elija Excel o pe de efe.",
+  "id": "gssoma10a",
+  "text": "Si pasó algo, o si vio un peligro, toque Eventos, abajo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente11t",
-  "text": "Paso once. Califique con una rúbrica.",
+  "id": "gssoma10b",
+  "text": "Toque Registrar evento.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente11a",
-  "text": "Este paso es opcional. Una rúbrica es una tabla con lo que usted va a mirar en un trabajo.",
+  "id": "gssoma10c",
+  "text": "Elija qué ocurrió. Accidente, si alguien se lastimó. Incidente, si casi pasa.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente11b",
-  "text": "Toque Más, y luego Rúbricas.",
+  "id": "gssoma10d",
+  "text": "Aquí vimos algo peligroso, y nadie se cayó. Tocamos Condición insegura.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente11c",
-  "text": "Toque Nueva rúbrica.",
+  "id": "gssoma10e",
+  "text": "Ponga el área, y el lugar exacto.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente11d",
-  "text": "No empiece de cero. Baje, y elija un modelo ya hecho. Aquí, Resolución de problemas.",
+  "id": "gssoma10f",
+  "text": "En Descripción, cuente qué pasó, en orden y sin echarle la culpa a nadie.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente11e",
-  "text": "Cambie lo que quiera, y toque Guardar rúbrica.",
+  "id": "gssoma10g",
+  "text": "Y debajo, qué se hizo en ese momento.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente11f",
-  "text": "Ahora toque Usar en una evaluación.",
+  "id": "gssoma10h",
+  "text": "Si puede, agregue una foto.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente11g",
-  "text": "Llene el nombre y el peso, como ya aprendió, y toque Crear evaluación.",
+  "id": "gssoma10i",
+  "text": "Toque Guardar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente11h",
-  "text": "En Evaluaciones, busque ese trabajo, y toque Calificar.",
+  "id": "gssoma10j",
+  "text": "Ya quedó con su número. Para buscar la causa, toque Atender, y conteste lo que le pregunta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente11i",
-  "text": "Toque Calificar debajo del nombre del estudiante.",
+  "id": "gssoma10k",
+  "text": "Cuidado con esto. Un accidente mortal, o un incidente peligroso, tiene un plazo de veinticuatro horas para avisar. El sistema se lo recuerda, pero el aviso oficial lo hace usted.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente11j",
-  "text": "En cada parte, toque el nivel que logró: Excelente, Bueno, En proceso o Inicial.",
+  "id": "gssoma11t",
+  "text": "Paso once. Que cualquiera pueda avisar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente11k",
-  "text": "Al terminar, la nota aparece sola, abajo. Toque Siguiente para pasar a otro estudiante, o Listo para salir.",
+  "id": "gssoma11a",
+  "text": "Sus trabajadores también pueden avisar, sin usuario y sin clave. En Eventos, toque Código cu erre.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente12t",
-  "text": "Paso doce. Vea quién necesita ayuda.",
+  "id": "gssoma11b",
+  "text": "Elija la obra.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente12a",
-  "text": "El sistema le avisa quién va mal. Toque Más, y luego Seguimiento.",
+  "id": "gssoma11c",
+  "text": "Sale este cuadro de puntitos. Toque Imprimir, y péguelo donde todos lo vean.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente12b",
-  "text": "Aquí ve cuántos necesitan atención, y cuántos van bien.",
+  "id": "gssoma11d",
+  "text": "El trabajador le apunta con la cámara de su celular, cuenta qué vio, y lo envía. A usted le llega en Eventos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente12c",
-  "text": "Debajo salen sus nombres, y por qué: notas bajas, o muchas faltas. Toque uno.",
+  "id": "gssoma11e",
+  "text": "Si el cuadro no abre en otro celular, es porque su sistema no está conectado. Más adelante le enseño a conectarlo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente12d",
-  "text": "Esta es su ficha: su promedio, sus faltas, y cuánto necesita para aprobar.",
+  "id": "gssoma12t",
+  "text": "Paso doce. Saque un permiso de trabajo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente12e",
-  "text": "Si va a hablar con los papás, toque Informe en pe de efe, y lo imprime.",
+  "id": "gssoma12a",
+  "text": "Para trabajos peligrosos, como altura o soldadura, se pide permiso antes. Toque Más, y luego Permisos de trabajo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente13t",
-  "text": "Paso trece. Escriba a sus estudiantes.",
+  "id": "gssoma12b",
+  "text": "Toque Nuevo permiso.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente13a",
-  "text": "Para avisarles algo, toque Más, y luego Comunicaciones.",
+  "id": "gssoma12c",
+  "text": "Elija qué trabajo es. Aquí, Trabajo en altura.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente13b",
-  "text": "Elija a quiénes: a los estudiantes, a sus apoderados, o a todo el curso.",
+  "id": "gssoma12d",
+  "text": "Escriba la tarea.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente13c",
-  "text": "Aquí tocamos Con alerta, y se marcan solos los que van mal.",
+  "id": "gssoma12e",
+  "text": "Ponga el día, y desde qué hora hasta qué hora.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente13d",
-  "text": "Elija un mensaje ya escrito, como Necesitas subir tu promedio. Lo puede cambiar.",
+  "id": "gssoma12f",
+  "text": "Elija quiénes van a trabajar, y toque Listo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente13e",
-  "text": "Así lo leerá cada uno, con su nombre y sus notas.",
+  "id": "gssoma12g",
+  "text": "Si a alguien le falta algo, el sistema le avisa en amarillo. Avisa, pero quien decide es la persona que firma.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente13f",
-  "text": "Toque Enviar por WhatsApp, o por correo. Se abre su propio WhatsApp con el texto listo, y usted lo envía.",
+  "id": "gssoma12h",
+  "text": "Conteste cada pregunta. Marque Sí solamente si usted lo revisó con sus propios ojos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente14t",
-  "text": "Paso catorce. Descargue sus reportes.",
+  "id": "gssoma12i",
+  "text": "Suba, y toque Pedir autorización.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente14a",
-  "text": "Para ver cómo va el curso, toque Más, y luego Reportes.",
+  "id": "gssoma12j",
+  "text": "Firme con su PIN.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente14b",
-  "text": "Elija su curso. Verá el promedio, cuántos aprueban, y un dibujo con las notas.",
+  "id": "gssoma12k",
+  "text": "Ahora otra persona lo revisa, y lo autoriza con su PIN. Si lo pidió usted, no lo puede autorizar usted mismo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente14c",
-  "text": "Para entregarlo, toque Excel o pe de efe, arriba a la derecha.",
+  "id": "gssoma12l",
+  "text": "Cuando termine el trabajo, abra el permiso, y toque Cerrar permiso.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente15t",
-  "text": "Paso quince. Úselo en otro equipo.",
+  "id": "gssoma13t",
+  "text": "Paso trece. Entregue equipos con firma.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente15a",
-  "text": "¿Quiere verlo también en su computadora? Sí se puede. Sus datos están en su cuenta, no en el celular.",
+  "id": "gssoma13a",
+  "text": "Los e pe pe son los cascos, lentes, guantes y botas. Toque Más, y luego e pe pe.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente15b",
-  "text": "En la computadora, abra internet y escriba la dirección que ve aquí. Después toque Entrar.",
+  "id": "gssoma13b",
+  "text": "Cuando le llegan equipos nuevos, toque Ingreso, y anote cuántos son.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente15c",
-  "text": "Ponga su mismo correo y su misma contraseña. Verá los mismos cursos y las mismas notas.",
+  "id": "gssoma13c",
+  "text": "Aquí le dice a quién ya le toca cambio.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente15d",
-  "text": "¿Y sin internet? Siga trabajando. Lo pendiente se envía solo cuando vuelve la señal.",
+  "id": "gssoma13d",
+  "text": "En el nombre de la persona, toque Reponer.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente16t",
-  "text": "Paso dieciséis. Guarde una copia.",
+  "id": "gssoma13e",
+  "text": "Revise qué le va a entregar, y cuántos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente16a",
-  "text": "Sus datos ya están en su cuenta. Pero es bueno tener una copia propia, por si acaso.",
+  "id": "gssoma13f",
+  "text": "Dele el celular al trabajador, para que firme con el dedo en este cuadro.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente16b",
-  "text": "Toque Más, y luego Mi perfil y configuración.",
+  "id": "gssoma13g",
+  "text": "Toque Registrar entrega.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente16c",
-  "text": "Arriba hay una fila de nombres. Deslícela con el dedo hasta el final, y toque Copias y datos.",
+  "id": "gssoma13h",
+  "text": "Sale su constancia, ya firmada. Puede imprimirla, o descargarla.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente16d",
-  "text": "Toque Descargar copia. Hágalo una vez por semana.",
+  "id": "gssoma14t",
+  "text": "Paso catorce. Capacite a su gente.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente16e",
+  "id": "gssoma14a",
+  "text": "Toque Más, y luego Capacitaciones.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma14b",
+  "text": "Toque Programar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma14c",
+  "text": "Elija el curso o la charla.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma14d",
+  "text": "Ponga el día y la hora.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma14e",
+  "text": "Para decir quiénes van, toque Elegir.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma14f",
+  "text": "Marque a cada persona, y toque Listo.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma14g",
+  "text": "Toque Programar, abajo.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma14h",
+  "text": "Ya está. El día de la charla, ábrala, y toque Firmar por cu erre.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma14i",
+  "text": "Cada persona le apunta con su celular, escribe su documento, y firma su asistencia.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma14j",
+  "text": "Cuando todos firmaron, toque Cerrar y firmar. Ahí mismo salen la lista y los certificados.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma14k",
+  "text": "En Pendientes por persona, ve a quién le falta un curso.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma15t",
+  "text": "Paso quince. Contratistas y documentos.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma15a",
+  "text": "Si trabaja con otras empresas, toque Más, y luego Contratistas.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma15b",
+  "text": "Aquí ve cuáles están en regla, y cuáles tienen observaciones.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma15c",
+  "text": "Al abrir una, ve cada documento: el que está vigente, y el que falta.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma15d",
+  "text": "Con Pedir documentos, se abre su WhatsApp con la lista de lo que falta. Usted lo envía.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma15e",
+  "text": "Ahora los papeles de su propia empresa. Toque Más, y luego Documentos y normativa.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma15f",
+  "text": "Es una lista de lo que debe tener. Le dice qué está vigente, y qué venció.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma15g",
+  "text": "Donde dice Falta, toque Subir.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma15h",
+  "text": "Escriba el nombre, y ponga hasta cuándo vale. Así le avisa antes de que venza.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma15i",
+  "text": "Toque Adjuntar, y elija el archivo o la foto.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma15j",
+  "text": "Y toque Guardar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma16t",
+  "text": "Paso dieciséis. Descargue sus reportes.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma16a",
+  "text": "Para mostrarle a su jefe cómo van, toque Más, y luego Reportes e indicadores.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma16b",
+  "text": "Arriba elige las fechas. Abajo ve los accidentes, las inspecciones y lo que se corrigió.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma16c",
+  "text": "Para entregarlo, toque Excel o pe de efe.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma16d",
+  "text": "Los índices de frecuencia y severidad necesitan las horas trabajadas de cada mes. Se anotan en la pestaña Accidentabilidad.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma17t",
+  "text": "Paso diecisiete. Úselo en otro equipo.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma17a",
+  "text": "¿Quiere verlo también en su computadora, o en el celular de otra persona? Sí se puede. Hay que conectar los equipos.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma17b",
+  "text": "En su celular, el primero, toque Más, Configuración, y Equipos. La primera vez, toque Conectar ahora.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma17c",
+  "text": "Después toque Agregar equipo.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma17d",
+  "text": "Elija Oficina, o Solo campo. Solo campo no recibe los datos de salud.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma17e",
+  "text": "Sale un cuadro de puntitos y un código. Dura quince minutos, y sirve una sola vez.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma17f",
+  "text": "En el otro equipo, apunte la cámara a ese cuadro. O toque Unir este equipo a mi empresa, y escriba el código.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma17g",
+  "text": "Los dos equipos ven lo mismo. Si uno se queda sin internet, sigue trabajando, y se pone al día cuando vuelve la señal.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma17h",
+  "text": "A cada persona, créele su propio usuario. En Configuración, Usuarios y permisos, toque Usuario, elija su cargo, y su PIN.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma18t",
+  "text": "Paso dieciocho. Guarde una copia.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma18a",
+  "text": "Esto es muy importante. Si usa un solo equipo, sus datos viven en ese equipo. Si se pierde o se malogra, sin copia no se recuperan.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma18b",
+  "text": "Por eso, una vez por semana, vaya a Más, Configuración, y Copias.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma18c",
+  "text": "Toque Descargar copia.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gssoma18d",
   "text": "Invente una contraseña para la copia, y escríbala dos veces. Toque Continuar, y se descarga un archivo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
@@ -1024,7 +1384,7 @@
   "rate": 1.0
  },
  {
-  "id": "gdocente16f",
+  "id": "gssoma18e",
   "text": "Ojo: esa contraseña es solo de la copia. Anótela también. Si la olvida, nadie la puede abrir.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
@@ -1032,7 +1392,7 @@
   "rate": 1.0
  },
  {
-  "id": "gdocente16g",
+  "id": "gssoma18f",
   "text": "Guarde el archivo en una memoria u ese be, o envíeselo a su propio correo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
@@ -1040,136 +1400,120 @@
   "rate": 1.0
  },
  {
-  "id": "gdocente17t",
-  "text": "Paso diecisiete. Si olvidó su contraseña.",
+  "id": "gssoma19t",
+  "text": "Paso diecinueve. Si olvidó su PIN.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente17a",
-  "text": "En la pantalla de entrada, toque Olvidé mi contraseña.",
+  "id": "gssoma19a",
+  "text": "Prepárese hoy, mientras todavía lo recuerda. En Configuración, Usuarios y permisos, baje hasta el final.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente17b",
-  "text": "Escriba su código de recuperación, el que anotó en el papel, e invente una contraseña nueva.",
+  "id": "gssoma19b",
+  "text": "Toque Crear mi código.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente17c",
-  "text": "¿Perdió el código, pero su cuenta sigue abierta en otro equipo? Créelo de nuevo ahí, en Configuración, Cuenta y equipos.",
+  "id": "gssoma20t",
+  "text": "Paso veinte. Si algo sale mal.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente17d",
-  "text": "¿Su contraseña no entra, pero sí la recuerda? Bórrela toda, y escríbala despacio. Cuide las mayúsculas.",
+  "id": "gssoma20b",
+  "text": "Si no le deja firmar, falta un dato, o su usuario no tiene ese permiso. Lea el mensaje de abajo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente18t",
-  "text": "Paso dieciocho. Si algo sale mal.",
+  "id": "gssoma20c",
+  "text": "Si la pantalla se queda quieta, cierre el sistema, y vuelva a abrirlo desde el casco. Lo guardado sigue ahí.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente18a",
-  "text": "Si dice que no hay conexión, siga trabajando tranquilo. Se envía solo cuando vuelve la señal.",
+  "id": "gssoma20d",
+  "text": "Si abre el enlace en otro celular y no ve a sus trabajadores, no se asuste. Están en el primer equipo. Conéctelo como le enseñé.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente18b",
-  "text": "Si sale un mensaje rojo, léalo con calma. Le dice qué casilla falta llenar.",
+  "id": "gssoma21t",
+  "text": "Paso veintiuno. Su día, en resumen.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente18c",
-  "text": "Si la pantalla se queda quieta, cierre el sistema, y vuelva a abrirlo. Lo guardado sigue ahí.",
+  "id": "gssoma21a",
+  "text": "Repasemos. En la mañana: entre con su PIN, y mire qué está atrasado.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente18d",
-  "text": "Si entra y no ve sus cursos, no se asuste. Revise que haya entrado con el mismo correo.",
+  "id": "gssoma21b",
+  "text": "En la obra: toque Inspeccionar ahora, y lo que falla, conviértalo en una acción.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente19t",
-  "text": "Paso diecinueve. Su día, en resumen.",
+  "id": "gssoma21c",
+  "text": "Si pasa algo: toque Eventos, y regístrelo el mismo día.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente19a",
-  "text": "Repasemos. Antes de su clase: abra el sistema, y mire su planificación.",
+  "id": "gssoma21d",
+  "text": "Una vez por semana: mire las acciones vencidas, y descargue su copia.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente19b",
-  "text": "En el aula: toque Asistencia, Todos presentes, y cambie solo a quien faltó.",
+  "id": "gssoma21e",
+  "text": "El mapa de riesgos, la salud ocupacional, el plan anual y otras pantallas vienen solo en el plan Completo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente19c",
-  "text": "Cuando corrige: toque Notas, y escriba. El promedio sale solo.",
+  "id": "gssoma21f",
+  "text": "El sistema le ayuda a tener todo en orden. Pero lo que usted registra y firma es su responsabilidad.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "gdocente19d",
-  "text": "Una vez por semana: mire quién necesita ayuda, y descargue su copia.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gdocente19e",
-  "text": "El banco de preguntas, los cuestionarios y los reportes avanzados vienen solo en el plan Completo. Lo demás sirve en los dos planes.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "gdocente19f",
-  "text": "Eso es todo. Vaya despacio: en una semana le saldrá solo. Gracias por confiar en Docente Pro tres sesenta.",
+  "id": "gssoma21g",
+  "text": "Eso es todo. Vaya despacio: en una semana le saldrá solo. Gracias por confiar en Esóma Pro tres sesenta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
