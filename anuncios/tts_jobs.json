@@ -1,12 +1,7 @@
 [
  {
-<<<<<<< Updated upstream
-  "id": "godonto08h",
-  "text": "Si es la primera vez, toque Empezar el odontograma inicial. Si ya tenía uno, toque Nueva evolución. El anterior no se borra.",
-=======
   "id": "rg_resto0",
   "text": "¿Tienes restaurante? Mira lo que te llevas de regalo con Resto PRO 360.",
->>>>>>> Stashed changes
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
