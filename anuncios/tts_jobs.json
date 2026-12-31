@@ -1,343 +1,47 @@
 [
  {
-  "id": "rg_resto0",
-  "text": "¿Tienes restaurante? Mira lo que te llevas de regalo con Resto PRO 360.",
+  "id": "rgx_p1",
+  "text": "¿Atiendes pacientes? Mira lo que te llevas de regalo, con Psicométric PRO tres sesenta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.04
  },
  {
-  "id": "rg_resto1",
-  "text": "Un Excel que te dice cuánto te cuesta cada plato, y cuánto te queda.",
+  "id": "rgx_p2",
+  "text": "¿Atiendes pacientes? Mira lo que te llevas de regalo, con Saicométric PRO tres sesenta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.04
  },
  {
-  "id": "rg_resto2",
-  "text": "Checklists de cocina y salón, para imprimir y pegar en la pared.",
+  "id": "rgx_p3",
+  "text": "¿Atiendes pacientes? Mira lo que te llevas de regalo con tu sistema de pruebas psicométricas.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.04
  },
  {
-  "id": "rg_resto3",
-  "text": "Plantillas para tus promociones. Pones tu foto, tu precio, y las publicas.",
+  "id": "rgx_i1",
+  "text": "La matriz Iperc, en Excel. Pones los índices, y el nivel de riesgo sale solo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.04
  },
  {
-  "id": "rg_resto4",
-  "text": "Y mensajes listos, para enviarlos a tus clientes por WhatsApp.",
+  "id": "rgx_i2",
+  "text": "La matriz I perc, en un Excel. Pones los índices, y el nivel de riesgo sale solo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.04
  },
  {
-  "id": "rg_ssoma0",
-  "text": "¿Llevas la seguridad en tu empresa? Mira lo que te llevas de regalo con Essoma PRO 360.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_ssoma1",
-  "text": "La matriz Íperc en Excel. Pones los índices, y el nivel de riesgo sale solo.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_ssoma2",
-  "text": "El programa anual. Marcas lo que cumples, y el avance sube solo.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_ssoma3",
-  "text": "Seis formatos para imprimir, como el permiso de trabajo y el reporte de incidentes.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_ssoma4",
-  "text": "Y diez charlas de cinco minutos, ya escritas.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_docente0",
-  "text": "Profe, mira lo que te llevas de regalo con Docente PRO 360.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_docente1",
-  "text": "Plantillas de clases en Word, para colegio, instituto o universidad.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_docente2",
-  "text": "Un banco de preguntas que arma tu examen, con su clave de respuestas.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_docente3",
-  "text": "Un generador de rúbricas, que calcula la nota de cero a veinte.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_docente4",
-  "text": "Hojas para imprimir, y veinticuatro instrucciones para pedirle ayuda a la inteligencia artificial.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_psychometric0",
-  "text": "¿Atiendes pacientes? Mira lo que te llevas de regalo con Psychometric PRO 360.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_psico1",
-  "text": "Diez fichas de trabajo, para el consultorio o para la casa.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_psico2",
-  "text": "Veinticuatro tarjetas de emociones, con seis formas de usarlas.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_psico3",
-  "text": "Láminas para explicar en la sesión, y ejercicios de respiración.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_psico4",
-  "text": "Y actividades para niños, adolescentes, adultos y familias.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_terapia0",
-  "text": "¿Tienes un centro de terapia? Mira lo que te llevas de regalo con Terapia PRO 360.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_odonto0",
-  "text": "¿Tienes consultorio dental? Mira lo que te llevas de regalo con Odonto PRO 360.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_odonto1",
-  "text": "Un Excel que te dice cuánto te deja cada tratamiento.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_odonto2",
-  "text": "El control de lo que mandas al laboratorio. Lo que se atrasa, sale en rojo.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_odonto3",
-  "text": "Seis formatos para imprimir, como paciente nuevo, presupuesto y esterilización.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_odonto4",
-  "text": "Y mensajes de WhatsApp, para confirmar citas y recordar pagos.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_taller0",
-  "text": "¿Tienes taller? Mira lo que te llevas de regalo con Taller PRO 360.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_taller1",
-  "text": "Checklists de inspección, para que ningún carro salga sin revisar.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_taller2",
-  "text": "Formatos de recepción, con el dibujo para marcar los golpes.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_taller3",
-  "text": "Una guía de diagnóstico. Buscas el síntoma, y te dice qué revisar primero.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_taller4",
-  "text": "Y una hoja en Excel, que separa lo urgente de lo que puede esperar.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_tienda0",
-  "text": "¿Tienes una tienda? Mira lo que te llevas de regalo con Tienda PRO 360.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_tienda1",
-  "text": "Una calculadora que te dice a cuánto vender, y si te conviene la oferta.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_tienda2",
-  "text": "Formatos para el cierre de caja, el inventario y el fiado.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_tienda3",
-  "text": "Carteles y etiquetas de precio, para editar e imprimir.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_tienda4",
-  "text": "Y mensajes de WhatsApp, para vender y para cobrar.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_estudio0",
-  "text": "¿Llevas la contabilidad de otras empresas? Mira lo que te llevas de regalo con Estudio Contable PRO 360.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_estudio1",
-  "text": "El flujo de caja del año, con sus gráficos.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_estudio2",
-  "text": "Dieciocho indicadores financieros, con su fórmula y lo que significa cada uno.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_estudio3",
-  "text": "Los archivos y la guía, para armar tu tablero en Power BI.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_estudio4",
-  "text": "Y una guía de análisis, con veinte instrucciones de inteligencia artificial para contadores.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_p5",
-  "text": "Todo va incluido, en el plan de veinticinco soles, y también en el de cincuenta. Un solo pago.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_p6",
-  "text": "Escríbeme: lo quiero. Y te llega por este mismo chat.",
+  "id": "rgx_i3",
+  "text": "La matriz de peligros y riesgos, en Excel. Pones los índices, y el nivel de riesgo sale solo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
