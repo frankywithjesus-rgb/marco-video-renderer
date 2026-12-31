@@ -1,2 +1,1 @@
-godonto06e2 edge es-PE-AlexNeural
-godonto06g2 edge es-PE-AlexNeural
+godonto14a2 edge es-PE-AlexNeural
