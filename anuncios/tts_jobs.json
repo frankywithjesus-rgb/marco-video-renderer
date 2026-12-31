@@ -1,7 +1,839 @@
 [
  {
-  "id": "godonto14a2",
-  "text": "Prepárese hoy, mientras todavía lo recuerda. En la misma pantalla de copias, baje y toque Crear mi código.",
+  "id": "podonto00b",
+  "text": "En este video le vamos a enseñar todo, paso a paso y sin apuro, en su laptop o computadora. No necesita saber nada antes.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto00c",
+  "text": "Si algo va muy rápido, ponga pausa, haga el paso en su computadora, y siga. Puede ver el video las veces que quiera.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto00d",
+  "text": "Vamos a repetir mucho una palabra: clic. Hacer clic es mover la flechita hasta un botón, y presionar una vez el lado izquierdo del mouse.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto00e",
+  "text": "¿Su laptop no tiene mouse? Deslice un dedo por el cuadro liso que está debajo de las teclas. Para hacer clic, presione ahí una vez.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto00f",
+  "text": "Para bajar la pantalla, gire la ruedita del mouse, o deslice dos dedos juntos en ese cuadro.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto00i",
+  "text": "¿Sirve en celular y en computadora? Sí, en los dos. Aquí lo verá en una computadora.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto01a",
+  "text": "Cuando usted compró, le llegó un mensaje por WhatsApp, a su celular. Ahora vamos a abrirlo en su computadora.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto01b",
+  "text": "Prenda su computadora, y abra Chrome, el programa con el que entra a internet.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto01c",
+  "text": "Arriba hay una barra larga. Haga clic ahí, escriba uéb, punto, guats ap, punto, com, y presione la tecla Enter.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto01d",
+  "text": "Saldrá un cuadrado con dibujitos. Déjelo ahí, y agarre su celular.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto01e",
+  "text": "En el celular, abra WhatsApp, toque los tres puntitos de arriba, y luego Dispositivos vinculados. En iPhone, está en Configuración.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto01f",
+  "text": "Toque Vincular dispositivo, y apunte la cámara del celular al cuadrado. Sus mensajes aparecen en la computadora.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto01g",
+  "text": "Busque el mensaje de su compra. Las letras azules que empiezan con hache te te pe ese son su enlace personal.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto01h",
+  "text": "Haga clic en el enlace una sola vez, y espere unos segundos.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto01j",
+  "text": "Se abrirá esta pantalla, que dice Bienvenido. Su computadora ya quedó activada.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto01k",
+  "text": "Trabaje siempre en la misma computadora. Más adelante le explico cómo conectar también su celular.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto02a",
+  "text": "Haga clic donde dice Crear mi clínica.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto02b",
+  "text": "Ahora haga clic en la primera casilla, y escriba con el teclado el nombre de su consultorio. Por ejemplo: Dental Sonríe.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto02d",
+  "text": "Baje la pantalla con la ruedita. Ponga cuántos sillones tiene. Si tiene uno solo, deje el número uno.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto02f",
+  "text": "Y haga clic en Continuar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto02h",
+  "text": "Si usted atiende pacientes, marque lo que hace: general, endodoncia, ortodoncia. Puede marcar varias.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto02n",
+  "text": "Haga clic en Entrar a mi consultorio. ¡Listo! Su consultorio ya está creado.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto03a",
+  "text": "Para no buscar el mensaje cada día, vamos a dejar un botón en la pantalla de su computadora.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto03b",
+  "text": "A la izquierda hay un menú morado. Ponga la flechita encima, baje con la ruedita hasta el final, y haga clic en Configuración.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto03c",
+  "text": "Arriba hay una fila de nombres. El que buscamos, Copias e instalación, está escondido al final, a la derecha.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto03d",
+  "text": "Ponga la flechita sobre la fila, y deslícela con dos dedos. Si usa mouse, mantenga presionada la tecla Shift, y gire la ruedita.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto03e",
+  "text": "Ahora sí, haga clic en Copias e instalación.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto03f",
+  "text": "Busque el cuadro Instalar en este equipo, y haga clic en el botón Instalar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto03g",
+  "text": "Si sale un cuadrito que pregunta si está seguro, haga clic otra vez en Instalar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto03h",
+  "text": "Vea: ya tiene el dientecito en su computadora. Desde hoy, haga clic ahí, dos veces seguidas, para entrar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto03i",
+  "text": "Si no lo encuentra, no pasa nada: entre con su mismo enlace, desde el mensaje de WhatsApp.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto03j",
+  "text": "Cuando entre, le pedirá su PIN. Haga clic en los números, luego en el visto bueno, y ya está adentro.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto04c",
+  "text": "Mire a la izquierda. Este menú morado siempre está ahí, con todas las partes del sistema.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto04e",
+  "text": "Agenda y citas es donde anota las citas, como en su cuaderno.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto04f",
+  "text": "Pagos y caja es donde anota lo que le pagan.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto04g",
+  "text": "Si se pierde, haga clic en Inicio, el primero de la lista, y vuelve al comienzo. No se malogra nada por mirar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto05a",
+  "text": "Antes de atender, revise sus precios. En el menú, haga clic en Tratamientos.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto05b",
+  "text": "Arriba, haga clic en Catálogo y precios.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto05d",
+  "text": "Haga clic en la casilla del precio, borre el número, y escriba el suyo.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto05e",
+  "text": "Si quiere cambiar más cosas, haga clic en el lápiz.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto05f",
+  "text": "Se abre este cuadro. Aquí cambia el nombre, el precio y los minutos que demora.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto05g",
+  "text": "Al terminar, haga clic en Guardar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto06a",
+  "text": "Vamos a anotar a su primer paciente. En el menú, haga clic en Pacientes.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto06b",
+  "text": "Arriba a la derecha, haga clic en el botón morado Nuevo paciente.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto06c",
+  "text": "Se abre un cuadro vacío. Haga clic en la casilla Nombres, y escriba el nombre.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto06e",
+  "text": "Escriba el número de su de ene i.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto06h",
+  "text": "Lo demás puede llenarlo otro día. Cuando termine, haga clic en Registrar, abajo a la derecha.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto06i",
+  "text": "El aviso confirma que quedó guardado, y se abre la hoja de su paciente.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto06j",
+  "text": "Para verlo otro día, entre a Pacientes, escriba su nombre en el buscador, y haga clic en su nombre.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto06l",
+  "text": "¿Ya tiene su lista en un Excel? No la escriba de nuevo. En Pacientes, haga clic en Traer desde Excel.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto06m",
+  "text": "Copie las filas de su Excel, péguelas en este cuadro, y haga clic en Registrar. El sistema le muestra qué entendió antes de guardar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto07a",
+  "text": "Ahora, una cita. En el menú, haga clic en Agenda y citas.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto07b",
+  "text": "Aquí ve las citas del día. Cada odontólogo tiene su columna.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto07c",
+  "text": "Arriba a la derecha, haga clic en Nueva cita.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto07d",
+  "text": "Primero, ¿para quién es? Haga clic en Elegir paciente.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto07e",
+  "text": "Escriba el nombre en el buscador, y haga clic en su paciente.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto07g",
+  "text": "Y mire estos cuadritos: son las horas libres. Haga clic en la hora que quiere. Aquí, las once y media.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto07h",
+  "text": "Revise que todo esté bien, y haga clic en Programar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto07k",
+  "text": "Para recordarle la cita al paciente, haga clic en la cita.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto07l",
+  "text": "Y haga clic en el botón verde WhatsApp. El mensaje sale ya escrito. Usted solo lo envía.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto07m",
+  "text": "¿El paciente quiere otro día? En esa misma cita, haga clic en Reprogramar, y elija la nueva hora.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto08a",
+  "text": "Llegó su paciente. Abra la Agenda, haga clic en su cita, y luego en Llegó.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto08c",
+  "text": "Haga clic en Registrar llegada.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto08d",
+  "text": "Ahora haga clic en el botón morado Empezar consulta.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto08g",
+  "text": "Baje hasta la parte del odontograma, que es el dibujo de los dientes, y haga clic en Empezar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto08h",
+  "text": "Como es la primera vez, haga clic en Empezar el odontograma inicial.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto08i",
+  "text": "Vamos a marcar una caries. Haga clic en el diente, justo en la parte dañada. Por ejemplo, la pieza cuarenta y seis.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto08k",
+  "text": "Baje un poco la pantalla, y haga clic en Caries.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto08l",
+  "text": "El aviso confirma que quedó anotada. ¿Se equivocó? Haga clic en Deshacer, y se borra.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto08m",
+  "text": "Cuando termine de marcar, suba y haga clic en Firmar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto08n",
+  "text": "Escriba su PIN, y haga clic en el visto bueno. Al firmar, queda fijo y nadie lo puede cambiar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto09a",
+  "text": "Ahora anotamos lo que le va a hacer. En la misma consulta, busque Tratamientos, y haga clic en Agregar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto09b",
+  "text": "Haga clic en la casilla Elegir del catálogo.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto09c",
+  "text": "Busque el tratamiento, y haga clic en él. Aquí elegimos Resina simple.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto09d",
+  "text": "El precio se pone solo, el que usted guardó. Ahora haga clic en Elegir en el dibujo.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto09e",
+  "text": "Haga clic en la pieza que va a curar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto09f",
+  "text": "Y haga clic en la cara del diente. Aquí, Oclusal, que es la parte de arriba.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto09i",
+  "text": "Como el paciente aceptó, hacemos clic en Aprobado.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto09j",
+  "text": "Para terminar la consulta, haga clic en Firmar y cerrar, y escriba su PIN.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto10a",
+  "text": "Llegó la hora de cobrar. En el menú, haga clic en Pagos y caja.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto10b",
+  "text": "La primera vez del día, hay que abrir la caja. Es decirle al sistema con cuánto efectivo empieza. Haga clic en la pestaña Caja.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto10c",
+  "text": "Haga clic en Abrir caja.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto10e",
+  "text": "Y haga clic en Abrir.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto10f",
+  "text": "Para cobrar, haga clic en el botón morado Cobrar, arriba a la derecha.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto10g",
+  "text": "Haga clic en Elegir paciente.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto10h",
+  "text": "Escriba el nombre de la persona que paga, y haga clic en su nombre.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto10j",
+  "text": "Si hoy paga solo una parte, haga clic en las que no paga, para quitarles el visto. El total cambia solo.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto10m",
+  "text": "Revise el monto, y haga clic en Cobrar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto10p",
+  "text": "¿Se equivocó en un cobro? Haga clic en Anular, escriba el motivo, y cóbrelo de nuevo.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto11a",
+  "text": "Al terminar el día, vuelva a Pagos y caja, a la pestaña Caja, y haga clic en Cerrar caja.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto11d",
+  "text": "Y haga clic en Cerrar caja. Mañana la abre otra vez, y empieza de nuevo.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto12a",
+  "text": "¿Quiere verlo también en su celular, o en la computadora de su secretaria? Sí se puede. No mande su enlace. Se hace así.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto12b",
+  "text": "En esta computadora, haga clic en Configuración, y en la fila de arriba, en Equipos.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto12c",
+  "text": "La primera vez, haga clic en Conectar ahora. Después, en Agregar equipo.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto12f",
+  "text": "Si es un celular, apunte la cámara a los cuadritos, y siga lo que le pide.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto12g",
+  "text": "Si es otra computadora, abra internet, escriba la dirección que ve aquí arriba, y haga clic en Entrar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto12h",
+  "text": "Haga clic en Unir este equipo a mi clínica, y escriba el código.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto13c",
+  "text": "Hágala una vez por semana. En Configuración, Copias e instalación, haga clic en Descargar copia.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto13d",
+  "text": "Invente una contraseña para esa copia, escríbala dos veces, y haga clic en Continuar. Anótela: si la olvida, nadie la puede abrir.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto13f",
+  "text": "¿Cambió de computadora? Abra su enlace, haga clic en Crear mi clínica, y abajo, en Tengo una copia de seguridad.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto14a",
+  "text": "Prepárese hoy, mientras todavía lo recuerda. En la misma pantalla de copias, haga clic en Crear mi código.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto14c",
+  "text": "Si un día olvida su PIN, en la pantalla de entrada haga clic en Olvidé mi PIN.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto15b",
+  "text": "Si no le deja firmar, falta su número de colegiatura. Se agrega en el menú, en Odontólogos y personal.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto15d",
+  "text": "Si abre el enlace en otra computadora y no ve sus pacientes, no se asuste. Están en la primera. Conéctela como le enseñé.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "podonto16b",
+  "text": "Cuando llega un paciente: clic en su cita, Llegó, y Empezar consulta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
