@@ -1,839 +1,1175 @@
 [
  {
-  "id": "podonto00b",
-  "text": "En este video le vamos a enseñar todo, paso a paso y sin apuro, en su laptop o computadora. No necesita saber nada antes.",
+  "id": "gdocente00a",
+  "text": "Hola. Bienvenido a Docente Pro tres sesenta, el sistema que le ayuda con sus clases, su asistencia y sus notas.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto00c",
-  "text": "Si algo va muy rápido, ponga pausa, haga el paso en su computadora, y siga. Puede ver el video las veces que quiera.",
+  "id": "gdocente01e",
+  "text": "Se abrirá esta pantalla. Las letras verdes le dicen que su compra está lista.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto00d",
-  "text": "Vamos a repetir mucho una palabra: clic. Hacer clic es mover la flechita hasta un botón, y presionar una vez el lado izquierdo del mouse.",
+  "id": "gdocente02t",
+  "text": "Paso dos. Cree su cuenta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto00e",
-  "text": "¿Su laptop no tiene mouse? Deslice un dedo por el cuadro liso que está debajo de las teclas. Para hacer clic, presione ahí una vez.",
+  "id": "gdocente02a",
+  "text": "Como es la primera vez, toque donde dice Crear cuenta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto00f",
-  "text": "Para bajar la pantalla, gire la ruedita del mouse, o deslice dos dedos juntos en ese cuadro.",
+  "id": "gdocente02b",
+  "text": "Toque la primera casilla, y escriba su nombre.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto00i",
-  "text": "¿Sirve en celular y en computadora? Sí, en los dos. Aquí lo verá en una computadora.",
+  "id": "gdocente02c",
+  "text": "En la segunda, escriba su correo. Use uno que abra seguido, y revise que cada letra esté bien.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto01a",
-  "text": "Cuando usted compró, le llegó un mensaje por WhatsApp, a su celular. Ahora vamos a abrirlo en su computadora.",
+  "id": "gdocente02d",
+  "text": "Ahora su contraseña. Es una clave secreta que usted inventa. Tiene que tener ocho letras o números, por lo menos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto01b",
-  "text": "Prenda su computadora, y abra Chrome, el programa con el que entra a internet.",
+  "id": "gdocente02e",
+  "text": "Anótela en un papel, y guárdela en su casa. La va a usar para entrar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto01c",
-  "text": "Arriba hay una barra larga. Haga clic ahí, escriba uéb, punto, guats ap, punto, com, y presione la tecla Enter.",
+  "id": "gdocente02f",
+  "text": "Y toque Crear mi cuenta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto01d",
-  "text": "Saldrá un cuadrado con dibujitos. Déjelo ahí, y agarre su celular.",
+  "id": "gdocente02g",
+  "text": "Atención con esto. Al crear la cuenta le sale un código de recuperación. Sale una sola vez.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto01e",
-  "text": "En el celular, abra WhatsApp, toque los tres puntitos de arriba, y luego Dispositivos vinculados. En iPhone, está en Configuración.",
+  "id": "gdocente02h",
+  "text": "Cópielo en su papel antes de seguir. Es la única forma de poner otra contraseña, si un día la olvida.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto01f",
-  "text": "Toque Vincular dispositivo, y apunte la cámara del celular al cuadrado. Sus mensajes aparecen en la computadora.",
+  "id": "gdocente02i",
+  "text": "¡Listo! Ya está adentro. Desde ahora, entra con su correo y su contraseña.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto01g",
-  "text": "Busque el mensaje de su compra. Las letras azules que empiezan con hache te te pe ese son su enlace personal.",
+  "id": "gdocente03b",
+  "text": "Con el sistema abierto, mire arriba a la derecha. Toque los tres puntitos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto01h",
-  "text": "Haga clic en el enlace una sola vez, y espere unos segundos.",
+  "id": "gdocente03c",
+  "text": "Se abre una lista. Busque Agregar a pantalla de inicio, o Instalar, y tóquelo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto01j",
-  "text": "Se abrirá esta pantalla, que dice Bienvenido. Su computadora ya quedó activada.",
+  "id": "gdocente03d",
+  "text": "Si le pregunta si está seguro, diga que sí. Vea: ya tiene el birrete en su pantalla. Tóquelo para entrar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto01k",
-  "text": "Trabaje siempre en la misma computadora. Más adelante le explico cómo conectar también su celular.",
+  "id": "gdocente03e",
+  "text": "¿Usa iPhone? Abra su enlace en Safari, y toque el cuadrito con la flecha, abajo en el medio.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto02a",
-  "text": "Haga clic donde dice Crear mi clínica.",
+  "id": "gdocente03f",
+  "text": "En la lista que sale, elija Agregar a inicio. Y listo, también tendrá su botón.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto02b",
-  "text": "Ahora haga clic en la primera casilla, y escriba con el teclado el nombre de su consultorio. Por ejemplo: Dental Sonríe.",
+  "id": "gdocente03g",
+  "text": "Si le pide entrar, escriba su correo y su contraseña, y toque Ingresar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto02d",
-  "text": "Baje la pantalla con la ruedita. Ponga cuántos sillones tiene. Si tiene uno solo, deje el número uno.",
+  "id": "gdocente04a",
+  "text": "Esta es la pantalla de Inicio. Le muestra sus cursos, sus estudiantes y sus próximas clases.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto02f",
-  "text": "Y haga clic en Continuar.",
+  "id": "gdocente04d",
+  "text": "Cursos son las materias que usted enseña.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto02h",
-  "text": "Si usted atiende pacientes, marque lo que hace: general, endodoncia, ortodoncia. Puede marcar varias.",
+  "id": "gdocente04e",
+  "text": "Asistencia es para tomar lista.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto02n",
-  "text": "Haga clic en Entrar a mi consultorio. ¡Listo! Su consultorio ya está creado.",
+  "id": "gdocente04f",
+  "text": "Notas es para poner las calificaciones.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto03a",
-  "text": "Para no buscar el mensaje cada día, vamos a dejar un botón en la pantalla de su computadora.",
+  "id": "gdocente04g",
+  "text": "Y Más abre todo lo demás. Tóquelo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto03b",
-  "text": "A la izquierda hay un menú morado. Ponga la flechita encima, baje con la ruedita hasta el final, y haga clic en Configuración.",
+  "id": "gdocente04h",
+  "text": "Aquí están todas las pantallas. Si se pierde, toque Inicio, y vuelve al comienzo. No se malogra nada por mirar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto03c",
-  "text": "Arriba hay una fila de nombres. El que buscamos, Copias e instalación, está escondido al final, a la derecha.",
+  "id": "gdocente05t",
+  "text": "Paso cinco. Cree su primer curso.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto03d",
-  "text": "Ponga la flechita sobre la fila, y deslícela con dos dedos. Si usa mouse, mantenga presionada la tecla Shift, y gire la ruedita.",
+  "id": "gdocente05a",
+  "text": "Lo primero es crear su curso. Toque Cursos, abajo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto03e",
-  "text": "Ahora sí, haga clic en Copias e instalación.",
+  "id": "gdocente05b",
+  "text": "Arriba, toque el botón Nuevo curso.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto03f",
-  "text": "Busque el cuadro Instalar en este equipo, y haga clic en el botón Instalar.",
+  "id": "gdocente05c",
+  "text": "Escriba el nombre del curso. Por ejemplo: Matemática.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto03g",
-  "text": "Si sale un cuadrito que pregunta si está seguro, haga clic otra vez en Instalar.",
+  "id": "gdocente05d",
+  "text": "En Sección, ponga la letra o el grado. Puede dejarla vacía.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto03h",
-  "text": "Vea: ya tiene el dientecito en su computadora. Desde hoy, haga clic ahí, dos veces seguidas, para entrar.",
+  "id": "gdocente05e",
+  "text": "Ahora el horario. Toque Agregar día.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto03i",
-  "text": "Si no lo encuentra, no pasa nada: entre con su mismo enlace, desde el mensaje de WhatsApp.",
+  "id": "gdocente05f",
+  "text": "Elija el día, la hora en que empieza y la hora en que termina.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto03j",
-  "text": "Cuando entre, le pedirá su PIN. Haga clic en los números, luego en el visto bueno, y ya está adentro.",
+  "id": "gdocente05g",
+  "text": "Con el horario, el sistema sabe qué clase le toca, y le abre la lista solo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto04c",
-  "text": "Mire a la izquierda. Este menú morado siempre está ahí, con todas las partes del sistema.",
+  "id": "gdocente05h",
+  "text": "Si quiere, elija un color y un dibujo. Y toque Crear curso.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto04e",
-  "text": "Agenda y citas es donde anota las citas, como en su cuaderno.",
+  "id": "gdocente05j",
+  "text": "Repita lo mismo con cada curso. Si enseña dos secciones, cree un curso para cada una.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto04f",
-  "text": "Pagos y caja es donde anota lo que le pagan.",
+  "id": "gdocente06t",
+  "text": "Paso seis. Ponga a sus estudiantes.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto04g",
-  "text": "Si se pierde, haga clic en Inicio, el primero de la lista, y vuelve al comienzo. No se malogra nada por mirar.",
+  "id": "gdocente06a",
+  "text": "Ahora, sus estudiantes. Toque Más, y luego Mis estudiantes.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto05a",
-  "text": "Antes de atender, revise sus precios. En el menú, haga clic en Tratamientos.",
+  "id": "gdocente06b",
+  "text": "Revise que arriba diga el curso correcto. Si no, tóquelo y elija el suyo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto05b",
-  "text": "Arriba, haga clic en Catálogo y precios.",
+  "id": "gdocente06c",
+  "text": "Toque el botón Agregar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto05d",
-  "text": "Haga clic en la casilla del precio, borre el número, y escriba el suyo.",
+  "id": "gdocente06d",
+  "text": "Puede escribirlos uno por uno. Aquí va el nombre.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto05e",
-  "text": "Si quiere cambiar más cosas, haga clic en el lápiz.",
+  "id": "gdocente06e",
+  "text": "Y aquí los apellidos. Esos dos son obligatorios.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto05f",
-  "text": "Se abre este cuadro. Aquí cambia el nombre, el precio y los minutos que demora.",
+  "id": "gdocente06f",
+  "text": "Lo demás es opcional. Pero si pone el celular, después podrá escribirle por WhatsApp.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto05g",
-  "text": "Al terminar, haga clic en Guardar.",
+  "id": "gdocente06g",
+  "text": "Toque Guardar y agregar otro para seguir con el siguiente. O Guardar y cerrar, si ya terminó.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto06a",
-  "text": "Vamos a anotar a su primer paciente. En el menú, haga clic en Pacientes.",
+  "id": "gdocente06h",
+  "text": "¿Son muchos? Hay una forma más rápida. En ese mismo cuadro, toque Pegar lista.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto06b",
-  "text": "Arriba a la derecha, haga clic en el botón morado Nuevo paciente.",
+  "id": "gdocente06i",
+  "text": "Copie los nombres de su lista, y péguelos aquí, uno debajo de otro.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto06c",
-  "text": "Se abre un cuadro vacío. Haga clic en la casilla Nombres, y escriba el nombre.",
+  "id": "gdocente06j",
+  "text": "Toque Revisar lista.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto06e",
-  "text": "Escriba el número de su de ene i.",
+  "id": "gdocente06k",
+  "text": "El sistema le muestra cómo quedarán. Si están bien, toque Agregar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto06h",
-  "text": "Lo demás puede llenarlo otro día. Cuando termine, haga clic en Registrar, abajo a la derecha.",
+  "id": "gdocente06l",
+  "text": "¡Listo! El aviso le dice cuántos estudiantes nuevos tiene.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto06i",
-  "text": "El aviso confirma que quedó guardado, y se abre la hoja de su paciente.",
+  "id": "gdocente06m",
+  "text": "Y si su lista está en un Excel, use la pestaña Desde Excel, y elija su archivo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto06j",
-  "text": "Para verlo otro día, entre a Pacientes, escriba su nombre en el buscador, y haga clic en su nombre.",
+  "id": "gdocente07t",
+  "text": "Paso siete. Planifique su clase.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto06l",
-  "text": "¿Ya tiene su lista en un Excel? No la escriba de nuevo. En Pacientes, haga clic en Traer desde Excel.",
+  "id": "gdocente07a",
+  "text": "Para preparar su clase, toque Más, y luego Planificación.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto06m",
-  "text": "Copie las filas de su Excel, péguelas en este cuadro, y haga clic en Registrar. El sistema le muestra qué entendió antes de guardar.",
+  "id": "gdocente07b",
+  "text": "Aquí ve su semana, con las clases que le tocan. Toque Nueva sesión.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto07a",
-  "text": "Ahora, una cita. En el menú, haga clic en Agenda y citas.",
+  "id": "gdocente07c",
+  "text": "Una sesión es una clase. En la casilla Tema, escriba de qué va a tratar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto07b",
-  "text": "Aquí ve las citas del día. Cada odontólogo tiene su columna.",
+  "id": "gdocente07d",
+  "text": "El curso, la fecha y la hora ya vienen puestos. Revíselos, por si acaso.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto07c",
-  "text": "Arriba a la derecha, haga clic en Nueva cita.",
+  "id": "gdocente07e",
+  "text": "¿No sabe qué poner en las actividades? Toque Proponer sesión.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto07d",
-  "text": "Primero, ¿para quién es? Haga clic en Elegir paciente.",
+  "id": "gdocente07f",
+  "text": "Toque Con plantilla, y el sistema le arma un borrador.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto07e",
-  "text": "Escriba el nombre en el buscador, y haga clic en su paciente.",
+  "id": "gdocente07g",
+  "text": "Aquí está: el inicio, el desarrollo y el cierre. Léalo, y cámbielo a su manera.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto07g",
-  "text": "Y mire estos cuadritos: son las horas libres. Haga clic en la hora que quiere. Aquí, las once y media.",
+  "id": "gdocente07h",
+  "text": "Cuando esté a su gusto, toque Guardar sesión.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto07h",
-  "text": "Revise que todo esté bien, y haga clic en Programar.",
+  "id": "gdocente07i",
+  "text": "Su clase ya aparece en la semana, con su tema.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto07k",
-  "text": "Para recordarle la cita al paciente, haga clic en la cita.",
+  "id": "gdocente08t",
+  "text": "Paso ocho. Tome lista.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto07l",
-  "text": "Y haga clic en el botón verde WhatsApp. El mensaje sale ya escrito. Usted solo lo envía.",
+  "id": "gdocente08a",
+  "text": "Llegó la hora de la clase. Toque Asistencia, abajo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto07m",
-  "text": "¿El paciente quiere otro día? En esa misma cita, haga clic en Reprogramar, y elija la nueva hora.",
+  "id": "gdocente08b",
+  "text": "Arriba, vea que esté marcado su curso y la fecha de hoy.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto08a",
-  "text": "Llegó su paciente. Abra la Agenda, haga clic en su cita, y luego en Llegó.",
+  "id": "gdocente08c",
+  "text": "Toque Todos presentes. Así los marca a todos de una vez.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto08c",
-  "text": "Haga clic en Registrar llegada.",
+  "id": "gdocente08d",
+  "text": "Ahora cambie solo a quien faltó o llegó tarde. Diego llegó tarde: tocamos Tardanza en su nombre.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto08d",
-  "text": "Ahora haga clic en el botón morado Empezar consulta.",
+  "id": "gdocente08e",
+  "text": "Carla no vino: tocamos Ausente. Si trae su permiso, se marca Justificado.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto08g",
-  "text": "Baje hasta la parte del odontograma, que es el dibujo de los dientes, y haga clic en Empezar.",
+  "id": "gdocente08f",
+  "text": "No hay que tocar ningún botón de guardar. Se guarda solo, y abajo se lo dice.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto08h",
-  "text": "Como es la primera vez, haga clic en Empezar el odontograma inicial.",
+  "id": "gdocente08g",
+  "text": "¿Quiere ver los días anteriores? Toque Por fecha.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto08i",
-  "text": "Vamos a marcar una caries. Haga clic en el diente, justo en la parte dañada. Por ejemplo, la pieza cuarenta y seis.",
+  "id": "gdocente08h",
+  "text": "Y en Por estudiante ve quién está faltando más.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto08k",
-  "text": "Baje un poco la pantalla, y haga clic en Caries.",
+  "id": "gdocente08i",
+  "text": "Para imprimir o entregar la lista, toque Exportar, y elija Excel o pe de efe.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto08l",
-  "text": "El aviso confirma que quedó anotada. ¿Se equivocó? Haga clic en Deshacer, y se borra.",
+  "id": "gdocente09t",
+  "text": "Paso nueve. Cree sus evaluaciones.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto08m",
-  "text": "Cuando termine de marcar, suba y haga clic en Firmar.",
+  "id": "gdocente09a",
+  "text": "Antes de poner notas, dígale al sistema qué va a evaluar. Toque Más, y luego Evaluaciones.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto08n",
-  "text": "Escriba su PIN, y haga clic en el visto bueno. Al firmar, queda fijo y nadie lo puede cambiar.",
+  "id": "gdocente09b",
+  "text": "Toque Nueva evaluación.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto09a",
-  "text": "Ahora anotamos lo que le va a hacer. En la misma consulta, busque Tratamientos, y haga clic en Agregar.",
+  "id": "gdocente09c",
+  "text": "Elija qué es: un examen, un trabajo, una exposición.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto09b",
-  "text": "Haga clic en la casilla Elegir del catálogo.",
+  "id": "gdocente09d",
+  "text": "Póngale un nombre. Por ejemplo: Examen uno.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto09c",
-  "text": "Busque el tratamiento, y haga clic en él. Aquí elegimos Resina simple.",
+  "id": "gdocente09e",
+  "text": "El peso es cuánto vale en la nota final. Si vale cuarenta de cada cien, escriba cuarenta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto09d",
-  "text": "El precio se pone solo, el que usted guardó. Ahora haga clic en Elegir en el dibujo.",
+  "id": "gdocente09f",
+  "text": "El puntaje máximo es la nota más alta. Casi siempre es veinte.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto09e",
-  "text": "Haga clic en la pieza que va a curar.",
+  "id": "gdocente09g",
+  "text": "Y toque Crear evaluación.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto09f",
-  "text": "Y haga clic en la cara del diente. Aquí, Oclusal, que es la parte de arriba.",
+  "id": "gdocente09h",
+  "text": "Arriba le dice cuánto suman sus pesos. Aquí van cuarenta, y faltan sesenta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto09i",
-  "text": "Como el paciente aceptó, hacemos clic en Aprobado.",
+  "id": "gdocente09i",
+  "text": "Siga creando las demás, hasta que sumen cien. Cuando está completo, la barra se llena.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto09j",
-  "text": "Para terminar la consulta, haga clic en Firmar y cerrar, y escriba su PIN.",
+  "id": "gdocente10t",
+  "text": "Paso diez. Ponga sus notas.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto10a",
-  "text": "Llegó la hora de cobrar. En el menú, haga clic en Pagos y caja.",
+  "id": "gdocente10a",
+  "text": "Para poner notas, toque Notas, abajo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto10b",
-  "text": "La primera vez del día, hay que abrir la caja. Es decirle al sistema con cuánto efectivo empieza. Haga clic en la pestaña Caja.",
+  "id": "gdocente10b",
+  "text": "Es como un cuaderno: a la izquierda están los nombres, y arriba, sus evaluaciones.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto10c",
-  "text": "Haga clic en Abrir caja.",
+  "id": "gdocente10c",
+  "text": "Toque la casilla vacía, en la fila del estudiante.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto10e",
-  "text": "Y haga clic en Abrir.",
+  "id": "gdocente10d",
+  "text": "Escriba la nota, y toque Enter, la flechita del teclado. Pasa solo al estudiante que sigue.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto10f",
-  "text": "Para cobrar, haga clic en el botón morado Cobrar, arriba a la derecha.",
+  "id": "gdocente10e",
+  "text": "El promedio se calcula solo, con los pesos que usted puso.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto10g",
-  "text": "Haga clic en Elegir paciente.",
+  "id": "gdocente10f",
+  "text": "Las notas se guardan solas. No hay botón de guardar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto10h",
-  "text": "Escriba el nombre de la persona que paga, y haga clic en su nombre.",
+  "id": "gdocente10g",
+  "text": "Si un estudiante no se presentó, escriba ene pe: vale cero. Si está exonerado, escriba e equis: no cuenta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto10j",
-  "text": "Si hoy paga solo una parte, haga clic en las que no paga, para quitarles el visto. El total cambia solo.",
+  "id": "gdocente10h",
+  "text": "Las notas desaprobadas salen en rojo. Así las ve rápido.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto10m",
-  "text": "Revise el monto, y haga clic en Cobrar.",
+  "id": "gdocente10i",
+  "text": "Para entregarlas, toque Exportar, y elija Excel o pe de efe.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto10p",
-  "text": "¿Se equivocó en un cobro? Haga clic en Anular, escriba el motivo, y cóbrelo de nuevo.",
+  "id": "gdocente11t",
+  "text": "Paso once. Califique con una rúbrica.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto11a",
-  "text": "Al terminar el día, vuelva a Pagos y caja, a la pestaña Caja, y haga clic en Cerrar caja.",
+  "id": "gdocente11a",
+  "text": "Este paso es opcional. Una rúbrica es una tabla con lo que usted va a mirar en un trabajo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto11d",
-  "text": "Y haga clic en Cerrar caja. Mañana la abre otra vez, y empieza de nuevo.",
+  "id": "gdocente11b",
+  "text": "Toque Más, y luego Rúbricas.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto12a",
-  "text": "¿Quiere verlo también en su celular, o en la computadora de su secretaria? Sí se puede. No mande su enlace. Se hace así.",
+  "id": "gdocente11c",
+  "text": "Toque Nueva rúbrica.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto12b",
-  "text": "En esta computadora, haga clic en Configuración, y en la fila de arriba, en Equipos.",
+  "id": "gdocente11d",
+  "text": "No empiece de cero. Baje, y elija un modelo ya hecho. Aquí, Resolución de problemas.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto12c",
-  "text": "La primera vez, haga clic en Conectar ahora. Después, en Agregar equipo.",
+  "id": "gdocente11e",
+  "text": "Cambie lo que quiera, y toque Guardar rúbrica.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto12f",
-  "text": "Si es un celular, apunte la cámara a los cuadritos, y siga lo que le pide.",
+  "id": "gdocente11f",
+  "text": "Ahora toque Usar en una evaluación.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto12g",
-  "text": "Si es otra computadora, abra internet, escriba la dirección que ve aquí arriba, y haga clic en Entrar.",
+  "id": "gdocente11g",
+  "text": "Llene el nombre y el peso, como ya aprendió, y toque Crear evaluación.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto12h",
-  "text": "Haga clic en Unir este equipo a mi clínica, y escriba el código.",
+  "id": "gdocente11h",
+  "text": "En Evaluaciones, busque ese trabajo, y toque Calificar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto13c",
-  "text": "Hágala una vez por semana. En Configuración, Copias e instalación, haga clic en Descargar copia.",
+  "id": "gdocente11i",
+  "text": "Toque Calificar debajo del nombre del estudiante.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto13d",
-  "text": "Invente una contraseña para esa copia, escríbala dos veces, y haga clic en Continuar. Anótela: si la olvida, nadie la puede abrir.",
+  "id": "gdocente11j",
+  "text": "En cada parte, toque el nivel que logró: Excelente, Bueno, En proceso o Inicial.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto13f",
-  "text": "¿Cambió de computadora? Abra su enlace, haga clic en Crear mi clínica, y abajo, en Tengo una copia de seguridad.",
+  "id": "gdocente11k",
+  "text": "Al terminar, la nota aparece sola, abajo. Toque Siguiente para pasar a otro estudiante, o Listo para salir.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto14a",
-  "text": "Prepárese hoy, mientras todavía lo recuerda. En la misma pantalla de copias, haga clic en Crear mi código.",
+  "id": "gdocente12t",
+  "text": "Paso doce. Vea quién necesita ayuda.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto14c",
-  "text": "Si un día olvida su PIN, en la pantalla de entrada haga clic en Olvidé mi PIN.",
+  "id": "gdocente12a",
+  "text": "El sistema le avisa quién va mal. Toque Más, y luego Seguimiento.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto15b",
-  "text": "Si no le deja firmar, falta su número de colegiatura. Se agrega en el menú, en Odontólogos y personal.",
+  "id": "gdocente12b",
+  "text": "Aquí ve cuántos necesitan atención, y cuántos van bien.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto15d",
-  "text": "Si abre el enlace en otra computadora y no ve sus pacientes, no se asuste. Están en la primera. Conéctela como le enseñé.",
+  "id": "gdocente12c",
+  "text": "Debajo salen sus nombres, y por qué: notas bajas, o muchas faltas. Toque uno.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "podonto16b",
-  "text": "Cuando llega un paciente: clic en su cita, Llegó, y Empezar consulta.",
+  "id": "gdocente12d",
+  "text": "Esta es su ficha: su promedio, sus faltas, y cuánto necesita para aprobar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente12e",
+  "text": "Si va a hablar con los papás, toque Informe en pe de efe, y lo imprime.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente13t",
+  "text": "Paso trece. Escriba a sus estudiantes.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente13a",
+  "text": "Para avisarles algo, toque Más, y luego Comunicaciones.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente13b",
+  "text": "Elija a quiénes: a los estudiantes, a sus apoderados, o a todo el curso.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente13c",
+  "text": "Aquí tocamos Con alerta, y se marcan solos los que van mal.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente13d",
+  "text": "Elija un mensaje ya escrito, como Necesitas subir tu promedio. Lo puede cambiar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente13e",
+  "text": "Así lo leerá cada uno, con su nombre y sus notas.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente13f",
+  "text": "Toque Enviar por WhatsApp, o por correo. Se abre su propio WhatsApp con el texto listo, y usted lo envía.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente14t",
+  "text": "Paso catorce. Descargue sus reportes.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente14a",
+  "text": "Para ver cómo va el curso, toque Más, y luego Reportes.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente14b",
+  "text": "Elija su curso. Verá el promedio, cuántos aprueban, y un dibujo con las notas.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente14c",
+  "text": "Para entregarlo, toque Excel o pe de efe, arriba a la derecha.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente15t",
+  "text": "Paso quince. Úselo en otro equipo.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente15a",
+  "text": "¿Quiere verlo también en su computadora? Sí se puede. Sus datos están en su cuenta, no en el celular.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente15b",
+  "text": "En la computadora, abra internet y escriba la dirección que ve aquí. Después toque Entrar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente15c",
+  "text": "Ponga su mismo correo y su misma contraseña. Verá los mismos cursos y las mismas notas.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente15d",
+  "text": "¿Y sin internet? Siga trabajando. Lo pendiente se envía solo cuando vuelve la señal.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente16t",
+  "text": "Paso dieciséis. Guarde una copia.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente16a",
+  "text": "Sus datos ya están en su cuenta. Pero es bueno tener una copia propia, por si acaso.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente16b",
+  "text": "Toque Más, y luego Mi perfil y configuración.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente16c",
+  "text": "Arriba hay una fila de nombres. Deslícela con el dedo hasta el final, y toque Copias y datos.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente16d",
+  "text": "Toque Descargar copia. Hágalo una vez por semana.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente16e",
+  "text": "Invente una contraseña para la copia, y escríbala dos veces. Toque Continuar, y se descarga un archivo.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente16f",
+  "text": "Ojo: esa contraseña es solo de la copia. Anótela también. Si la olvida, nadie la puede abrir.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente16g",
+  "text": "Guarde el archivo en una memoria u ese be, o envíeselo a su propio correo.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente17t",
+  "text": "Paso diecisiete. Si olvidó su contraseña.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente17a",
+  "text": "En la pantalla de entrada, toque Olvidé mi contraseña.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente17b",
+  "text": "Escriba su código de recuperación, el que anotó en el papel, e invente una contraseña nueva.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente17c",
+  "text": "¿Perdió el código, pero su cuenta sigue abierta en otro equipo? Créelo de nuevo ahí, en Configuración, Cuenta y equipos.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente17d",
+  "text": "¿Su contraseña no entra, pero sí la recuerda? Bórrela toda, y escríbala despacio. Cuide las mayúsculas.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente18t",
+  "text": "Paso dieciocho. Si algo sale mal.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente18a",
+  "text": "Si dice que no hay conexión, siga trabajando tranquilo. Se envía solo cuando vuelve la señal.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente18b",
+  "text": "Si sale un mensaje rojo, léalo con calma. Le dice qué casilla falta llenar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente18c",
+  "text": "Si la pantalla se queda quieta, cierre el sistema, y vuelva a abrirlo. Lo guardado sigue ahí.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente18d",
+  "text": "Si entra y no ve sus cursos, no se asuste. Revise que haya entrado con el mismo correo.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente19t",
+  "text": "Paso diecinueve. Su día, en resumen.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente19a",
+  "text": "Repasemos. Antes de su clase: abra el sistema, y mire su planificación.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente19b",
+  "text": "En el aula: toque Asistencia, Todos presentes, y cambie solo a quien faltó.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente19c",
+  "text": "Cuando corrige: toque Notas, y escriba. El promedio sale solo.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente19d",
+  "text": "Una vez por semana: mire quién necesita ayuda, y descargue su copia.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente19e",
+  "text": "El banco de preguntas, los cuestionarios y los reportes avanzados vienen solo en el plan Completo. Lo demás sirve en los dos planes.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gdocente19f",
+  "text": "Eso es todo. Vaya despacio: en una semana le saldrá solo. Gracias por confiar en Docente Pro tres sesenta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
