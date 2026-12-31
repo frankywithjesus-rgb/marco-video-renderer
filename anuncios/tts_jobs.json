@@ -1,50 +1,18 @@
 [
  {
-  "id": "rgx_p1",
-  "text": "¿Atiendes pacientes? Mira lo que te llevas de regalo, con Psicométric PRO tres sesenta.",
+  "id": "godonto06e2",
+  "text": "También ponga su fecha de nacimiento. Ese dato es obligatorio: sin él, el sistema no registra al paciente.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.04
+  "rate": 1.0
  },
  {
-  "id": "rgx_p2",
-  "text": "¿Atiendes pacientes? Mira lo que te llevas de regalo, con Saicométric PRO tres sesenta.",
+  "id": "godonto06g2",
+  "text": "Lo demás puede llenarlo otro día. Cuando termine, toque Registrar, abajo a la derecha.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rgx_p3",
-  "text": "¿Atiendes pacientes? Mira lo que te llevas de regalo con tu sistema de pruebas psicométricas.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rgx_i1",
-  "text": "La matriz Iperc, en Excel. Pones los índices, y el nivel de riesgo sale solo.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rgx_i2",
-  "text": "La matriz I perc, en un Excel. Pones los índices, y el nivel de riesgo sale solo.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rgx_i3",
-  "text": "La matriz de peligros y riesgos, en Excel. Pones los índices, y el nivel de riesgo sale solo.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
+  "rate": 1.0
  }
 ]
