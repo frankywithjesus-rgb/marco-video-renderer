@@ -1,15 +1,7 @@
 [
  {
-  "id": "godonto06e2",
-  "text": "También ponga su fecha de nacimiento. Ese dato es obligatorio: sin él, el sistema no registra al paciente.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "godonto06g2",
-  "text": "Lo demás puede llenarlo otro día. Cuando termine, toque Registrar, abajo a la derecha.",
+  "id": "godonto14a2",
+  "text": "Prepárese hoy, mientras todavía lo recuerda. En la misma pantalla de copias, baje y toque Crear mi código.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
