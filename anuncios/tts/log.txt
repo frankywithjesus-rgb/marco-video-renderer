@@ -1,9 +1,1 @@
-amante00 edge es-PE-AlexNeural
-amante01 edge es-PE-AlexNeural
-amante02 edge es-PE-AlexNeural
-amante03 edge es-PE-AlexNeural
-amante04 edge es-PE-AlexNeural
 amante05 edge es-PE-AlexNeural
-amante06 edge es-PE-AlexNeural
-amante07 edge es-PE-AlexNeural
-amante08 edge es-PE-AlexNeural
