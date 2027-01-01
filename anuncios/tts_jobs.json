@@ -1,71 +1,7 @@
 [
  {
-  "id": "amante00",
-  "text": "¿A qué equipo le toca mantenimiento? ¿Y quién lo revisó la última vez?",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "amante01",
-  "text": "Aquí cada equipo tiene su ficha: qué le hicieron, cuándo y cuánto costó.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "amante02",
-  "text": "Dices cada cuánto le toca, y el sistema crea la orden antes de la fecha.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "amante03",
-  "text": "Si llega una falla, eliges el equipo, cuentas qué pasa y mandas a tu técnico.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "amante04",
-  "text": "Él la abre en su celular: marca la lista, toma las fotos y pide la firma.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
   "id": "amante05",
-  "text": "Le envías la cotización por WhatsApp, y tu cliente la aprueba con un toque.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "amante06",
-  "text": "Con el Completo, el asistente te dice qué equipos revisar primero, según tus registros.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "amante07",
-  "text": "Es un solo pago. Básico, veinticinco soles. Completo, cincuenta.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "amante08",
-  "text": "Escríbeme por WhatsApp y te paso la demostración.",
+  "text": "Le envías la cotización por WhatsApp, y tu cliente la aprueba desde su celular.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
