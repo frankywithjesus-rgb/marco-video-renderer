@@ -17,7 +17,7 @@
  },
  {
   "id": "umante02",
-  "text": "En Configuración, Usuarios, toca Agregar usuario. Pon su nombre, su rol y su PIN. Junto a su nombre, toca Su celular y envíale el enlace.",
+  "text": "En Configuración, Usuarios, toca Agregar usuario. Pon su nombre, su rol y su PIN. Al guardar, sale Su celular: con ese enlace entra desde el suyo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
