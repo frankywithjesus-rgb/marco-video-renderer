@@ -1,410 +1,122 @@
 [
  {
-  "id": "umedicina00",
-  "text": "Así se usa Medicina PRO 360. Primero preparas tu centro. Luego atiendes: cita, triaje, consulta y receta. Después, laboratorio, farmacia y caja. Y al final, lo que suma el plan Completo.",
+  "id": "ugimna00",
+  "text": "Así se usa Gimnasios PRO 360. Primero creas tu gimnasio. Luego inscribes socios, controlas quién entra y armas clases y rutinas. Después, las renovaciones y la caja. Y al final, lo que suma el plan Completo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "umedicina01",
-  "text": "Abre el enlace que te llegó y toca Crear mi centro. Pon su nombre, tu correo y tu contraseña. Guarda el código de recuperación, y ya estás dentro.",
+  "id": "ugimna01",
+  "text": "Abre el enlace que te llegó. Pon el nombre de tu gimnasio y el precio de tu plan mensual. Crea tu PIN, y ya estás adentro, con tus planes armados.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "umedicina02",
-  "text": "En Médicos y personal, toca Agregar persona. Pon su nombre y elige qué hace. Recepción y caja, por ejemplo, no ven las historias.",
+  "id": "ugimna02",
+  "text": "En Configuración, Usuarios, toca Nuevo usuario. Elige su rol: recepción, entrenador o cajero, y ponle su propio PIN. Cada uno ve solo lo que le toca.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "umedicina03",
-  "text": "En Configuración, Tarifas, pones cuánto cuesta cada consulta. Ahí mismo activas tus especialidades, tu horario, y tu logo para recetas e informes.",
+  "id": "ugimna03",
+  "text": "En Socios, toca Nueva inscripción. Escribe sus datos y sigue a Guardar y elegir plan. Marca el plan, cómo te paga y toca Cobrar. Ya está al día.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "umedicina04",
-  "text": "En Agenda, toca Agendar cita. Elige al paciente, la especialidad y el médico, la fecha y la hora. Si se cruza con otra, te avisa antes de guardar.",
+  "id": "ugimna04",
+  "text": "En Control de acceso, toca Leer QR y acerca el celular de tu socio. O búscalo por su nombre. Verde, pasa. Si debe o está vencido, te lo dice al instante.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "umedicina05",
-  "text": "En Triaje ves quién espera y desde cuándo. Toca Tomar signos. Anota peso, temperatura y presión. El médico lo ve al momento.",
+  "id": "ugimna05",
+  "text": "En Clases grupales, toca Programar clase. Ponle nombre, sala y entrenador. Los cupos se cuentan solos, y cuando se llena, los demás quedan en lista de espera.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "umedicina06",
-  "text": "El médico abre la consulta. Escribe el motivo, el examen, el diagnóstico y el plan. Se guarda solo mientras escribe.",
+  "id": "ugimna06",
+  "text": "En Rutinas, toca Crear rutina. Elige al socio y empieza de una plantilla. Son 43 ejercicios con dibujo. Toca Guardar y asignar, y la ve en su celular.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "umedicina07",
-  "text": "En el plan, toca Receta. Escribe el medicamento y elígelo. La dosis la pones tú. Si coincide con una alergia anotada, te avisa. Firmas con tu PIN, y sale en PDF.",
+  "id": "ugimna07",
+  "text": "En Membresías y planes, ves quién vence pronto. Le escribes por WhatsApp con el mensaje listo, o tocas Renovar. La nueva empieza cuando termina la anterior.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "umedicina08",
-  "text": "Abre a tu paciente y ves todo en orden: consultas, recetas y resultados. Sus alergias salen arriba. Lo firmado no se borra: se agrega una adenda. Y queda anotado quién la leyó.",
+  "id": "ugimna08",
+  "text": "En Caja, Registrar pago, están los que deben. Elige a quién te paga, pon cuánto y toca Cobrar. Al cerrar, compara lo contado con lo que debe haber.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "umedicina09",
-  "text": "En Laboratorio, toca Pedir laboratorio. Elige al paciente y marca los exámenes. El resultado queda en su historia, y lo ve en su portal cuando tú lo publicas.",
+  "id": "ugimna09",
+  "text": "En Tienda, toca lo que se lleva y luego Cobrar. El inventario baja solo, y te avisa qué reponer.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "umedicina10",
-  "text": "En Farmacia, cada producto entra con su lote y su vencimiento. Abre Vencimientos y ves qué está por vencer. Lo vencido ya no se puede entregar.",
+  "id": "ugimna10",
+  "text": "Tu socio entra con su enlace y su clave. Muestra su QR en recepción, ve su rutina con dibujos y reserva su clase. No descarga nada.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "umedicina11",
-  "text": "En Caja, abre con tu efectivo y registra cada pago: completo, por partes o por adelantado. En Por cobrar ves quién te debe, y el recordatorio sale escrito para WhatsApp.",
+  "id": "ugimna11",
+  "text": "Con el Completo, en Marketing, ves quiénes ya no volvieron y hace cuánto. Les escribes por WhatsApp, y también llevas tus prospectos hasta que se inscriben.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "umedicina12",
-  "text": "Tu paciente entra con su enlace, confirma su cita o pide una nueva. Y ve solo sus recetas y los resultados que publicaste.",
+  "id": "ugimna12",
+  "text": "Son 15 reportes: retención, ocupación, rentabilidad y más. Cada uno te explica cómo se calcula, y lo bajas en Excel o en PDF.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "umedicina13",
-  "text": "Con el plan Completo llevas varias sedes. Eliges cuál ver, y cada una tiene su agenda, su farmacia y su caja. Y agregas a todo tu equipo, sin límite.",
+  "id": "ugimna13",
+  "text": "El Asistente calcula con tus propios registros. Toca una pregunta: ¿quién dejó de venir? Te da los nombres y por dónde empezar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "umedicina14",
-  "text": "En Telemedicina ves la sala de espera de hoy. El paciente avisa que ya llegó, y tú abres la videollamada con tu propio enlace de Meet, Zoom o WhatsApp.",
+  "id": "ugimna14",
+  "text": "Empieza hoy mismo. Inscribe a tu primer socio; lo demás lo completas después. Si algo no te sale, escríbenos por WhatsApp.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
- },
- {
-  "id": "umedicina15",
-  "text": "Con el Asistente, toca Generar resumen. Elige al paciente, y ordena lo que ya escribiste. No diagnostica ni receta: tú lo revisas antes de usarlo.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "umedicina16",
-  "text": "En Reportes tienes doce: pacientes, consultas, ingresos por médico, ventas de farmacia y cuentas pendientes. Todos se bajan en Excel y en PDF.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "umedicina17",
-  "text": "Empieza hoy mismo. Registra a tu próximo paciente con el sistema; lo demás lo completas después. Si algo no te sale, escríbenos por WhatsApp.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ufinper00",
-  "text": "Así se usa Finanzas Personales PRO 360. Primero creas tu cuenta. Luego anotas tus gastos, pones límites y ahorras para tus metas. Después, tus pagos y reportes. Y al final, tu familia.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ufinper01",
-  "text": "Abre el enlace que te llegó. Pon tu nombre, tu correo y una contraseña. Guarda el código de recuperación, y ya estás dentro.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ufinper02",
-  "text": "En Cuentas, toca Nueva cuenta. Elige Yape, banco o efectivo, ponle nombre y cuánto tienes hoy. No te pedimos claves del banco.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ufinper03",
-  "text": "Toca Registrar gasto, escribe el monto, elige en qué fue y toca Guardar. Son cinco segundos, y funciona sin internet.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ufinper04",
-  "text": "En Presupuestos, pon un límite por categoría. Toca Nuevo presupuesto, elige cuál y cuánto al mes. Te avisa antes de que te pases.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ufinper05",
-  "text": "En Metas, ponle nombre, monto y fecha a lo que quieres. Te dice cuánto juntar cada mes. Toca Aportar, y ves cómo avanza.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ufinper06",
-  "text": "En Calendario, toca Programar. Pon qué es, cuánto y cada cuándo se repite. Te avisa antes de que venza.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ufinper07",
-  "text": "En Deudas ves cuánto falta y cuándo toca pagar. Cada cuota separa capital e interés. Y te dice cuál conviene pagar primero.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ufinper08",
-  "text": "El Asistente responde con lo que tú registraste. Toca una pregunta: ¿en qué gasto más? Y te contesta con tus propios números.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ufinper09",
-  "text": "En Reportes ves qué entró, qué salió y cuánto te quedó. Son diez, y los bajas en PDF o en Excel.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ufinper10",
-  "text": "Con el plan Familiar, toca Invitar. Pon quién es y qué podrá hacer. Le mandas el enlace por WhatsApp, y entra con su propia cuenta.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ufinper11",
-  "text": "Ves cuánto aportó cada uno, el presupuesto de la casa y las metas que juntan entre todos. Hasta seis integrantes.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ufinper12",
-  "text": "Tus gastos personales no los ve nadie, ni quien administra la familia. Tocas Mi espacio personal para lo tuyo, y Mi familia para lo de la casa.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ufinper13",
-  "text": "A tus hijos les das acceso limitado: anotan sus gastos, y ven solo su dinero, su presupuesto y sus metas. Tú cambias los permisos cuando quieras.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ufinper14",
-  "text": "Empieza hoy mismo. Anota tu próximo gasto, y en una semana ya sabes en qué se va tu dinero. Si algo no te sale, escríbenos por WhatsApp.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "amedi00",
-  "text": "¿Cuánto demoran en encontrar una historia clínica?",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "amedi01",
-  "text": "Con Medicina PRO 360 buscas al paciente, y ves todo: consultas, recetas y resultados.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "amedi02",
-  "text": "La agenda te avisa si dos citas se cruzan.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "amedi03",
-  "text": "Enfermería toma los signos, y el médico los ve al momento.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "amedi04",
-  "text": "La receta te avisa si el paciente es alérgico, y sale con tu firma.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "amedi05",
-  "text": "Tu paciente confirma su cita desde su celular.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "amedi06",
-  "text": "La farmacia no entrega un lote vencido, y la caja te dice quién te debe.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "amedi07",
-  "text": "El Básico: veinticinco soles, un solo pago. El Completo: cincuenta, con varias sedes, telemedicina, reportes y asistente.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "amedi08",
-  "text": "Escríbeme por WhatsApp, y te paso la demostración.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "afina00",
-  "text": "Llega fin de mes. ¿Sabes en qué se fue tu plata?",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "afina01",
-  "text": "Anotas un gasto en cinco segundos, desde tu celular.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "afina02",
-  "text": "Y ves en qué se va, categoría por categoría.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "afina03",
-  "text": "Le pones un límite a cada cosa, y te avisa antes de que te pases.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "afina04",
-  "text": "Ahorras para lo que quieres, y ves cuánto te falta.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "afina05",
-  "text": "Tu pareja y tus hijos entran con su propia cuenta. Lo personal sigue siendo privado.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "afina06",
-  "text": "Y el asistente te dice cuánto puedes ahorrar, con tus propios números.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "afina07",
-  "text": "Individual: veinticinco soles, un solo pago. Familiar: cincuenta, hasta seis personas, cada una con su cuenta.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "afina08",
-  "text": "Escríbeme por WhatsApp, y te paso la demostración.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
  }
 ]
