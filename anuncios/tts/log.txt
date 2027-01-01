@@ -1,9 +1,5 @@
-atrans00 edge es-PE-AlexNeural
-atrans01 edge es-PE-AlexNeural
-atrans02 edge es-PE-AlexNeural
-atrans03 edge es-PE-AlexNeural
-atrans04 edge es-PE-AlexNeural
-atrans05 edge es-PE-AlexNeural
-atrans06 edge es-PE-AlexNeural
-atrans07 edge es-PE-AlexNeural
-atrans08 edge es-PE-AlexNeural
+rg_transporte0 edge es-PE-AlexNeural
+rg_trans1 edge es-PE-AlexNeural
+rg_trans2 edge es-PE-AlexNeural
+rg_trans3 edge es-PE-AlexNeural
+rg_trans4 edge es-PE-AlexNeural
