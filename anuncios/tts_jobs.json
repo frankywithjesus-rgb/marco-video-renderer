@@ -1,71 +1,39 @@
 [
  {
-  "id": "atrans00",
-  "text": "¿Sabes cuánto te dejó cada viaje? ¿O solo cuánto vendiste?",
+  "id": "rg_transporte0",
+  "text": "¿Tienes buses, vans o camiones? Mira lo que te llevas de regalo con Transporte PRO 360.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.04
  },
  {
-  "id": "atrans01",
-  "text": "Aquí vendes tocando el asiento. Si otro ya lo vendió, no se repite.",
+  "id": "rg_trans1",
+  "text": "Un Excel que te dice cuánto te cuesta cada kilómetro, y con cuántos pasajeros cubres el viaje.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.04
  },
  {
-  "id": "atrans02",
-  "text": "Programas el viaje, y solo te ofrece la unidad y el conductor que están libres.",
+  "id": "rg_trans2",
+  "text": "Otro con los vencimientos de tu flota, el mantenimiento y lo que rinde cada tanque.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.04
  },
  {
-  "id": "atrans03",
-  "text": "Cada encomienda sale con su código, y tu cliente la sigue desde su celular.",
+  "id": "rg_trans3",
+  "text": "Formatos para imprimir, como la revisión antes de salir, la hoja de ruta y la liquidación del viaje.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.04
  },
  {
-  "id": "atrans04",
-  "text": "Tu conductor ve sus viajes, anota combustible y peajes, y cierra con el kilometraje.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "atrans05",
-  "text": "Y tu pasajero reserva solo, en la página de tu empresa.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "atrans06",
-  "text": "Con el Completo ves qué ruta te deja más, y cuál te está costando.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "atrans07",
-  "text": "Es un solo pago. Básico, veinticinco soles. Completo, cincuenta.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "atrans08",
-  "text": "Escríbeme por WhatsApp y te paso la demostración.",
+  "id": "rg_trans4",
+  "text": "Y una propuesta para ofrecer tu servicio a empresas, con mensajes para tus pasajeros.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
