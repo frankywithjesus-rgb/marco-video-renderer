@@ -1,42 +1,858 @@
 [
  {
-  "id": "rg_transporte0",
-  "text": "¿Tienes buses, vans o camiones? Mira lo que te llevas de regalo con Transporte PRO 360.",
+  "id": "gmenu00a",
+  "text": "Hola. Este video es para el restaurante que vende menú con Resto Pro tres sesenta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.04
+  "rate": 1.0
  },
  {
-  "id": "rg_trans1",
-  "text": "Un Excel que te dice cuánto te cuesta cada kilómetro, y con cuántos pasajeros cubres el viaje.",
+  "id": "gmenu00b",
+  "text": "Le respondo dos preguntas. La primera: ¿cómo anota la moza el pedido, si hay varias entradas, varios fondos, y un solo precio?",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.04
+  "rate": 1.0
  },
  {
-  "id": "rg_trans2",
-  "text": "Otro con los vencimientos de tu flota, el mantenimiento y lo que rinde cada tanque.",
+  "id": "gmenu00c",
+  "text": "La segunda: ¿cómo baja del inventario lo que usted preparó en el día?",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.04
+  "rate": 1.0
  },
  {
-  "id": "rg_trans3",
-  "text": "Formatos para imprimir, como la revisión antes de salir, la hoja de ruta y la liquidación del viaje.",
+  "id": "gmenu00d",
+  "text": "Vamos despacio. Si algo va muy rápido, ponga pausa.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.04
+  "rate": 1.0
  },
  {
-  "id": "rg_trans4",
-  "text": "Y una propuesta para ofrecer tu servicio a empresas, con mensajes para tus pasajeros.",
+  "id": "gmenu00e",
+  "text": "Este es el ejemplo. Hoy preparó cuarenta sopas, treinta ensaladas, veinticinco lomos y veinte tallarines. Recuerde esos números.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.04
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu01t",
+  "text": "Paso uno. La moza elige la mesa.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu01a",
+  "text": "La moza usa su celular. Abajo, toca Mesas.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu01b",
+  "text": "Este es el dibujo del salón. Las mesas blancas están libres.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu01c",
+  "text": "Llegan dos personas a la mesa seis. La moza toca esa mesa.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu01d",
+  "text": "El sistema pregunta cuántas personas son. Toca el dos.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu02t",
+  "text": "Paso dos. El primer cliente.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu02a",
+  "text": "Se abre la carta. Arriba, toca Menú del día.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu02b",
+  "text": "Aquí salen solo los fondos de hoy. Todos cuestan lo mismo: doce soles.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu02c",
+  "text": "El primer cliente pide lomo saltado. La moza toca Menú Lomo saltado.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu02d",
+  "text": "Ahora el sistema le pregunta la entrada. Mire: dice Obligatorio.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu02e",
+  "text": "Si no elige la entrada, el botón de abajo no la deja seguir. Así nunca se olvida de preguntar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu02f",
+  "text": "El cliente quiere sopa. Toca Sopa de fideos.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu02g",
+  "text": "Si pide algo especial, como sin ají, lo escribe aquí. Si no, lo deja vacío.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu02h",
+  "text": "El precio sigue en doce soles, porque la entrada ya está incluida. Toca Agregar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu03t",
+  "text": "Paso tres. El segundo cliente.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu03a",
+  "text": "Ya está el primer menú. El segundo cliente quiere tallarín. Lo toca.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu03b",
+  "text": "Otra vez pregunta la entrada. Este cliente prefiere ensalada.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu03c",
+  "text": "Y toca Agregar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu03d",
+  "text": "Son dos menús: veinticuatro soles. Toca Ver pedido.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu03e",
+  "text": "Aquí sale cada fondo con su entrada. Lomo con sopa, y tallarín con ensalada.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu03f",
+  "text": "La moza lo lee en voz alta. Si está bien, toca A cocina.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu03g",
+  "text": "Listo. Dice Enviado a cocina. No tuvo que ir hasta allá.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu04t",
+  "text": "Paso cuatro. La cocina lo recibe.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu04a",
+  "text": "En la cocina sale así. Arriba está la mesa, y la hora del pedido.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu04b",
+  "text": "Debajo de cada fondo está su entrada. El cocinero sabe qué servir primero, y qué va después.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu04c",
+  "text": "Cuando está servido, toca Todo listo.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu05t",
+  "text": "Paso cinco. El cajero cobra.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu05a",
+  "text": "Cuando piden la cuenta, el cajero toca la mesa seis.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu05b",
+  "text": "Después toca Cobrar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu05c",
+  "text": "Elige cómo le pagan. En este ejemplo, con Yape.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu05d",
+  "text": "Primero mire que la plata llegó a su Yape. Recién ahí, toque Registrar pago.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu05e",
+  "text": "Cuenta cobrada. En este momento baja el inventario.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu06t",
+  "text": "Paso seis. El inventario bajó solo.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu06a",
+  "text": "Vamos a comprobarlo. Abajo, toque Más.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu06b",
+  "text": "Y toque Inventario.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu06c",
+  "text": "Baje un poco, y donde dice categorías, elija Menú del día.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu06d",
+  "text": "Antes de vender, había cuarenta sopas.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu06e",
+  "text": "Después de cobrar, quedan treinta y nueve.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu06f",
+  "text": "La ensalada bajó de treinta a veintinueve.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu06g",
+  "text": "El lomo bajó de veinticinco a veinticuatro.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu06h",
+  "text": "La crema no se movió, porque nadie la pidió.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu06i",
+  "text": "Mire el resumen: bajaron las entradas y también los fondos. Usted no anotó nada a mano.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu06j",
+  "text": "¿Quiere revisar? Toque un nombre, y verá en qué venta salió, y cuántas quedan.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu07t",
+  "text": "Paso siete. Cree la categoría.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu07a",
+  "text": "Hasta aquí, lo de todos los días. Ahora le enseño a dejarlo listo. Esto se hace una sola vez.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu07b",
+  "text": "Toque Más, y luego Menú.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu07c",
+  "text": "Arriba, toque Categorías.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu07d",
+  "text": "Toque Nueva categoría.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu07e",
+  "text": "Escriba el nombre: Menú del día. Y toque Guardar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu07f",
+  "text": "Toque Subir hasta que quede primera. Así la moza la encuentra rápido.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu08t",
+  "text": "Paso ocho. Anote lo que preparó.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu08a",
+  "text": "Toque Más, y luego Inventario.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu08b",
+  "text": "Toque Nuevo insumo.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu08c",
+  "text": "Ponga el nombre de la comida. Por ejemplo: Entrada, Sopa de fideos.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu08d",
+  "text": "En Categoría, escriba Menú del día.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu08e",
+  "text": "Donde dice Unidad, elija Porciones.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu08f",
+  "text": "En Costo, ponga lo que a usted le cuesta preparar una porción.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu08g",
+  "text": "Y en Cuánto tienes hoy, ponga cuántas preparó. Aquí, cuarenta.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu08i",
+  "text": "Haga lo mismo con cada entrada y con cada fondo. Aquí, veinticinco lomos.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu08j",
+  "text": "Así queda la lista: tres entradas y tres fondos.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu09t",
+  "text": "Paso nueve. Haga la receta del fondo.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu09a",
+  "text": "La receta dice qué se descuenta cuando se vende un plato.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu09b",
+  "text": "Toque Más, y luego Recetas.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu09c",
+  "text": "Toque Nueva receta.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu09d",
+  "text": "Escriba el nombre: Menú Lomo saltado.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu09e",
+  "text": "En Ingrediente, elija Fondo: Lomo saltado. En Cantidad, ponga uno. Así, cada menú vendido baja una porción.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu09f",
+  "text": "Si prefiere, aquí puede agregar la carne, la papa, la cebolla y el arroz de un plato. Entonces baja cada uno.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu09g",
+  "text": "Toque Guardar receta. Haga una por cada fondo.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu10t",
+  "text": "Paso diez. Haga la lista de entradas.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu10a",
+  "text": "Este paso hágalo en una computadora o una tablet. Si solo tiene celular, póngalo echado. Con el celular parado, faltan dos casillas.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu10b",
+  "text": "Entre a Menú, y toque Adicionales.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu10c",
+  "text": "Toque Nuevo grupo.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu10d",
+  "text": "En Nombre, escriba Entrada.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu10e",
+  "text": "En Mínimo ponga uno, y en Máximo también. Así, es obligatorio elegir una entrada, y solo una.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu10f",
+  "text": "En Opción, escriba la primera entrada. El precio se queda en cero, porque ya está dentro del menú.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu10g",
+  "text": "Ahora, lo más importante. En Insumo que gasta, elija Entrada: Sopa de fideos.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu10h",
+  "text": "Y en Cantidad, ponga uno. Con esto, cada sopa vendida baja una del inventario.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu10i",
+  "text": "Toque Agregar opción, y haga lo mismo con las otras entradas.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu10j",
+  "text": "Así queda. Cada entrada, con su insumo y su cantidad.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu11t",
+  "text": "Paso once. Cree el menú.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu11a",
+  "text": "En Menú, toque Nuevo plato.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu11b",
+  "text": "Escriba el nombre: Menú Lomo saltado.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu11c",
+  "text": "En Categoría, elija Menú del día.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu11d",
+  "text": "En Precio, ponga el precio de su menú. Aquí, doce soles.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu11e",
+  "text": "En Receta, elija la que hizo antes.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu11f",
+  "text": "Ahora, arriba, toque Tamaños y extras.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu11g",
+  "text": "Prenda el botón Entrada. Por eso el sistema le pregunta la entrada a la moza.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu11h",
+  "text": "Y toque Crear plato.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu11i",
+  "text": "Haga lo mismo con cada fondo, todos al mismo precio. Su menú ya está listo.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu12t",
+  "text": "Paso doce. Cada mañana.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu12a",
+  "text": "Desde ahora, cada mañana son solo dos cosas.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu12b",
+  "text": "La primera: en Inventario, toque el nombre. Por ejemplo, Sopa de fideos.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu12c",
+  "text": "Toque Ajustar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu12d",
+  "text": "Ponga cuántas porciones hay hoy. Aquí, cuarenta y cinco.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu12e",
+  "text": "Escriba el motivo, y toque Registrar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu12f",
+  "text": "Ya está: cuarenta y cinco sopas para vender hoy.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu12g",
+  "text": "La segunda: si hoy no hay estofado, entre a Menú, y apague su botón.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu12h",
+  "text": "La moza lo ve en gris, y dice Agotado. No lo puede vender por error.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu12i",
+  "text": "El día que vuelva a preparar estofado, lo prende otra vez. No hay que crearlo de nuevo.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu12j",
+  "text": "¿Cambió una entrada? En Adicionales, toque el lápiz del grupo Entrada.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu12k",
+  "text": "Borre la que no va, y agregue la nueva, con su insumo y su cantidad. Recuerde: en pantalla ancha.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "gmenu12l",
+  "text": "Eso es todo. La moza toca el fondo y la entrada. Al cobrar, bajan los dos. Y usted sabe cuánto le queda.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
  }
 ]
