@@ -1,42 +1,322 @@
 [
  {
-  "id": "autom00",
-  "text": "¿Cuántas veces buscas en el cuaderno qué le hiciste a ese carro?",
+  "id": "ufisio00",
+  "text": "Así se usa Fisioterapia PRO tres sesenta. Primero preparas tu centro. Luego mides, atiendes y mandas la rutina. Después llevas los paquetes y los cobros. Y al final, lo que suma el plan Completo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "autom01",
-  "text": "Con Taller PRO Automotriz escribes la placa, y aparece toda su historia: reparaciones, repuestos, kilometraje y pagos.",
+  "id": "ufisio01",
+  "text": "Abre el enlace que te llegó y toca Crear mi centro. Deja marcado lo que tratas, ponle nombre y el precio de una sesión. Crea tu PIN, y ya estás adentro.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.04
+  "rate": 1.0
  },
  {
-  "id": "autom04",
-  "text": "En el tablero ves en qué va cada vehículo: cuál está en reparación, y cuál falta entregar.",
+  "id": "ufisio02",
+  "text": "En Recursos, Profesionales, toca Agregar persona. Marca qué atiende y ponle su propio PIN. Cada uno ve a sus pacientes.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.04
+  "rate": 1.0
  },
  {
-  "id": "autom06",
-  "text": "Escribes lo que te pidió el cliente, y el asistente te arma la cotización con tus precios.",
+  "id": "ufisio03",
+  "text": "En Pacientes, toca Nuevo paciente. Pones sus datos, qué tratamiento necesita y por qué viene.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.04
+  "rate": 1.0
  },
  {
-  "id": "autom08",
-  "text": "El Básico: veinticinco soles, un solo pago. El Completo: cincuenta, con asistente de inteligencia artificial, comisiones y tu ganancia.",
+  "id": "ufisio04",
+  "text": "En Agenda, toca Nueva cita. Elige al paciente y una de las horas libres. Si ya están ocupados, no deja guardar. Y repites la cita cada semana, si quieres.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.04
+  "rate": 1.0
+ },
+ {
+  "id": "ufisio05",
+  "text": "Con Recordar, avisas a quienes no han confirmado. El mensaje sale escrito, y se lo mandas por WhatsApp.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "ufisio06",
+  "text": "En Evaluaciones, toca Nueva evaluación. Marca en el cuerpo dónde le duele, y cuánto, de cero a diez. Más abajo anotas movilidad y fuerza.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "ufisio07",
+  "text": "Con Comparar, ves la primera medición junto a la de hoy. Así le demuestras cuánto mejoró.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "ufisio08",
+  "text": "En Planes de tratamiento, toca Nuevo plan. Elige al paciente y sus objetivos: hay sugeridos, o escribes los tuyos. Y cuántas sesiones necesita.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "ufisio09",
+  "text": "En Sesiones, toca Registrar sesión. Elige al paciente. Marca cómo llegó de dolor y cómo se va, y las técnicas que usaste. Luego toca Finalizar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "ufisio10",
+  "text": "En Ejercicios y rutinas, toca Nueva rutina. Elige al paciente. Con De la biblioteca, sumas ejercicios: hay sesenta, con dibujos. Pon las series y toca Guardar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "ufisio11",
+  "text": "Abre la rutina de tu paciente y mándasela por WhatsApp. Él la ve con dibujos, y te avisa cuando la hizo.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "ufisio12",
+  "text": "En Pagos y caja, toca Vender paquete. Elige al paciente, cuántas sesiones y si paga en cuotas. Con cada asistencia se descuenta una sola.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "ufisio13",
+  "text": "En Por cobrar ves quién te debe. Toca Cobrar, marca cómo te pagó, y queda registrado.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "ufisio14",
+  "text": "En Informes, toca Nuevo informe. Elige al paciente: el sistema junta lo que registraste. Las conclusiones las escribes tú. Lo apruebas con tu PIN, y sale en PDF.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "ufisio15",
+  "text": "Una vez por semana, en Configuración, Copias e instalación, toca Descargar copia. Guárdala en un lugar seguro: son datos de tus pacientes.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "ufisio16",
+  "text": "En IA asistente, toca Redactar nota. Escribes apuntes sueltos, y él ordena la nota de la sesión. Tú la revisas antes de guardar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "ufisio17",
+  "text": "En Reportes ves atenciones, asistencia e ingresos. Lo bajas en Excel o en PDF.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "ufisio18",
+  "text": "Empieza hoy mismo. Registra a tu próximo paciente; lo demás lo completas después. Si algo no te sale, escríbenos por WhatsApp.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uautom00",
+  "text": "Así se usa Taller PRO Automotriz. Primero preparas tu taller. Luego recibes, cotizas y entregas. Después controlas repuestos, ventas y caja. Y al final, lo que suma el plan Completo.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uautom01",
+  "text": "Abre el enlace que te llegó. Elige qué tipo de taller tienes, ponle nombre, y crea tu PIN. Ya viene con servicios y repuestos para empezar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uautom02",
+  "text": "En Servicios y tarifas ya tienes una lista. Toca Nuevo servicio para agregar los tuyos, con tu precio, y cada cuánto se repite. O cárgalos todos desde Excel.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uautom03",
+  "text": "En Inventario toca Nuevo repuesto. Pon el nombre, tu costo, tu precio y cuántos tienes hoy.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uautom04",
+  "text": "En Configuración, Usuarios, agrega a tus técnicos y a recepción. Cada uno entra con su PIN. Y tú decides si el técnico ve los precios.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uautom05",
+  "text": "En Citas, toca Programar cita. Elige el vehículo, el servicio y la hora. Así sabes a quién esperas cada día.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uautom06",
+  "text": "Llega un cliente. Toca Nueva orden y escribe la placa. Si ya vino antes, salen sus datos. Marca por qué viene, pon el kilometraje y toca Continuar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uautom07",
+  "text": "Marca los golpes que ya traía, qué dejó dentro y toma fotos. Así nadie reclama después. Al terminar, se crea la orden.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uautom08",
+  "text": "Abre la orden desde el tablero. Escribe qué encontraste y toca Terminar diagnóstico. Arriba ves en qué paso va.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uautom09",
+  "text": "En Cotizaciones, toca Nueva cotización. Elige el vehículo, agrega servicios y repuestos, y el total sale solo, con su IGV. Toca Guardar y enviar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uautom10",
+  "text": "Tu cliente recibe el enlace por WhatsApp, ve el detalle y toca Aprobar. La orden avanza sola.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uautom11",
+  "text": "En Vehículos escribe una placa y ves todo lo que se le hizo: reparaciones, repuestos, kilometraje y pagos.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uautom12",
+  "text": "Lo que usas en cada orden baja solo. En Qué pedir, el sistema te dice qué comprar y cuánto. Ajustas la cantidad, y listo.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uautom13",
+  "text": "Si alguien solo compra un repuesto, entra a Ventas. Búscalo, tócalo y va al carrito. Luego toca Cobrar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uautom14",
+  "text": "Al terminar, toca Cerrar caja. Escribe lo que hay en efectivo, en Yape y en tarjeta. Te dice si falta o sobra.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uautom15",
+  "text": "Una vez por semana, en Configuración, Copias, toca Descargar copia y guárdala en tu Drive.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uautom16",
+  "text": "Con el Asistente, toca Generar cotización. Elige el vehículo, escribe lo que pidió el cliente, y arma todo con tu catálogo y tus precios. Tú lo revisas antes de enviarlo.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uautom17",
+  "text": "En Mantenimientos ves a quién ya le toca. Toca Recordar: el mensaje sale escrito y se lo mandas por WhatsApp.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uautom18",
+  "text": "En Técnicos ves en qué está cada uno y cuánto se ganó. Toca Pagar, y queda registrado.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uautom19",
+  "text": "En Reportes ves cuánto vendiste y cuánto te quedó. Lo bajas en Excel o en PDF.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uautom20",
+  "text": "Empieza hoy mismo. Recibe tu próximo vehículo con el sistema; lo demás lo completas después. Si algo no te sale, escríbenos por WhatsApp.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
  }
 ]
