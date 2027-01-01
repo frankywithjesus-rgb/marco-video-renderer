@@ -1,71 +1,127 @@
 [
  {
-  "id": "agimna00",
-  "text": "¿Quién de tus socios está al día? ¿Y quién entra sin pagar?",
+  "id": "umante00",
+  "text": "Así se usa Mantenimiento PRO 360. Primero registras tu empresa, tus técnicos y tus equipos. Luego los planes crean las órdenes, y el técnico las hace desde su celular. Después, repuestos y cotizaciones. Y al final, lo que suma el plan Completo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "agimna01",
-  "text": "Tu socio muestra su cu erre, y al instante sabes si puede pasar.",
+  "id": "umante01",
+  "text": "Abre el enlace que te llegó y elige qué mantienes. Ponle nombre a tu empresa. Crea tu PIN, y ya estás adentro.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "agimna02",
-  "text": "Lo inscribes en un minuto: sus datos, su plan y cómo te paga.",
+  "id": "umante02",
+  "text": "En Configuración, Usuarios, toca Agregar usuario. Pon su nombre, su rol y su PIN. Junto a su nombre, toca Su celular y envíale el enlace.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "agimna03",
-  "text": "Ves quién vence esta semana, y le escribes por WhatsApp con el mensaje listo.",
+  "id": "umante03",
+  "text": "En Equipos y activos, toca Registrar equipo. Pon el nombre, la categoría y de quién es. Si tienes muchos, tráelos desde Excel con Cargar. Y con Etiquetas QR, los pegas en cada uno.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "agimna04",
-  "text": "Tus clases llevan cupos. Si una se llena, los demás quedan en lista de espera.",
+  "id": "umante04",
+  "text": "En Plan de mantenimiento, toca Nuevo plan. Elige a qué equipos, qué se hace y cada cuánto. El sistema crea las órdenes solo, antes de la fecha.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "agimna05",
-  "text": "Y tu socio tiene su rutina y sus reservas en su celular, sin descargar nada.",
+  "id": "umante05",
+  "text": "Si algo falla, toca Nueva orden. Elige el equipo, cuenta qué pasa y asigna a tu técnico. En el tablero ves en qué va cada trabajo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "agimna06",
-  "text": "Con el Completo, el asistente te dice quién dejó de venir y por dónde empezar.",
+  "id": "umante06",
+  "text": "Tu técnico solo ve sus órdenes, sin precios. Toca la suya, y el tiempo corre solo. Responde la lista, mide, toma sus fotos y recoge la firma.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "agimna07",
-  "text": "Es un solo pago. Básico, veinticinco soles. Completo, cincuenta.",
+  "id": "umante07",
+  "text": "Cuando termina, tú la verificas y la cierras. El informe en PDF queda listo para tu cliente, y el costo suma repuestos, horas y gastos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "agimna08",
-  "text": "Escríbeme por WhatsApp y te paso la demostración.",
+  "id": "umante08",
+  "text": "En Repuestos, cada salida queda con su orden. Toca Qué pedir, y te dice cuánto, según lo que usas y lo que ya viene en camino.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "umante09",
+  "text": "En Cotizaciones, toca Nueva cotización. Agrega servicios y repuestos, y envíala por WhatsApp. Tu cliente aprueba desde su celular, y se vuelve orden con un toque.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "umante10",
+  "text": "En Calendario ves todo el mes: lo hecho en verde, lo que tiene orden y lo que se venció. Toca un día y mira sus trabajos.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "umante11",
+  "text": "Con el Completo, anotas lecturas de vibración, temperatura o consumo. El sistema dibuja la tendencia y estima cuándo llegaría a su límite. Es una estimación: el diagnóstico lo hace tu técnico.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "umante12",
+  "text": "Tu cliente entra con su enlace. Ve sus equipos y sus órdenes, toca Pedir mantenimiento y aprueba sus cotizaciones. No ve tus costos.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "umante13",
+  "text": "En Reportes ves disponibilidad, cumplimiento, fallas y costos. Son dieciséis, y los bajas en Excel o en PDF.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "umante14",
+  "text": "El Asistente trabaja con lo que registraste. Toca Detectar equipos en riesgo, y te dice cuáles revisar primero, qué es dato y qué es estimación.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "umante15",
+  "text": "Empieza hoy mismo. Registra tu primer equipo y dile cada cuánto le toca. Si algo no te sale, escríbenos por WhatsApp.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
