@@ -1,119 +1,71 @@
 [
  {
-  "id": "ugimna00",
-  "text": "Así se usa Gimnasios PRO 360. Primero creas tu gimnasio. Luego inscribes socios, controlas quién entra y armas clases y rutinas. Después, las renovaciones y la caja. Y al final, lo que suma el plan Completo.",
+  "id": "agimna00",
+  "text": "¿Quién de tus socios está al día? ¿Y quién entra sin pagar?",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "ugimna01",
-  "text": "Abre el enlace que te llegó. Pon el nombre de tu gimnasio y el precio de tu plan mensual. Crea tu PIN, y ya estás adentro, con tus planes armados.",
+  "id": "agimna01",
+  "text": "Tu socio muestra su cu erre, y al instante sabes si puede pasar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "ugimna02",
-  "text": "En Configuración, Usuarios, toca Nuevo usuario. Elige su rol: recepción, entrenador o cajero, y ponle su propio PIN. Cada uno ve solo lo que le toca.",
+  "id": "agimna02",
+  "text": "Lo inscribes en un minuto: sus datos, su plan y cómo te paga.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "ugimna03",
-  "text": "En Socios, toca Nueva inscripción. Escribe sus datos y sigue a Guardar y elegir plan. Marca el plan, cómo te paga y toca Cobrar. Ya está al día.",
+  "id": "agimna03",
+  "text": "Ves quién vence esta semana, y le escribes por WhatsApp con el mensaje listo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "ugimna04",
-  "text": "En Control de acceso, toca Leer QR y acerca el celular de tu socio. O búscalo por su nombre. Verde, pasa. Si debe o está vencido, te lo dice al instante.",
+  "id": "agimna04",
+  "text": "Tus clases llevan cupos. Si una se llena, los demás quedan en lista de espera.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "ugimna05",
-  "text": "En Clases grupales, toca Programar clase. Ponle nombre, sala y entrenador. Los cupos se cuentan solos, y cuando se llena, los demás quedan en lista de espera.",
+  "id": "agimna05",
+  "text": "Y tu socio tiene su rutina y sus reservas en su celular, sin descargar nada.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "ugimna06",
-  "text": "En Rutinas, toca Crear rutina. Elige al socio y empieza de una plantilla. Son 43 ejercicios con dibujo. Toca Guardar y asignar, y la ve en su celular.",
+  "id": "agimna06",
+  "text": "Con el Completo, el asistente te dice quién dejó de venir y por dónde empezar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "ugimna07",
-  "text": "En Membresías y planes, ves quién vence pronto. Le escribes por WhatsApp con el mensaje listo, o tocas Renovar. La nueva empieza cuando termina la anterior.",
+  "id": "agimna07",
+  "text": "Es un solo pago. Básico, veinticinco soles. Completo, cincuenta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "ugimna08",
-  "text": "En Caja, Registrar pago, están los que deben. Elige a quién te paga, pon cuánto y toca Cobrar. Al cerrar, compara lo contado con lo que debe haber.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ugimna09",
-  "text": "En Tienda, toca lo que se lleva y luego Cobrar. El inventario baja solo, y te avisa qué reponer.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ugimna10",
-  "text": "Tu socio entra con su enlace y su clave. Muestra su QR en recepción, ve su rutina con dibujos y reserva su clase. No descarga nada.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ugimna11",
-  "text": "Con el Completo, en Marketing, ves quiénes ya no volvieron y hace cuánto. Les escribes por WhatsApp, y también llevas tus prospectos hasta que se inscriben.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ugimna12",
-  "text": "Son 15 reportes: retención, ocupación, rentabilidad y más. Cada uno te explica cómo se calcula, y lo bajas en Excel o en PDF.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ugimna13",
-  "text": "El Asistente calcula con tus propios registros. Toca una pregunta: ¿quién dejó de venir? Te da los nombres y por dónde empezar.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "ugimna14",
-  "text": "Empieza hoy mismo. Inscribe a tu primer socio; lo demás lo completas después. Si algo no te sale, escríbenos por WhatsApp.",
+  "id": "agimna08",
+  "text": "Escríbeme por WhatsApp y te paso la demostración.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
