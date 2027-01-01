@@ -1,9 +1,5 @@
-fisio00 edge es-PE-AlexNeural
-fisio01 edge es-PE-AlexNeural
-fisio02 edge es-PE-AlexNeural
-fisio03 edge es-PE-AlexNeural
-fisio04 edge es-PE-AlexNeural
-fisio05 edge es-PE-AlexNeural
-fisio06 edge es-PE-AlexNeural
-fisio07 edge es-PE-AlexNeural
-fisio08 edge es-PE-AlexNeural
+autom00 edge es-PE-AlexNeural
+autom01 edge es-PE-AlexNeural
+autom04 edge es-PE-AlexNeural
+autom06 edge es-PE-AlexNeural
+autom08 edge es-PE-AlexNeural
