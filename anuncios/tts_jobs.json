@@ -1,130 +1,74 @@
 [
  {
-  "id": "utrans00",
-  "text": "Así se usa Transporte PRO 360. Primero registras tu empresa, tu flota y tus rutas. Luego programas viajes, vendes asientos y recibes encomiendas. Después, el taller, el combustible y la caja. Y al final, lo que suma el plan Completo.",
+  "id": "atrans00",
+  "text": "¿Sabes cuánto te dejó cada viaje? ¿O solo cuánto vendiste?",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.0
+  "rate": 1.04
  },
  {
-  "id": "utrans01",
-  "text": "Abre el enlace que te llegó. Elige qué transportas: pasajeros, carga o los dos. Pon el nombre de tu empresa y tu ciudad. Crea tu PIN, y ya estás adentro.",
+  "id": "atrans01",
+  "text": "Aquí vendes tocando el asiento. Si otro ya lo vendió, no se repite.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.0
+  "rate": 1.04
  },
  {
-  "id": "utrans02",
-  "text": "En Flota, toca Nuevo vehículo. Pon la placa y el kilometraje. En Documentos anotas cuándo vence el SOAT. Si tienes muchos, tráelos con Cargar desde Excel.",
+  "id": "atrans02",
+  "text": "Programas el viaje, y solo te ofrece la unidad y el conductor que están libres.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.0
+  "rate": 1.04
  },
  {
-  "id": "utrans03",
-  "text": "En Rutas, toca Nueva ruta. Escribe de dónde sale y a dónde llega, la distancia, las horas y el precio del pasaje.",
+  "id": "atrans03",
+  "text": "Cada encomienda sale con su código, y tu cliente la sigue desde su celular.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.0
+  "rate": 1.04
  },
  {
-  "id": "utrans04",
-  "text": "En Viajes, toca Nuevo viaje. Elige la ruta, la unidad y el conductor. Solo te ofrece los que están libres a esa hora, y no deja usar uno con documentos vencidos.",
+  "id": "atrans04",
+  "text": "Tu conductor ve sus viajes, anota combustible y peajes, y cierra con el kilometraje.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.0
+  "rate": 1.04
  },
  {
-  "id": "utrans05",
-  "text": "En Ventas, elige el viaje. Toca el asiento libre. Escribe el documento y el nombre. Toca Cobrar y vender, elige cómo te paga y listo: sale su boleto.",
+  "id": "atrans05",
+  "text": "Y tu pasajero reserva solo, en la página de tu empresa.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.0
+  "rate": 1.04
  },
  {
-  "id": "utrans06",
-  "text": "En Encomiendas, toca Registrar encomienda. Anota quién envía, quién recibe y el precio. Cada envío tiene su código: tu cliente lo sigue desde su celular.",
+  "id": "atrans06",
+  "text": "Con el Completo ves qué ruta te deja más, y cuál te está costando.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.0
+  "rate": 1.04
  },
  {
-  "id": "utrans07",
-  "text": "Tu conductor solo ve sus viajes, sin precios. Toca el de hoy, revisa a sus pasajeros, registra el combustible y los peajes, y al llegar cierra con el kilometraje.",
+  "id": "atrans07",
+  "text": "Es un solo pago. Básico, veinticinco soles. Completo, cincuenta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.0
+  "rate": 1.04
  },
  {
-  "id": "utrans08",
-  "text": "Tu empresa tiene su página. El pasajero elige la fecha, toca Elegir asiento, marca el suyo y lo reserva con sus datos. Tú confirmas cuando compruebas el pago.",
+  "id": "atrans08",
+  "text": "Escríbeme por WhatsApp y te paso la demostración.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utrans09",
-  "text": "En Mantenimiento ves qué toca, por kilómetros o por fecha. Toca Vencidos y abre el trabajo para programarlo. En Controles por unidad ves cuánto le falta a cada uno.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utrans10",
-  "text": "En Combustible, cada carga guarda galones, soles y kilometraje. El sistema saca el rendimiento de cada unidad y te avisa si una carga se sale de lo habitual. No acusa a nadie: te dice qué revisar.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utrans11",
-  "text": "En Costos y finanzas ves el efectivo, lo que te deben y lo que debes. Registra un gasto con su viaje o su unidad, y al cerrar la caja compara lo que debe haber con lo que contaste.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utrans12",
-  "text": "Con el Completo, abre Rentabilidad por ruta. Ves lo que ingresó, lo que costó y lo que quedó de cada una. También por unidad y por viaje, en Excel o PDF.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utrans13",
-  "text": "Tus empresas entran con su enlace. Piden un servicio, aprueban tu cotización, y ven sus viajes y su cuenta. No ven tus costos.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utrans14",
-  "text": "El Asistente trabaja con lo que registraste. Toca Análisis de rentabilidad por ruta, y te dice cuál conviene, qué es dato y qué es estimación.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "utrans15",
-  "text": "Empieza hoy mismo. Registra una unidad y una ruta; lo demás lo completas después. Si algo no te sale, escríbenos por WhatsApp.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
+  "rate": 1.04
  }
 ]
