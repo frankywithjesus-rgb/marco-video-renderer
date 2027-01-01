@@ -1,10 +1,218 @@
 [
  {
-  "id": "amante05",
-  "text": "Le envías la cotización por WhatsApp, y tu cliente la aprueba desde su celular.",
+  "id": "rg_mantenimiento0",
+  "text": "¿Das mantenimiento a equipos? Mira lo que te llevas de regalo con Mantenimiento PRO 360.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.0
+  "rate": 1.04
+ },
+ {
+  "id": "rg_mante1",
+  "text": "Un Excel que calcula cuánto te cuesta una hora de tu técnico, y arma la cotización.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.04
+ },
+ {
+  "id": "rg_mante2",
+  "text": "El plan anual. Pones la última fecha, y marca en qué mes le toca a cada equipo.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.04
+ },
+ {
+  "id": "rg_mante3",
+  "text": "Órdenes de trabajo y listas de revisión, para aire acondicionado, bombas y tableros.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.04
+ },
+ {
+  "id": "rg_mante4",
+  "text": "Y una propuesta de mantenimiento en Word, con mensajes para tus clientes.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.04
+ },
+ {
+  "id": "rg_gimnasios0",
+  "text": "¿Tienes un gimnasio? Mira lo que te llevas de regalo con Gimnasios PRO 360.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.04
+ },
+ {
+  "id": "rg_gimna1",
+  "text": "Un Excel que te dice cuántos socios necesitas para no perder.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.04
+ },
+ {
+  "id": "rg_gimna2",
+  "text": "Ocho publicaciones para tus redes. Pones tu foto, tu precio, y las subes.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.04
+ },
+ {
+  "id": "rg_gimna3",
+  "text": "Formatos para imprimir, como la inscripción, la rutina y las reglas del gimnasio.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.04
+ },
+ {
+  "id": "rg_gimna4",
+  "text": "Y mensajes de WhatsApp, para renovar planes y traer de vuelta a quien dejó de venir.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.04
+ },
+ {
+  "id": "rg_medicina0",
+  "text": "¿Tienes un consultorio médico? Mira lo que te llevas de regalo con Medicina PRO 360.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.04
+ },
+ {
+  "id": "rg_medi1",
+  "text": "Un Excel que te dice cuánto te deja cada consulta.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.04
+ },
+ {
+  "id": "rg_medi2",
+  "text": "Otro para calcular el pago de cada médico, con su hoja para firmar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.04
+ },
+ {
+  "id": "rg_medi3",
+  "text": "Ocho formatos para imprimir, como la hoja de triaje, las indicaciones y la orden de exámenes.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.04
+ },
+ {
+  "id": "rg_medi4",
+  "text": "Y mensajes de WhatsApp, para confirmar citas y avisar los controles.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.04
+ },
+ {
+  "id": "rg_fisioterapia0",
+  "text": "¿Eres fisioterapeuta? Mira lo que te llevas de regalo con Fisioterapia PRO 360.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.04
+ },
+ {
+  "id": "rg_fisio1",
+  "text": "Un Excel que te dice cuánto te deja cada sesión, y cuánto descuento puedes dar en tus paquetes.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.04
+ },
+ {
+  "id": "rg_fisio2",
+  "text": "El mapa del dolor, y el plan de ejercicios que tu paciente se lleva a casa.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.04
+ },
+ {
+  "id": "rg_fisio3",
+  "text": "El registro de sesiones y el control del paquete, con la firma de cada visita.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.04
+ },
+ {
+  "id": "rg_fisio4",
+  "text": "Y el cálculo del pago de tu equipo, con mensajes de WhatsApp para tus pacientes.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.04
+ },
+ {
+  "id": "rg_finanzas0",
+  "text": "¿No sabes en qué se va tu plata? Mira lo que te llevas de regalo con Finanzas Personales PRO 360.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.04
+ },
+ {
+  "id": "rg_finper1",
+  "text": "Un Excel que te dice en qué mes terminas de pagar tus deudas, y cuál va primero.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.04
+ },
+ {
+  "id": "rg_finper2",
+  "text": "Tu presupuesto del año, tu fondo de emergencia, y tus metas con fecha.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.04
+ },
+ {
+  "id": "rg_finper3",
+  "text": "Hojas para la familia, como el calendario de pagos, el reto de ahorro y la lista del mercado.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.04
+ },
+ {
+  "id": "rg_finper4",
+  "text": "Y mensajes para cobrar lo que te deben, o decir que no, sin pelear.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.04
+ },
+ {
+  "id": "rg_tesorerito0",
+  "text": "¿Tienes un negocio? Mira lo que te llevas de regalo con Tesorerito.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.04
+ },
+ {
+  "id": "rg_tesorerito4",
+  "text": "Y una guía de análisis, con veinte instrucciones para pedirle ayuda a la inteligencia artificial.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.04
  }
 ]
