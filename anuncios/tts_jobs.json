@@ -1,218 +1,130 @@
 [
  {
-  "id": "rg_mantenimiento0",
-  "text": "¿Das mantenimiento a equipos? Mira lo que te llevas de regalo con Mantenimiento PRO 360.",
+  "id": "utrans00",
+  "text": "Así se usa Transporte PRO 360. Primero registras tu empresa, tu flota y tus rutas. Luego programas viajes, vendes asientos y recibes encomiendas. Después, el taller, el combustible y la caja. Y al final, lo que suma el plan Completo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.04
+  "rate": 1.0
  },
  {
-  "id": "rg_mante1",
-  "text": "Un Excel que calcula cuánto te cuesta una hora de tu técnico, y arma la cotización.",
+  "id": "utrans01",
+  "text": "Abre el enlace que te llegó. Elige qué transportas: pasajeros, carga o los dos. Pon el nombre de tu empresa y tu ciudad. Crea tu PIN, y ya estás adentro.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.04
+  "rate": 1.0
  },
  {
-  "id": "rg_mante2",
-  "text": "El plan anual. Pones la última fecha, y marca en qué mes le toca a cada equipo.",
+  "id": "utrans02",
+  "text": "En Flota, toca Nuevo vehículo. Pon la placa y el kilometraje. En Documentos anotas cuándo vence el SOAT. Si tienes muchos, tráelos con Cargar desde Excel.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.04
+  "rate": 1.0
  },
  {
-  "id": "rg_mante3",
-  "text": "Órdenes de trabajo y listas de revisión, para aire acondicionado, bombas y tableros.",
+  "id": "utrans03",
+  "text": "En Rutas, toca Nueva ruta. Escribe de dónde sale y a dónde llega, la distancia, las horas y el precio del pasaje.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.04
+  "rate": 1.0
  },
  {
-  "id": "rg_mante4",
-  "text": "Y una propuesta de mantenimiento en Word, con mensajes para tus clientes.",
+  "id": "utrans04",
+  "text": "En Viajes, toca Nuevo viaje. Elige la ruta, la unidad y el conductor. Solo te ofrece los que están libres a esa hora, y no deja usar uno con documentos vencidos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.04
+  "rate": 1.0
  },
  {
-  "id": "rg_gimnasios0",
-  "text": "¿Tienes un gimnasio? Mira lo que te llevas de regalo con Gimnasios PRO 360.",
+  "id": "utrans05",
+  "text": "En Ventas, elige el viaje. Toca el asiento libre. Escribe el documento y el nombre. Toca Cobrar y vender, elige cómo te paga y listo: sale su boleto.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.04
+  "rate": 1.0
  },
  {
-  "id": "rg_gimna1",
-  "text": "Un Excel que te dice cuántos socios necesitas para no perder.",
+  "id": "utrans06",
+  "text": "En Encomiendas, toca Registrar encomienda. Anota quién envía, quién recibe y el precio. Cada envío tiene su código: tu cliente lo sigue desde su celular.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.04
+  "rate": 1.0
  },
  {
-  "id": "rg_gimna2",
-  "text": "Ocho publicaciones para tus redes. Pones tu foto, tu precio, y las subes.",
+  "id": "utrans07",
+  "text": "Tu conductor solo ve sus viajes, sin precios. Toca el de hoy, revisa a sus pasajeros, registra el combustible y los peajes, y al llegar cierra con el kilometraje.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.04
+  "rate": 1.0
  },
  {
-  "id": "rg_gimna3",
-  "text": "Formatos para imprimir, como la inscripción, la rutina y las reglas del gimnasio.",
+  "id": "utrans08",
+  "text": "Tu empresa tiene su página. El pasajero elige la fecha, toca Elegir asiento, marca el suyo y lo reserva con sus datos. Tú confirmas cuando compruebas el pago.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.04
+  "rate": 1.0
  },
  {
-  "id": "rg_gimna4",
-  "text": "Y mensajes de WhatsApp, para renovar planes y traer de vuelta a quien dejó de venir.",
+  "id": "utrans09",
+  "text": "En Mantenimiento ves qué toca, por kilómetros o por fecha. Toca Vencidos y abre el trabajo para programarlo. En Controles por unidad ves cuánto le falta a cada uno.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.04
+  "rate": 1.0
  },
  {
-  "id": "rg_medicina0",
-  "text": "¿Tienes un consultorio médico? Mira lo que te llevas de regalo con Medicina PRO 360.",
+  "id": "utrans10",
+  "text": "En Combustible, cada carga guarda galones, soles y kilometraje. El sistema saca el rendimiento de cada unidad y te avisa si una carga se sale de lo habitual. No acusa a nadie: te dice qué revisar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.04
+  "rate": 1.0
  },
  {
-  "id": "rg_medi1",
-  "text": "Un Excel que te dice cuánto te deja cada consulta.",
+  "id": "utrans11",
+  "text": "En Costos y finanzas ves el efectivo, lo que te deben y lo que debes. Registra un gasto con su viaje o su unidad, y al cerrar la caja compara lo que debe haber con lo que contaste.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.04
+  "rate": 1.0
  },
  {
-  "id": "rg_medi2",
-  "text": "Otro para calcular el pago de cada médico, con su hoja para firmar.",
+  "id": "utrans12",
+  "text": "Con el Completo, abre Rentabilidad por ruta. Ves lo que ingresó, lo que costó y lo que quedó de cada una. También por unidad y por viaje, en Excel o PDF.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.04
+  "rate": 1.0
  },
  {
-  "id": "rg_medi3",
-  "text": "Ocho formatos para imprimir, como la hoja de triaje, las indicaciones y la orden de exámenes.",
+  "id": "utrans13",
+  "text": "Tus empresas entran con su enlace. Piden un servicio, aprueban tu cotización, y ven sus viajes y su cuenta. No ven tus costos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.04
+  "rate": 1.0
  },
  {
-  "id": "rg_medi4",
-  "text": "Y mensajes de WhatsApp, para confirmar citas y avisar los controles.",
+  "id": "utrans14",
+  "text": "El Asistente trabaja con lo que registraste. Toca Análisis de rentabilidad por ruta, y te dice cuál conviene, qué es dato y qué es estimación.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.04
+  "rate": 1.0
  },
  {
-  "id": "rg_fisioterapia0",
-  "text": "¿Eres fisioterapeuta? Mira lo que te llevas de regalo con Fisioterapia PRO 360.",
+  "id": "utrans15",
+  "text": "Empieza hoy mismo. Registra una unidad y una ruta; lo demás lo completas después. Si algo no te sale, escríbenos por WhatsApp.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_fisio1",
-  "text": "Un Excel que te dice cuánto te deja cada sesión, y cuánto descuento puedes dar en tus paquetes.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_fisio2",
-  "text": "El mapa del dolor, y el plan de ejercicios que tu paciente se lleva a casa.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_fisio3",
-  "text": "El registro de sesiones y el control del paquete, con la firma de cada visita.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_fisio4",
-  "text": "Y el cálculo del pago de tu equipo, con mensajes de WhatsApp para tus pacientes.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_finanzas0",
-  "text": "¿No sabes en qué se va tu plata? Mira lo que te llevas de regalo con Finanzas Personales PRO 360.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_finper1",
-  "text": "Un Excel que te dice en qué mes terminas de pagar tus deudas, y cuál va primero.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_finper2",
-  "text": "Tu presupuesto del año, tu fondo de emergencia, y tus metas con fecha.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_finper3",
-  "text": "Hojas para la familia, como el calendario de pagos, el reto de ahorro y la lista del mercado.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_finper4",
-  "text": "Y mensajes para cobrar lo que te deben, o decir que no, sin pelear.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_tesorerito0",
-  "text": "¿Tienes un negocio? Mira lo que te llevas de regalo con Tesorerito.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "rg_tesorerito4",
-  "text": "Y una guía de análisis, con veinte instrucciones para pedirle ayuda a la inteligencia artificial.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
+  "rate": 1.0
  }
 ]
