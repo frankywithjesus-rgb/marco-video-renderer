@@ -1,71 +1,39 @@
 [
  {
-  "id": "fisio00",
-  "text": "¿Cuánto mejoró tu paciente, desde la primera sesión?",
+  "id": "autom00",
+  "text": "¿Cuántas veces buscas en el cuaderno qué le hiciste a ese carro?",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "autom01",
+  "text": "Con Taller PRO Automotriz escribes la placa, y aparece toda su historia: reparaciones, repuestos, kilometraje y pagos.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.04
  },
  {
-  "id": "fisio01",
-  "text": "Marcas dónde le duele en el dibujo del cuerpo, y qué tan fuerte.",
+  "id": "autom04",
+  "text": "En el tablero ves en qué va cada vehículo: cuál está en reparación, y cuál falta entregar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.04
  },
  {
-  "id": "fisio02",
-  "text": "Mides su movilidad, y ves la diferencia con la primera evaluación.",
+  "id": "autom06",
+  "text": "Escribes lo que te pidió el cliente, y el asistente te arma la cotización con tus precios.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.04
  },
  {
-  "id": "fisio03",
-  "text": "Anotas la sesión: técnicas, ejercicios, y el dolor al llegar y al terminar.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "fisio04",
-  "text": "Armas la rutina con sesenta ejercicios con dibujos, y se la mandas por WhatsApp.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "fisio05",
-  "text": "Tu paciente la abre en su celular, y te avisa que ya la hizo.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "fisio06",
-  "text": "Los paquetes de sesiones se descuentan solos, y ves quién te debe.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "fisio07",
-  "text": "El Básico: veinticinco soles, un solo pago. El Completo: cincuenta, con reportes, asistente de inteligencia artificial y varias sedes.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.04
- },
- {
-  "id": "fisio08",
-  "text": "Escríbeme por WhatsApp, y te paso la demostración.",
+  "id": "autom08",
+  "text": "El Básico: veinticinco soles, un solo pago. El Completo: cincuenta, con asistente de inteligencia artificial, comisiones y tu ganancia.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
