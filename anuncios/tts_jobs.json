@@ -1,167 +1,71 @@
 [
  {
-  "id": "uglp00",
-  "text": "Así se usa ge ele pe PRO 360. Primero preparas tu empresa. Luego cotizas, armas el proyecto e instalas. Después controlas tanques, mantenimiento y almacén. Y al final, lo que suma el plan Completo.",
+  "id": "aglp0",
+  "text": "Vendiste un tanque instalado. ¿Y cuánto te quedó de verdad?",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "uglp01",
-  "text": "Abre el enlace que te llegó. Elige a qué te dedicas, ponle nombre, y crea tu PIN. Las listas de servicios y materiales ya vienen cargadas.",
+  "id": "aglp1",
+  "text": "Aquí cotizas el tanque y los materiales, y ves tu margen antes de enviar.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "uglp02",
-  "text": "En Inventario toca Nuevo material. Pon el nombre, tu costo, tu precio y cuánto tienes hoy. O cárgalos desde Excel.",
+  "id": "aglp2",
+  "text": "Tu cliente la aprueba desde su celular.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "uglp03",
-  "text": "En Configuración, Usuarios, agrega a cada técnico con su PIN. Luego en Personal, Cuadrillas, junta a los que trabajan juntos.",
+  "id": "aglp3",
+  "text": "Se vuelve proyecto, con sus etapas, su cuadrilla y su fecha de entrega.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "uglp04",
-  "text": "En Clientes, toca Etapas: ves quién es prospecto, a quién cotizaste y quién ya compró. En Por contactar te recuerda a quién llamar.",
+  "id": "aglp4",
+  "text": "Tus técnicos marcan cada paso y sacan materiales desde el celular.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "uglp05",
-  "text": "Toca Nueva cotización. Elige el cliente y qué va a comprar. Agrega el tanque y los materiales. El sistema suma, pone el IGV y te dice cuánto te queda. Eso no lo ve el cliente.",
+  "id": "aglp5",
+  "text": "Y cada tanque te avisa cuándo le toca mantenimiento.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "uglp06",
-  "text": "Tu cliente recibe el enlace por WhatsApp. Ve cada partida con su precio, quita lo que no quiere y toca Aprobar. Tú lo ves al instante.",
+  "id": "aglp6",
+  "text": "Con el Completo, tu cliente sigue su obra, y tú ves cuánto te deja cada proyecto.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "uglp07",
-  "text": "Con la cotización aprobada, toca Convertir en proyecto. Pon la fecha de entrega y la cuadrilla, y toca Crear proyecto. Ya trae sus etapas, sus materiales y su cobro.",
+  "id": "aglp7",
+  "text": "Es un solo pago. Básico, veinticinco soles. Completo, cincuenta.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
   "rate": 1.0
  },
  {
-  "id": "uglp08",
-  "text": "Dentro del proyecto entra a Trabajos y toca Registrar instalación. Los materiales y los pasos ya vienen puestos. Elige el día y toca Registrar.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uglp09",
-  "text": "Tu técnico solo ve sus trabajos, sin precios. Abre el suyo y marca cada paso. Saca los materiales, toma sus fotos y recoge la firma.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uglp10",
-  "text": "Cuando termina, toca Verificar trabajo. Abre el Acta de entrega en PDF, y el tanque ya quedó registrado con su código.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uglp11",
-  "text": "En Tanques y equipos está cada tanque con su capacidad. Toca Leer QR frente al tanque y se abre su ficha: mantenimientos, inspecciones y documentos.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uglp12",
-  "text": "En Mantenimiento, Plan y calendario, toca Nuevo plan. Elige los tanques, la revisión y cada cuánto toca. La orden se crea sola antes de la fecha.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uglp13",
-  "text": "Lo que sale a cada obra baja solo del almacén. En Qué pedir te dice qué comprar y cuánto, según lo que usas.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uglp14",
-  "text": "Con el Completo, abre una inspección y toca Empezar. Responde cada punto. Lo que no cumple se vuelve una tarea con responsable y fecha. La valida un profesional de tu empresa.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uglp15",
-  "text": "En Documentación guardas contratos, planos y certificados. Ponles su vencimiento y te avisa treinta días antes.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uglp16",
-  "text": "En Compras, Solicitudes, abre una y anota lo que te cotiza cada proveedor. En verde, el más barato. Toca Comprar y sale el pedido.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uglp17",
-  "text": "Tu cliente entra con su enlace y ve cómo va su obra, etapa por etapa. También pide un servicio y descarga sus documentos. No ve tus costos.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uglp18",
-  "text": "En el proyecto, entra a Dinero: lo vendido, los materiales, la mano de obra y cuánto te queda. Y en Reportes, todos tus proyectos ordenados por ganancia.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uglp19",
-  "text": "Ana ge ele pe responde con lo que registraste. Pregúntale qué instalaciones tienes pendientes, o pídele que prepare una cotización. Tú la revisas y decides.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "uglp20",
-  "text": "Empieza hoy mismo. Registra tu próximo cliente y hazle su cotización; lo demás lo completas después. Si algo no te sale, escríbenos por WhatsApp.",
+  "id": "aglp8",
+  "text": "Escríbeme por WhatsApp y te paso la demostración.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
