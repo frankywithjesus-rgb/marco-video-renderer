@@ -1,9 +1,5 @@
-aglp0 edge es-PE-AlexNeural
-aglp1 edge es-PE-AlexNeural
-aglp2 edge es-PE-AlexNeural
-aglp3 edge es-PE-AlexNeural
-aglp4 edge es-PE-AlexNeural
-aglp5 edge es-PE-AlexNeural
-aglp6 edge es-PE-AlexNeural
-aglp7 edge es-PE-AlexNeural
-aglp8 edge es-PE-AlexNeural
+rg_glp0 edge es-PE-AlexNeural
+rg_glp1 edge es-PE-AlexNeural
+rg_glp2 edge es-PE-AlexNeural
+rg_glp3 edge es-PE-AlexNeural
+rg_glp4 edge es-PE-AlexNeural
