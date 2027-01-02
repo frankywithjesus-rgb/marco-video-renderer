@@ -1,74 +1,42 @@
 [
  {
-  "id": "aglp0",
-  "text": "Vendiste un tanque instalado. ¿Y cuánto te quedó de verdad?",
+  "id": "rg_glp0",
+  "text": "¿Instalas tanques y redes de gas? Mira lo que te llevas de regalo con GLP PRO 360.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.0
+  "rate": 1.04
  },
  {
-  "id": "aglp1",
-  "text": "Aquí cotizas el tanque y los materiales, y ves tu margen antes de enviar.",
+  "id": "rg_glp1",
+  "text": "Un Excel que te dice desde cuánto cobrar cada instalación, y si te conviene dar una rebaja.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.0
+  "rate": 1.04
  },
  {
-  "id": "aglp2",
-  "text": "Tu cliente la aprueba desde su celular.",
+  "id": "rg_glp2",
+  "text": "El control de tus obras y pagos, que avisa quién te debe y qué mantenimiento se vence.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.0
+  "rate": 1.04
  },
  {
-  "id": "aglp3",
-  "text": "Se vuelve proyecto, con sus etapas, su cuadrilla y su fecha de entrega.",
+  "id": "rg_glp3",
+  "text": "Hojas para imprimir: el permiso de trabajo, la revisión del tanque y el acta de entrega.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.0
+  "rate": 1.04
  },
  {
-  "id": "aglp4",
-  "text": "Tus técnicos marcan cada paso y sacan materiales desde el celular.",
+  "id": "rg_glp4",
+  "text": "Y la lista de materiales con lo que falta comprar, más mensajes de WhatsApp para tus clientes.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "aglp5",
-  "text": "Y cada tanque te avisa cuándo le toca mantenimiento.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "aglp6",
-  "text": "Con el Completo, tu cliente sigue su obra, y tú ves cuánto te deja cada proyecto.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "aglp7",
-  "text": "Es un solo pago. Básico, veinticinco soles. Completo, cincuenta.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
- },
- {
-  "id": "aglp8",
-  "text": "Escríbeme por WhatsApp y te paso la demostración.",
-  "voice": "es-US-Neural2-B",
-  "lang": "es-US",
-  "edge": "es-PE-AlexNeural",
-  "rate": 1.0
+  "rate": 1.04
  }
 ]
