@@ -1,10 +1,162 @@
 [
  {
-  "id": "rg_p6u",
-  "text": "Escríbame: lo quiero. Y le llega por este mismo chat.",
+  "id": "uplanch00",
+  "text": "Así se usa Planchado y Pintura PRO 360. Primero preparas tu taller. Luego recibes, presupuestas y reparas. Después controlas materiales y caja. Y al final, lo que suma el plan Completo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.04
+  "rate": 1.0
+ },
+ {
+  "id": "uplanch01",
+  "text": "Abre el enlace que te llegó. Elige qué tipo de taller tienes, ponle nombre, y crea tu PIN. Ya viene con servicios y materiales para empezar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uplanch02",
+  "text": "En Configuración, Etapas, ves el camino de cada vehículo. Cámbialo de orden y apaga las que no usas.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uplanch03",
+  "text": "En Servicios ya tienes una lista. Toca Nuevo servicio para agregar los tuyos, con tu precio y las etapas que necesita. O cárgalos desde Excel.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uplanch04",
+  "text": "En Inventario toca Nuevo material. Pon el nombre, tu costo, tu precio y cuánto tienes hoy.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uplanch05",
+  "text": "En Configuración, Usuarios, agrega a tu planchador y a tu pintor. Cada uno entra con su PIN y ve su trabajo, no tus precios.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uplanch06",
+  "text": "Llega un cliente. Toca Nueva orden y escribe la placa. Si ya vino antes, salen sus datos. Marca por qué viene y toca Continuar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uplanch07",
+  "text": "Toca en el dibujo la pieza golpeada y elige si es leve, medio o fuerte. Toma la foto ahí mismo. Así nadie discute después. Al final toca Recibir vehículo.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uplanch08",
+  "text": "Abre la orden. Escribe qué hay que reparar y toca Terminar evaluación. Arriba ves en qué paso va.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uplanch09",
+  "text": "En Presupuestos, toca Nuevo presupuesto. Elige el vehículo, agrega los trabajos, y el total sale solo, con su IGV. Toca Guardar y enviar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uplanch10",
+  "text": "Tu cliente recibe el enlace por WhatsApp. Ve cada trabajo con su precio, quita lo que no quiere y toca Aprobar. La orden avanza sola.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uplanch11",
+  "text": "En Procesos, cada columna es una etapa. Toca un vehículo y registra lo que se hizo, el material que se gastó y sus fotos.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uplanch12",
+  "text": "En Vehículos escribe una placa y ves todo lo que se le hizo. En Antes y después, desliza la barra: esa foto también le llega a tu cliente.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uplanch13",
+  "text": "Lo que usas en cada etapa baja solo. En Qué pedir, el sistema te dice qué comprar y cuánto.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uplanch14",
+  "text": "Al terminar el día, toca Cerrar caja. Escribe lo que hay en efectivo, en Yape y en tarjeta. Te dice si falta o sobra.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uplanch15",
+  "text": "En Pintura y colores guardas cada fórmula que igualó. Cuando vuelve ese color, toca Registrar mezcla, elige la fórmula, y el almacén descuenta lo que usaste.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uplanch16",
+  "text": "En Trabajadores ves en qué vehículo está cada uno y cuánto se ganó. Toca Pagar, y queda registrado.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uplanch17",
+  "text": "Con IA Carrocería, toca Detectar órdenes con retraso y te dice cuáles son y por qué. También te sugiere qué comprar y qué servicio te deja más.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uplanch18",
+  "text": "En Reportes ves cuánto vendiste y cuánto te quedó. Lo bajas en Excel o en PDF.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uplanch19",
+  "text": "Empieza hoy mismo. Recibe tu próximo vehículo con el sistema; lo demás lo completas después. Si algo no te sale, escríbenos por WhatsApp.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
  }
 ]
