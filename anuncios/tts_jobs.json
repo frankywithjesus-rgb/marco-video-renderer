@@ -1,42 +1,306 @@
 [
  {
-  "id": "rg_glp0",
-  "text": "¿Instalas tanques y redes de gas? Mira lo que te llevas de regalo con GLP PRO 360.",
+  "id": "uvet00",
+  "text": "Así se usa Vet PRO 360. Primero preparas tu veterinaria. Luego atiendes: cita, consulta, receta y vacuna. Después vendes y cobras. Y al final, lo que suma el plan Completo.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.04
+  "rate": 1.0
  },
  {
-  "id": "rg_glp1",
-  "text": "Un Excel que te dice desde cuánto cobrar cada instalación, y si te conviene dar una rebaja.",
+  "id": "uvet01",
+  "text": "Abre el enlace que te llegó. Pon el nombre de tu veterinaria, tu correo y tu contraseña. Toca Crear mi veterinaria, guarda el código de recuperación, y ya estás dentro.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.04
+  "rate": 1.0
  },
  {
-  "id": "rg_glp2",
-  "text": "El control de tus obras y pagos, que avisa quién te debe y qué mantenimiento se vence.",
+  "id": "uvet02",
+  "text": "En Configuración, Servicios y precios, toca la consulta y escribe cuánto cobras. Así con cada servicio: vacunas, cirugías, baños.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.04
+  "rate": 1.0
  },
  {
-  "id": "rg_glp3",
-  "text": "Hojas para imprimir: el permiso de trabajo, la revisión del tanque y el acta de entrega.",
+  "id": "uvet03",
+  "text": "En Vacunas y antiparasitarios, tu veterinario escribe cada cuántos días toca cada una. El sistema calcula la próxima fecha con eso.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.04
+  "rate": 1.0
  },
  {
-  "id": "rg_glp4",
-  "text": "Y la lista de materiales con lo que falta comprar, más mensajes de WhatsApp para tus clientes.",
+  "id": "uvet04",
+  "text": "En Personal, toca Agregar persona. Pon su nombre y elige qué hace. Recepción y peluquería, por ejemplo, no ven las consultas.",
   "voice": "es-US-Neural2-B",
   "lang": "es-US",
   "edge": "es-PE-AlexNeural",
-  "rate": 1.04
+  "rate": 1.0
+ },
+ {
+  "id": "uvet05",
+  "text": "Si ya los tienes en Excel, entra a Clientes y toca Subir desde Excel. Ves qué entra y qué fila tiene un problema, antes de guardar.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uvet06",
+  "text": "En Pacientes, toca Nueva mascota. Su nombre y su especie. Más abajo, su dueño: nombre y celular. Si ya estaba registrado, te avisa.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uvet07",
+  "text": "En Citas y agenda, toca Agendar cita. Elige a la mascota, el servicio, quién la atiende y una hora libre. Nadie más puede tomar esa hora.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uvet08",
+  "text": "En Sala de espera ves quién llegó. Toca Tomar signos. Anota el peso y la temperatura. El veterinario lo ve al momento.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uvet09",
+  "text": "En el inicio, el veterinario toca Continuar la consulta. Escribe los síntomas, el examen y el tratamiento. Se guarda solo mientras escribe.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uvet10",
+  "text": "En la misma consulta, toca Receta. Escribe el medicamento. La dosis la pone el veterinario. Si coincide con una alergia anotada, te avisa. Se firma con un PIN y sale en PDF.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uvet11",
+  "text": "Abre a una mascota y ves todo en orden: consultas, recetas y vacunas. Sus alergias salen arriba, en rojo. Lo firmado no se borra: se le agrega una nota.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uvet12",
+  "text": "En Vacunas ves las vencidas y las que tocan. En la misma fila, toca Aplicar. Elige el producto del almacén y ya trae su lote. La próxima fecha sale sola.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uvet13",
+  "text": "En Recordatorios están las citas por confirmar, las vacunas, los controles y los baños. Toca WhatsApp: el mensaje ya sale escrito, y tú lo envías.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uvet14",
+  "text": "En Ventas, toca el producto o pásalo por el lector de barras. También los servicios, todo junto. Toca Cobrar: efectivo, Yape o los dos.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uvet15",
+  "text": "En Caja diaria está cada movimiento. En Por cobrar, quién te debe. Al final del día toca Cerrar caja, cuenta el efectivo y te dice si falta o sobra.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uvet16",
+  "text": "Cada compra entra con su lote y su vencimiento. Abre Vencimientos y ves qué vence pronto. Lo vencido ya no se puede vender.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uvet17",
+  "text": "Con el Completo, cada jaula muestra a su paciente y qué le toca. En rojo, lo que se pasó de hora. Toca la jaula y marca la dosis: queda con nombre y hora.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uvet18",
+  "text": "En Cirugías, toca Nueva cirugía y elige a la mascota. Ahí van la preparación, la anestesia y el consentimiento. Los materiales salen solos del almacén.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uvet19",
+  "text": "Tu peluquera ve solo lo suyo: en espera, en proceso y listo. Toca Terminado y luego Avisar: sale el mensaje para que lo recojan. En Próximos baños ves a quién le toca volver.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uvet20",
+  "text": "El dueño entra con su enlace y su clave. Ve el carnet de cada mascota, sus citas y lo que toca. También pide una cita, y tú la confirmas.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uvet21",
+  "text": "Pregúntale qué vacunas están pendientes o cuánto vendiste este mes. Responde con lo que registraste. No diagnostica ni receta: eso lo decide el veterinario.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uvet22",
+  "text": "En Reportes tienes dieciocho: atenciones, ventas, inventario y rentabilidad. Abre el que quieras, y bájalo en Excel o en PDF.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "uvet23",
+  "text": "Empieza hoy mismo. Registra a tu próximo paciente con el sistema; lo demás lo completas después. Si algo no te sale, escríbenos por WhatsApp.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "avet0",
+  "text": "¿A cuántos de tus pacientes ya se les pasó la vacuna?",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "avet1",
+  "text": "Aquí ves quién está vencido, y le escribes al dueño desde ahí mismo.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "avet2",
+  "text": "Atiendes con toda su historia a la vista: consultas, recetas y vacunas.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "avet3",
+  "text": "Y cobras la consulta y el alimento en una sola cuenta.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "avet4",
+  "text": "Con el Completo, el dueño ve el carnet en su celular y te pide la cita.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "avet5",
+  "text": "Cada internado avisa qué le toca y a qué hora.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "avet6",
+  "text": "La peluquería lleva su tablero, y tú ves cuánto te deja el mes.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "avet7",
+  "text": "Es un solo pago. Básico, veinticinco soles. Completo, cincuenta.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "avet8",
+  "text": "Escríbeme por WhatsApp y te paso la demostración.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "rg_vet0",
+  "text": "¿Tienes una veterinaria? Mira lo que te llevas de regalo con Vet PRO 360.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "rg_vet1",
+  "text": "Un Excel que te dice desde cuánto cobrar cada servicio, y si un paquete te conviene.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "rg_vet2",
+  "text": "El control de vacunas y baños, que marca lo vencido y te deja listo el mensaje.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "rg_vet3",
+  "text": "Hojas para imprimir: la autorización de cirugía, la hoja de hospitalización y la ficha de peluquería.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
+ },
+ {
+  "id": "rg_vet4",
+  "text": "Y el control de farmacia y caja, más un mes de publicaciones para tus redes.",
+  "voice": "es-US-Neural2-B",
+  "lang": "es-US",
+  "edge": "es-PE-AlexNeural",
+  "rate": 1.0
  }
 ]
